@@ -1,0 +1,142 @@
+{
+  "_comment": "Which panorama belongs to which scene and where its hotspots sit. lat/lon are degrees on the sphere. 'to' moves to another scene; 'action: panel' opens the office's service panel. Edit these four blocks when the real photos arrive; no code change needed.",
+  "campus": "Mandaluyong",
+  "tours": {
+    "srau": {
+      "label": "Student Records and Admission",
+      "scenes": [
+        {
+          "id": "exterior",
+          "title": "Exterior",
+          "image": "assets/scenes/registrar_exterior.jpg",
+          "caption": "Ground Floor, Main Academic Building - Window 1",
+          "hotspots": [
+            {"lat": -3, "lon": 6, "label": "Enter", "to": "hallway"}
+          ]
+        },
+        {
+          "id": "hallway",
+          "title": "Hallway",
+          "image": "assets/scenes/registrar_hallway.jpg",
+          "caption": "Approach to the records window",
+          "hotspots": [
+            {"lat": -3, "lon": 6, "label": "Window ahead", "to": "counter"},
+            {"lat": -3, "lon": -174, "label": "Back outside", "to": "exterior"}
+          ]
+        },
+        {
+          "id": "counter",
+          "title": "Counter",
+          "image": "assets/scenes/registrar_counter.jpg",
+          "caption": "Window 1 - records and admission",
+          "hotspots": [
+            {"lat": -2, "lon": 4, "label": "Services here", "action": "panel"},
+            {"lat": -3, "lon": -176, "label": "Back to hallway", "to": "hallway"}
+          ]
+        }
+      ]
+    },
+    "saasu": {
+      "label": "Students and Alumni Affairs",
+      "scenes": [
+        {
+          "id": "exterior",
+          "title": "Exterior",
+          "image": "assets/scenes/student-affairs_exterior.jpg",
+          "caption": "Ground Floor, Main Academic Building (Mandaluyong)",
+          "hotspots": [
+            {"lat": -3, "lon": 6, "label": "Enter", "to": "hallway"}
+          ]
+        },
+        {
+          "id": "hallway",
+          "title": "Hallway",
+          "image": "assets/scenes/student-affairs_hallway.jpg",
+          "caption": "Approach to the student affairs desk",
+          "hotspots": [
+            {"lat": -3, "lon": 6, "label": "Desk ahead", "to": "counter"},
+            {"lat": -3, "lon": -174, "label": "Back outside", "to": "exterior"}
+          ]
+        },
+        {
+          "id": "counter",
+          "title": "Counter",
+          "image": "assets/scenes/student-affairs_counter.jpg",
+          "caption": "Student affairs counter",
+          "hotspots": [
+            {"lat": -2, "lon": 4, "label": "Services here", "action": "panel"},
+            {"lat": -3, "lon": -176, "label": "Back to hallway", "to": "hallway"}
+          ]
+        }
+      ]
+    },
+    "casu": {
+      "label": "Counseling and Assessment",
+      "scenes": [
+        {
+          "id": "exterior",
+          "title": "Exterior",
+          "image": "assets/scenes/guidance_exterior.jpg",
+          "caption": "Guidance office entrance",
+          "hotspots": [
+            {"lat": -3, "lon": 6, "label": "Enter", "to": "hallway"}
+          ]
+        },
+        {
+          "id": "hallway",
+          "title": "Hallway",
+          "image": "assets/scenes/guidance_hallway.jpg",
+          "caption": "Waiting area",
+          "hotspots": [
+            {"lat": -3, "lon": 6, "label": "Counter ahead", "to": "counter"},
+            {"lat": -3, "lon": -174, "label": "Back outside", "to": "exterior"}
+          ]
+        },
+        {
+          "id": "counter",
+          "title": "Counter",
+          "image": "assets/scenes/guidance_counter.jpg",
+          "caption": "Counseling and assessment counter",
+          "hotspots": [
+            {"lat": -2, "lon": 4, "label": "Services here", "action": "panel"},
+            {"lat": -3, "lon": -176, "label": "Back to hallway", "to": "hallway"}
+          ]
+        }
+      ]
+    },
+    "cashier": {
+      "label": "Cash and Disbursement",
+      "scenes": [
+        {
+          "id": "exterior",
+          "title": "Exterior",
+          "image": "assets/scenes/cashier_exterior.jpg",
+          "caption": "Ground Floor, Dr. Profeta Building",
+          "hotspots": [
+            {"lat": -3, "lon": 6, "label": "Enter", "to": "hallway"}
+          ]
+        },
+        {
+          "id": "hallway",
+          "title": "Hallway",
+          "image": "assets/scenes/cashier_hallway.jpg",
+          "caption": "Approach to the paying counter",
+          "hotspots": [
+            {"lat": -3, "lon": 6, "label": "Counter ahead", "to": "counter"},
+            {"lat": -3, "lon": -174, "label": "Back outside", "to": "exterior"}
+          ]
+        },
+        {
+          "id": "counter",
+          "title": "Counter",
+          "image": "assets/scenes/cashier_counter.jpg",
+          "caption": "Paying counter - transactions end at 4:00 PM",
+          "hotspots": [
+            {"lat": -2, "lon": 4, "label": "Fees paid here", "action": "panel"},
+            {"lat": -3, "lon": -176, "label": "Back to hallway", "to": "hallway"}
+          ]
+        }
+      ]
+    }
+  }
+}
