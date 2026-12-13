@@ -6,7 +6,7 @@
   "pages": 635,
   "url": "https://rtu.edu.ph/citizens-charter"
  },
- "generated": "2026-11-28T18:24:10+08:00",
+ "generated": "2026-12-13T17:35:44+08:00",
  "note": "Every service entry is transcribed from the handbook. \"source_pages\" are PDF page numbers.",
  "service_availability": {
   "all_offices": "Monday to Friday, 8:00 AM to 5:00 PM",
@@ -36,9 +36,9 @@
    "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
    "hours_source": "Citizen's Charter 2025 (2nd ed.), p. 5, Service Availability Schedule",
    "contact": {
-    "phone": null,
-    "email": null,
-    "note": "The handbook does not print a direct line for this office; inquiries go to OSAS (8534-8267 loc. 1243, osas@rtu.edu.ph)."
+    "phone": "8534-8267 loc. 1247-1249",
+    "email": "srac@rtu.edu.ph",
+    "note": "From the List of Offices, p. 632 of the handbook."
    },
    "source_pages": [
     171,
@@ -5868,9 +5868,9 @@
    "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
    "hours_source": "Citizen's Charter 2025 (2nd ed.), p. 5, Service Availability Schedule",
    "contact": {
-    "phone": null,
-    "email": null,
-    "note": "The handbook does not print a direct line for this office; inquiries go to OSAS (8534-8267 loc. 1243, osas@rtu.edu.ph)."
+    "phone": "8534-8267 loc. 1254-1255",
+    "email": "saasu_alumni@rtu.edu.ph, saasu_student@rtu.edu.ph",
+    "note": "From the List of Offices, p. 632 of the handbook."
    },
    "source_pages": [
     96,
@@ -7331,9 +7331,9 @@
    "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
    "hours_source": "Citizen's Charter 2025 (2nd ed.), p. 5, Service Availability Schedule",
    "contact": {
-    "phone": null,
-    "email": null,
-    "note": "The handbook does not print a direct line for this office; inquiries go to OSAS (8534-8267 loc. 1243, osas@rtu.edu.ph)."
+    "phone": "8534-8267 loc. 1252-1253",
+    "email": "casu@rtu.edu.ph",
+    "note": "From the List of Offices, p. 632 of the handbook."
    },
    "source_pages": [
     18,
@@ -7913,7 +7913,8 @@
    "contact": {
     "phone": null,
     "email": null,
-    "note": "No direct line printed in the handbook; inquiries go to OSAS (8534-8267 loc. 1243, osas@rtu.edu.ph)."
+    "inquiries": "OSAS, 8534-8267 loc. 1243, osas@rtu.edu.ph",
+    "note": "The List of Offices (pp. 632-634) has no entry for the Cash and Disbursement Office; the handbook sends inquiries to OSAS (p. 6)."
    },
    "source_pages": [
     6,

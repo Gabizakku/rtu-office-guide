@@ -3,6 +3,7 @@ id: RTU-READ-ME-01
 lane: JYRA
 task: JYRA-05
 date: 2026-11-29
+updated: 2026-12-13
 ---
 
 # RTU Office Guide, read me first
@@ -51,20 +52,23 @@ Installing it on an iPhone, once it is open in Safari:
 1. Home, the four offices and the search box.
 2. Any office, then the walk. Drag to look around, pinch to zoom.
 3. On an Android phone, tap the rotation icon in the top bar of the walk. It turns gold and the hint under the view changes to "Move your phone to look around". Tilt the phone and the room moves with it. Tap it again and dragging is the only control, which is also what you get on the iPhone, because browsers do not pass tilt to a web page.
-4. Tap the Enter marker on the wall. You should move into the hallway, and the view should fade rather than cut.
-5. Walk to the counter and tap Services here. You should land on the office panel with every transaction.
+4. Tap the marker in the first scene, or the scene buttons at the bottom. You should move to the next spot, and the view should fade rather than cut.
+5. Walk to the office door or counter and tap Services here. You should land on the office panel with every transaction.
 6. Open any transaction. It has the checklist, a flowchart of the steps, the fees and the total.
 7. The bottom bar has Home, Map and About. The Map shows which offices share a building.
-8. Open the Cashier. The charter gives the Cashier no chapter of its own, so it has no transactions of its own. Its panel lists the 35 transactions from the other three offices whose steps send you there to pay, each tagged with the office it belongs to.
+8. Open the Cashier. Its walk starts outside the Dr. Lydia M. Profeta Building, tap Go inside. The charter gives the Cashier no chapter of its own, so it has no transactions of its own. Its panel lists the 35 transactions from the other three offices whose steps send you there to pay, each tagged with the office it belongs to.
 
 ## What is not finished
 
-1. The panoramas are generated placeholder cards, not photographs. Each of the twelve scenes is a navy card that says PLACEHOLDER on it, standing in for the shot that has not been taken yet. They prove the viewer, the markers and the walk work, but they are not RTU and they are not even a photograph. The shoot list tells the group exactly which twelve photos to take.
-2. There has been no user testing with real students yet. That is the next thing after the photos.
+1. Three of the four walks use the group's own 360 photos from the 13 December shoot. The Registrar has two scenes (the corridor, then the public entrance), the Cashier has four (the front of the Dr. Lydia M. Profeta Building, the hall, the waiting area, then the payment windows) and Guidance has two (the lobby, then the office door). Each scene opens facing its sign or counter, also when you arrive from a scene you had turned around in. Every face in those photos is blurred, 200 of them across the eight scenes, so the app can be shown and shared without putting any student on display.
+2. Student Affairs shows three "360 photo coming soon" cards. They are real 360 scenes, so you can turn around in them and the markers and Services here work, and each one says what photo goes there. Its office is in none of the 69 shots.
+3. Six photos would finish the walks: the Main Academic Building and the Wellness Building from outside, the inside of the Registrar and Guidance offices facing the counter, and the Student Affairs hallway and window. The shoot list says exactly where to stand for each.
+4. Registrar, Student Affairs and Guidance now show their own phone and email, from the handbook's List of Offices (page 632). The handbook has no entry for the Cashier, so its panel shows the OSAS inquiries line, labelled Inquiries, until the Cashier's own number is known.
+5. There has been no user testing with real students yet. That is the next thing.
 
 ## What feedback helps
 
-Say which office, which transaction, and what was wrong or missing. Screenshots help. Do not report "it looks unfinished" without saying which screen, because the photos are the only thing that is deliberately unfinished.
+Say which office, which transaction, and what was wrong or missing. Screenshots help. Do not report "it looks unfinished" without saying which screen, because the Student Affairs "coming soon" cards are the only thing that is deliberately unfinished.
 
 ## Credit
 
