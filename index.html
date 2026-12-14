@@ -56,6 +56,15 @@
     // Offline copy for the iPhone. sw.js is written after every build by tools/make_sw.py
     // and caches the whole build, so the app opens with no signal once it has loaded once.
     if ('serviceWorker' in navigator) {
+      // A phone that opened an older deploy runs the old code once from its offline copy.
+      // When the new sw.js takes over, reload once so it shows the new deploy straight away.
+      // A first visit has no old copy, so it never reloads.
+      var hadCopy = !!navigator.serviceWorker.controller, reloaded = false;
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (!hadCopy || reloaded) return;
+        reloaded = true;
+        window.location.reload();
+      });
       window.addEventListener('load', function () {
         navigator.serviceWorker.register('sw.js').catch(function () {});
       });
