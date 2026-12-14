@@ -1,5 +1,5 @@
 {
-  "_comment": "Which panorama belongs to which scene and where its hotspots sit. lat/lon are degrees on the sphere, lon 0 is the centre of the image, which is where the viewer opens. 'to' moves to another scene; 'action: panel' opens the office's service panel. Registrar, Cashier and Guidance use the group's 2026-12-13 shoot (the Cashier walk starts outside the Dr. Profeta Building), rotated by tools/make_scenes.py so lon 0 faces the office. Student Affairs shows 'photo coming soon' 360 cards from tools/make_placeholders.py: its office was not in that shoot.",
+  "_comment": "Tours for the four offices. Photos from the group's 13 and 14 December shoots, faces blurred (tools/faces.json), turned so each scene opens facing its subject at lon 0 (tools/make_scenes.py). Captions say only what the photo shows; locations follow the group's 13 December building directory.",
   "campus": "Mandaluyong",
   "tours": {
     "srau": {
@@ -7,34 +7,34 @@
       "scenes": [
         {
           "id": "exterior",
-          "title": "Corridor",
-          "image": "assets/scenes/registrar_exterior.jpg",
-          "caption": "Corridor outside the Student Records and Admission Unit",
+          "title": "Stairs",
+          "image": "assets/scenes/wellness_registrar_approach.jpg",
+          "caption": "Stairs in the Wellness Building, up to the Student Records and Admission Unit on the second floor",
           "hotspots": [
             {
+              "label": "Up to the registrar",
               "lat": -3,
-              "lon": 85,
-              "label": "Entrance ahead",
+              "lon": 0,
               "to": "entrance"
             }
           ]
         },
         {
           "id": "entrance",
-          "title": "Entrance",
-          "image": "assets/scenes/registrar_entrance.jpg",
-          "caption": "University Registrar's Office, public entrance",
+          "title": "Office",
+          "image": "assets/scenes/wellness_registrar_unit.jpg",
+          "caption": "Student Records and Admission Unit, second floor, Wellness Building",
           "hotspots": [
             {
-              "lat": -2,
-              "lon": 0,
               "label": "Services here",
+              "lat": -4,
+              "lon": 0,
               "action": "panel"
             },
             {
+              "label": "Back to the stairs",
               "lat": -3,
-              "lon": -95,
-              "label": "Back down the corridor",
+              "lon": -85,
               "to": "exterior"
             }
           ]
@@ -42,59 +42,19 @@
       ]
     },
     "saasu": {
-      "label": "Students and Alumni Affairs",
+      "label": "Student and Alumni Services",
       "scenes": [
         {
-          "id": "exterior",
-          "title": "Exterior",
-          "image": "assets/scenes/student-affairs_exterior.jpg",
-          "caption": "Ground Floor, Main Academic Building (Mandaluyong)",
-          "hotspots": [
-            {
-              "lat": -17,
-              "lon": 0,
-              "label": "Enter",
-              "to": "hallway"
-            }
-          ]
-        },
-        {
           "id": "hallway",
-          "title": "Hallway",
-          "image": "assets/scenes/student-affairs_hallway.jpg",
-          "caption": "Approach to the student affairs desk",
+          "title": "Third floor",
+          "image": "assets/scenes/saasu_approach.jpg",
+          "caption": "Third floor, Wellness Building, the landing and corridor leading to the Student and Alumni Services Unit",
           "hotspots": [
             {
-              "lat": -17,
-              "lon": 0,
-              "label": "Desk ahead",
-              "to": "counter"
-            },
-            {
-              "lat": -3,
-              "lon": -174,
-              "label": "Back outside",
-              "to": "exterior"
-            }
-          ]
-        },
-        {
-          "id": "counter",
-          "title": "Counter",
-          "image": "assets/scenes/student-affairs_counter.jpg",
-          "caption": "Student affairs counter",
-          "hotspots": [
-            {
-              "lat": -17,
-              "lon": 0,
               "label": "Services here",
+              "lat": -4,
+              "lon": 0,
               "action": "panel"
-            },
-            {
-              "lat": -3,
-              "lon": -176,
-              "label": "Back to hallway",
-              "to": "hallway"
             }
           ]
         }
@@ -107,7 +67,7 @@
           "id": "exterior",
           "title": "Lobby",
           "image": "assets/scenes/guidance_exterior.jpg",
-          "caption": "Lobby outside the office, its Mental Health and Career windows",
+          "caption": "Ground floor, Wellness Building, the lobby outside the Counseling, Assessment, and Wellness Office",
           "hotspots": [
             {
               "lat": -3,
@@ -121,7 +81,7 @@
           "id": "entrance",
           "title": "Entrance",
           "image": "assets/scenes/guidance_entrance.jpg",
-          "caption": "Counseling, Assessment, and Wellness Office entrance",
+          "caption": "Counseling, Assessment, and Wellness Office, entrance",
           "hotspots": [
             {
               "lat": -2,
@@ -160,7 +120,7 @@
           "id": "hall",
           "title": "Hall",
           "image": "assets/scenes/cashier_hall.jpg",
-          "caption": "Payment hall, ground floor, Dr. Profeta Building",
+          "caption": "Payment hall, ground floor, Profeta Building",
           "hotspots": [
             {
               "lat": -3,

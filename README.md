@@ -60,15 +60,15 @@ Installing it on an iPhone, once it is open in Safari:
 
 ## What is not finished
 
-1. Three of the four walks use the group's own 360 photos from the 13 December shoot. The Registrar has two scenes (the corridor, then the public entrance), the Cashier has four (the front of the Dr. Lydia M. Profeta Building, the hall, the waiting area, then the payment windows) and Guidance has two (the lobby, then the office door). Each scene opens facing its sign or counter, also when you arrive from a scene you had turned around in. Every face in those photos is blurred, 200 of them across the eight scenes, so the app can be shown and shared without putting any student on display.
-2. Student Affairs shows three "360 photo coming soon" cards. They are real 360 scenes, so you can turn around in them and the markers and Services here work, and each one says what photo goes there. Its office is in none of the 69 shots.
-3. Six photos would finish the walks: the Main Academic Building and the Wellness Building from outside, the inside of the Registrar and Guidance offices facing the counter, and the Student Affairs hallway and window. The shoot list says exactly where to stand for each.
-4. Registrar, Student Affairs and Guidance now show their own phone and email, from the handbook's List of Offices (page 632). The handbook has no entry for the Cashier, so its panel shows the OSAS inquiries line, labelled Inquiries, until the Cashier's own number is known.
+1. All four walks use the group's own 360 photos from the 13 and 14 December shoots, every face blurred. The Registrar has two scenes (the stairs in the Wellness Building, then the University Registrar's Office doors on the second floor), the Cashier has four (the front of the Profeta Building, the payment hall, the waiting area, the payment windows), Guidance has two (the lobby, then the office door) and Student Affairs has one (the third-floor landing of the Wellness Building). Each scene opens facing its subject.
+2. Office locations follow the group's 13 December building directory from the campus walk: Registrar second floor Wellness, Student Affairs third floor Wellness, Guidance (CAWO) ground floor Wellness, Cashier ground floor Profeta. Each office page notes where that differs from the 2025 charter.
+3. Every office shows its phone and email. Registrar, Guidance and Student Affairs come from the handbook's List of Offices, the Cashier's local 1324 and cdo@rtu.edu.ph come from the group.
+4. Photos the group said cannot be taken: the Main Academic Building (under construction), the Wellness Building with its name (it has no sign), the registrar's releasing area (there is none any more). Still not uploaded: inside Guidance facing the counter, and the Student Affairs window.
 5. There has been no user testing with real students yet. That is the next thing.
 
 ## What feedback helps
 
-Say which office, which transaction, and what was wrong or missing. Screenshots help. Do not report "it looks unfinished" without saying which screen, because the Student Affairs "coming soon" cards are the only thing that is deliberately unfinished.
+Say which office, which transaction, and what was wrong or missing. Screenshots help. Do not report "it looks unfinished" without saying which screen, because the two missing inside shots, Guidance and the Student Affairs window, are the only thing that is deliberately unfinished.
 
 ## Credit
 
