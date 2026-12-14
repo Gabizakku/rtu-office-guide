@@ -1,0 +1,125 @@
+{
+  "_comment": "The walk from outside each building to the office door, as an ordered list of scenes. Kharla asked for this on 14 December 2026 at 23:17, arrows that lead you to the exact office, not only to the building. A step with a scene id is bound and playable. A step with needs_photo is a gap: the arrow cannot be drawn until the label pass binds a real photo of that spot.",
+  "source": "GTTGB APP group chat, 14 December 2026, 23:17, Kharla Louise, plus the group's 13 and 14 December photo shoots",
+  "offices": {
+    "srau": {
+      "label": "Student Records and Admission Unit",
+      "building": "wellness",
+      "floor": "2",
+      "steps": [
+        {
+          "kind": "approach",
+          "text": "Walk to the Wellness Building entrance",
+          "needs_photo": "outdoor approach to the Wellness Building, the group's OUTDOOR set, 8 photos, none bound to a building yet"
+        },
+        {
+          "kind": "lobby",
+          "text": "Step into the lobby",
+          "needs_photo": "Wellness lobby, ground floor"
+        },
+        {
+          "kind": "stairwell",
+          "text": "Take the stairs to the second floor",
+          "scene": "exterior",
+          "scene_title": "Stairs"
+        },
+        {
+          "kind": "door",
+          "text": "Arrive at the unit",
+          "scene": "entrance",
+          "scene_title": "Office"
+        }
+      ]
+    },
+    "saasu": {
+      "label": "Student and Alumni Services Unit",
+      "building": "wellness",
+      "floor": "2",
+      "steps": [
+        {
+          "kind": "approach",
+          "text": "Walk to the Wellness Building entrance",
+          "needs_photo": "outdoor approach to the Wellness Building"
+        },
+        {
+          "kind": "lobby",
+          "text": "Step into the lobby",
+          "needs_photo": "Wellness lobby, ground floor"
+        },
+        {
+          "kind": "stairwell",
+          "text": "Take the stairs up from this landing",
+          "scene": "hallway",
+          "scene_title": "Landing"
+        },
+        {
+          "kind": "corridor",
+          "text": "Follow the corridor past the elevator",
+          "scene": "corridor",
+          "scene_title": "Corridor"
+        },
+        {
+          "kind": "door",
+          "text": "Arrive at the unit door",
+          "scene": "door",
+          "scene_title": "Door"
+        }
+      ]
+    },
+    "casu": {
+      "label": "Counseling, Assessment, and Wellness Office",
+      "building": "wellness",
+      "floor": "1",
+      "steps": [
+        {
+          "kind": "approach",
+          "text": "Walk to the Wellness Building entrance",
+          "needs_photo": "outdoor approach to the Wellness Building"
+        },
+        {
+          "kind": "lobby",
+          "text": "Cross the ground-floor lobby to the office windows",
+          "scene": "exterior",
+          "scene_title": "Lobby"
+        },
+        {
+          "kind": "door",
+          "text": "Arrive at the office entrance",
+          "scene": "entrance",
+          "scene_title": "Entrance"
+        }
+      ]
+    },
+    "cashier": {
+      "label": "Cash and Disbursement Office",
+      "building": "profeta",
+      "floor": "1",
+      "steps": [
+        {
+          "kind": "approach",
+          "text": "Walk to the Profeta Building entrance",
+          "scene": "exterior",
+          "scene_title": "Exterior"
+        },
+        {
+          "kind": "lobby",
+          "text": "Step into the hall",
+          "scene": "hall",
+          "scene_title": "Hall"
+        },
+        {
+          "kind": "corridor",
+          "text": "Follow the hallway",
+          "scene": "hallway",
+          "scene_title": "Hallway"
+        },
+        {
+          "kind": "door",
+          "text": "Arrive at the payment counter",
+          "scene": "counter",
+          "scene_title": "Counter"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+ "_comment": "Every office the university's own wall directory posts, building by building and floor by floor, as photographed in the GTTGB APP group on 14 December 2026. Data only; the app renders what it needs.",
+ "source": {
+  "poster": "Faculty Offices wall directory, RTU Mandaluyong, three panels photographed 14 December 2026 at 23:06",
+  "corrections": "GTTGB APP group chat, 14 December 2026, 23:14",
+  "note": "The poster is a photograph of the building's own signage. Where it is outdated the group's correction is applied and recorded in corrections below."
+ },
+ "buildings": {
+  "wellness": {
+   "label": "Wellness Building",
+   "floors": {
+    "1": [
+     "Guidance and Counseling Services Center (GCSC)"
+    ],
+    "2": [
+     "Sports and Development and Wellness Center",
+     "Isolation Area",
+     "Medical and Dental Services Center (MDSC)",
+     "Office of Student Affairs and Services"
+    ],
+    "3": [
+     "Fitness Gym",
+     "International Linkages and External Affairs (ILEA)",
+     "CBEA Dean's Office",
+     "CBEA Department Head Office"
+    ],
+    "4": [
+     "RTU Dulaang Rizalia",
+     "Tunog Rizalia Rondalla",
+     "Cultural Affairs Office",
+     "RTU Kultura Rizalia Dance Troops",
+     "RTU Himig Rizalia"
+    ]
+   }
+  },
+  "main_academic": {
+   "label": "Main Academic Building",
+   "floors": {
+    "1": [
+     "Center for Student Affairs (CSA)",
+     "Scholarship and Grant Office",
+     "Registrar's Office",
+     "Publication and Printing Office"
+    ],
+    "2": [
+     "CAS Faculty",
+     "CAS Computer Laboratory",
+     "Records Management Office (RMO)"
+    ],
+    "3": [
+     "CAS Library"
+    ],
+    "4": [
+     "Educational Technology and Multimedia Office (EDTMO), under construction"
+    ],
+    "5": [
+     "Supply and Equipment Room",
+     "Research and Extension Office",
+     "Accreditation Room (IHK)",
+     "Institute of Flexible Learning and Digital Education (IFLDE)",
+     "IHK Reading Center",
+     "E-Customer Service Training Center"
+    ]
+   }
+  },
+  "old_building": {
+   "label": "Old Building (OB)",
+   "floors": {
+    "1": [
+     "Business Affairs Office",
+     "Food Services Office",
+     "Waste Disposal Management Division",
+     "Center for Facilities Management Services (CFMS)",
+     "ROTC"
+    ],
+    "2": [
+     "Entrepreneurship Incubation Room"
+    ],
+    "4": [
+     "Office of AHRMS"
+    ]
+   }
+  },
+  "profeta": {
+   "label": "Dr. Lydia M. Profeta Building",
+   "floors": {
+    "1": [
+     "Public Assistance and Complaints Desk",
+     "Cashier Office",
+     "Office of the Director of Administrative Services",
+     "Office of the VP for Academic Affairs",
+     "Management Information Center (MIC)",
+     "Office of the VP for Development and Administration",
+     "Office of the VP for Planning and Development"
+    ],
+    "2": [
+     "Office of the President"
+    ]
+   }
+  },
+  "snagah": {
+   "label": "Snagah Building (TED)",
+   "floors": {
+    "2": [
+     "CBEA Library",
+     "CED Library"
+    ],
+    "3": [
+     "ComLab"
+    ],
+    "4": [
+     "LHS Faculty Room",
+     "Educational Technology Lab or Speech Lab"
+    ],
+    "7": [
+     "Science Laboratory Room"
+    ],
+    "8": [
+     "CED Dean's Office",
+     "SHS Learning Resource Center",
+     "CED Department Heads Office",
+     "CED Counseling Room",
+     "SHS Faculty Lounge",
+     "SHS-SSG Office"
+    ],
+    "10": [
+     "Accreditation Office"
+    ],
+    "11": [
+     "Penthouse"
+    ]
+   }
+  },
+  "estolas": {
+   "label": "Estolas Building",
+   "floors": {
+    "1": [
+     "ACS Stamping, Computer Laboratory ITC-105",
+     "CEIT Planning and Extension Office",
+     "Electrical Engineering Laboratory",
+     "Department of Electrical Engineering and Technology",
+     "Electrical Engineering Technology Lab",
+     "Hydraulics Laboratory",
+     "Soil Mechanics Laboratory",
+     "BSCE and CET Student Center"
+    ],
+    "2": [
+     "RTU AFCI",
+     "RTU ARPO Relations and Placement Office",
+     "Legal Affairs Office and Office of the University Board Secretary",
+     "CEIT Dean Office"
+    ],
+    "3": [
+     "Department of Architecture Faculty Room",
+     "Electronic Laboratory",
+     "COE Center",
+     "DOST-SEI Scholarship Office",
+     "ECE Department"
+    ],
+    "4": [
+     "University Center for Review and Related Instructions",
+     "Industrial Electronics Center",
+     "Training Halls A and B",
+     "Architecture Studio"
+    ]
+   }
+  }
+ },
+ "corrections": [
+  {
+   "office": "CED Dean's Office",
+   "poster": "Snagah Building, 8th floor",
+   "current": "Old Building, 2nd floor",
+   "source": "GTTGB APP group chat, 14 December 2026, 23:14, Janna: sa ob, 2nd, asked by Jyra who flagged the poster as outdated"
+  },
+  {
+   "office": "Registrar's Office",
+   "poster": "Main Academic Building, 1st floor",
+   "current": "The office itself sits on the second floor of the Wellness Building, where the group photographed it on 13 December 2026. Window 1 on the Main Academic Building ground floor is the securing and releasing counter.",
+   "source": "2025 charter, Where to Secure column, plus the group walk"
+  },
+  {
+   "office": "Office of Student Affairs and Services",
+   "poster": "Wellness Building, 2nd floor",
+   "current": "Wellness Building, 2nd floor, confirmed against the group's 13 December note which said third",
+   "source": "2025 charter p. 6, inquiries line, plus the poster"
+  },
+  {
+   "office": "Office of the VP for Development and Administration",
+   "poster": "Profeta Building, 1st floor, printed twice",
+   "current": "One entry only",
+   "source": "duplicate in the poster, recording it so nobody re-adds it"
+  }
+ ]
+}

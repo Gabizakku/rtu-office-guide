@@ -1,5 +1,5 @@
 {
-  "_comment": "Tours for the four offices. Photos from the group's 13 and 14 December shoots, faces blurred (tools/faces.json), turned so each scene opens facing its subject at lon 0 (tools/make_scenes.py). Captions say only what the photo shows; locations follow the group's 13 December building directory.",
+  "_comment": "Tours for the four offices. Photos from the group's 13 and 14 December shoots, faces blurred (tools/faces.json), turned so each scene opens facing its subject at lon 0 (tools/make_scenes.py). Captions say only what the photo shows. Each tour's scenes are the walk in routes.json, in order. Student Affairs carries no floor number in its captions while the wall directory and the group disagree on the floor.",
   "campus": "Mandaluyong",
   "tours": {
     "srau": {
@@ -46,15 +46,55 @@
       "scenes": [
         {
           "id": "hallway",
-          "title": "Third floor",
+          "title": "Landing",
           "image": "assets/scenes/saasu_approach.jpg",
-          "caption": "Third floor, Wellness Building, the landing and corridor leading to the Student and Alumni Services Unit",
+          "caption": "Wellness Building, a stair landing on the way to the Student and Alumni Services Unit. The stairs go up from here.",
           "hotspots": [
             {
-              "label": "Services here",
+              "lat": -8,
+              "lon": 135,
+              "label": "Up the stairs",
+              "to": "corridor"
+            }
+          ]
+        },
+        {
+          "id": "corridor",
+          "title": "Corridor",
+          "image": "assets/scenes/saasu_corridor.jpg",
+          "caption": "Wellness Building, the corridor at the top of the stairs, with the elevator behind you",
+          "hotspots": [
+            {
               "lat": -4,
+              "lon": 5,
+              "label": "To the unit door",
+              "to": "door"
+            },
+            {
+              "lat": -6,
+              "lon": -160,
+              "label": "Back to the stairs",
+              "to": "hallway"
+            }
+          ]
+        },
+        {
+          "id": "door",
+          "title": "Door",
+          "image": "assets/scenes/saasu_door.jpg",
+          "caption": "Student and Alumni Services Unit, the glass door with the citizen's charter and the office's notices",
+          "hotspots": [
+            {
+              "lat": -2,
               "lon": 0,
+              "label": "Services here",
               "action": "panel"
+            },
+            {
+              "lat": -3,
+              "lon": 100,
+              "label": "Back along the corridor",
+              "to": "corridor"
             }
           ]
         }

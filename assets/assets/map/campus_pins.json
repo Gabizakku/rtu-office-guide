@@ -1,0 +1,67 @@
+{
+ "image": "assets/map/campus_map.png",
+ "width": 2400,
+ "height": 1600,
+ "attribution": "Map data OpenStreetMap contributors, ODbL",
+ "pins": [
+  {
+   "id": "wellness",
+   "title": "Wellness Building",
+   "lat": 14.574682175,
+   "lon": 121.04230832500001,
+   "x_pct": 58.11,
+   "y_pct": 35.59
+  },
+  {
+   "id": "main_academic",
+   "title": "Main Academic Building",
+   "lat": 14.57478480909091,
+   "lon": 121.04201769090909,
+   "x_pct": 50.47,
+   "y_pct": 32.17
+  },
+  {
+   "id": "old_building",
+   "title": "Old Building",
+   "lat": 14.574546100000001,
+   "lon": 121.04155584,
+   "x_pct": 38.31,
+   "y_pct": 40.13
+  },
+  {
+   "id": "snagah",
+   "title": "Snagah Building",
+   "lat": 14.574396981818182,
+   "lon": 121.04093944545455,
+   "x_pct": 22.09,
+   "y_pct": 45.1
+  },
+  {
+   "id": "estolas",
+   "title": "Estolas Building",
+   "lat": 14.57370942857143,
+   "lon": 121.04213627142857,
+   "x_pct": 53.59,
+   "y_pct": 68.02
+  }
+ ],
+ "offices": [
+  {
+   "id": "srau",
+   "building": "wellness"
+  },
+  {
+   "id": "saasu",
+   "building": "wellness"
+  },
+  {
+   "id": "casu",
+   "building": "wellness"
+  },
+  {
+   "id": "cashier",
+   "building": "profeta",
+   "note": "Profeta Building, not drawn on OpenStreetMap, so it has no pin yet"
+  }
+ ]
+}

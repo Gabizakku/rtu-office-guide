@@ -60,11 +60,13 @@ Installing it on an iPhone, once it is open in Safari:
 
 ## What is not finished
 
-1. All four walks use the group's own 360 photos from the 13 and 14 December shoots, every face blurred. The Registrar has two scenes (the stairs in the Wellness Building, then the University Registrar's Office doors on the second floor), the Cashier has four (the front of the Profeta Building, the payment hall, the waiting area, the payment windows), Guidance has two (the lobby, then the office door) and Student Affairs has one (the third-floor landing of the Wellness Building). Each scene opens facing its subject.
-2. Office locations follow the group's 13 December building directory from the campus walk: Registrar second floor Wellness, Student Affairs third floor Wellness, Guidance (CAWO) ground floor Wellness, Cashier ground floor Profeta. Each office page notes where that differs from the 2025 charter.
-3. Every office shows its phone and email. Registrar, Guidance and Student Affairs come from the handbook's List of Offices, the Cashier's local 1324 and cdo@rtu.edu.ph come from the group.
-4. Photos the group said cannot be taken: the Main Academic Building (under construction), the Wellness Building with its name (it has no sign), the registrar's releasing area (there is none any more). Still not uploaded: inside Guidance facing the counter, and the Student Affairs window.
-5. There has been no user testing with real students yet. That is the next thing.
+1. All four walks use the group's own 360 photos from the 13 and 14 December shoots, every face blurred, and each walk goes one step at a time with an arrow, "Step 2 of 4" and the instruction on a sign. Registrar: the stairs, then the office doors. Student Affairs: the landing, the corridor at the top of the stairs, then the glass door with the office's notices. Guidance: the lobby, then the entrance. Cashier: the Profeta Building front, the payment hall, the waiting area, the windows. The walks start inside the building; nobody has photographed the outdoor approach to the Wellness Building yet.
+2. The look follows Jyra's branding sheet: RTU blue #164BB5, RTU yellow #F2E137, black and white, Bricolage Grotesque for names and information, Glacial Indifference Bold Italic for key information, and the official seal on the loading screen, the app bar and the icons. Glacial Indifference has no public Bold Italic file, so the app slants the Bold.
+3. Home has the prototype's cover and its three buttons, Campus map, Student Guidebook and Visitors Guidebook. The two guidebooks are covers only: their pages are pictures inside the prototype and go in once they are transcribed and the group has checked them.
+4. The map is drawn from OpenStreetMap, with a pin on five buildings, until the official campus map is in Drive at full size. The Profeta Building is not on OpenStreetMap, so the Cashier has no pin yet.
+5. The Directory tab lists all 79 offices of the wall directory by building and floor. Offices with no chapter in the charter show building and floor only. Every office page shows processing time, phone with locals, email and hours, with Email Office and Give Feedback buttons; appointments say to ask at the office.
+6. Still being confirmed: the floor of the Registrar and of Student Affairs, where the wall directory and the group's notes disagree. The app follows the wall directory and the charter, and says so on About.
+7. There has been no user testing with real students yet. That is the next thing.
 
 ## What feedback helps
 

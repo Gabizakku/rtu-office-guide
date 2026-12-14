@@ -28,9 +28,9 @@
       "scene_prefix": "srau",
       "description": "42 transactions are documented for this office in the Citizen's Charter 2025 (2nd ed.).",
       "location": {
-        "mandaluyong": "SRAU, second floor, Wellness Building. Documents are handed over inside the office.",
+        "mandaluyong": "Office on the second floor of the Wellness Building, where the unit was photographed during the group walk on 13 December 2026. Documents are handed over inside the office. The 2025 charter names Window 1 on the ground floor of the Main Academic Building as the securing and releasing counter, and the wall directory posts the Registrar's Office on that building's first floor. Both are true, the office is in Wellness and the counter is in the Main Academic Building.",
         "pasig": "For Pasig: SRAU Office – Window 1: Ground Floor Javier Building",
-        "summary": "SRAU, second floor, Wellness Building (Mandaluyong).",
+        "summary": "Office, second floor Wellness Building. Securing and releasing counter, Window 1, Main Academic Building ground floor (Mandaluyong).",
         "source": "Checklist of Requirements, \"Where to Secure\" column",
         "chat_note": "GTTGB APP group chat, 13 Dec 2026, 20:11: the unit is on the second floor of the Wellness Building and has no separate releasing area any more; staff hand over the papers inside the office. The 2025 charter still names Window 1, Ground Floor, Main Academic Building."
       },
@@ -5861,11 +5861,11 @@
       "scene_prefix": "saasu",
       "description": "14 transactions are documented for this office in the Citizen's Charter 2025 (2nd ed.).",
       "location": {
-        "mandaluyong": "Third floor, Wellness Building. The group also names a ground-floor window in the Main Academic Building.",
+        "mandaluyong": "Second floor, Wellness Building, which is where both the 2025 charter (p. 6, inquiries) and the building's own wall directory put student affairs.",
         "pasig": "",
-        "summary": "Third floor, Wellness Building (Mandaluyong).",
+        "summary": "Second floor, Wellness Building (Mandaluyong).",
         "source": "Checklist of Requirements, \"Where to Secure\" column",
-        "chat_note": "GTTGB APP group chat, 13 Dec 2026: at 19:31 the group named both the Main Academic Building ground floor and the Wellness Building second floor; the 20:11 building directory from the campus walk puts the office on the third floor of the Wellness Building, which the app follows. The charter title is Students and Alumni Affairs Services Unit."
+        "chat_note": "GTTGB APP group chat, 13 Dec 2026: at 19:31 the group named both the Main Academic Building ground floor and the Wellness Building second floor; the 20:11 building directory from the campus walk put the office on the third floor, which the charter and the posted wall directory both contradict, so the app now follows the second floor. The charter title is Students and Alumni Affairs Services Unit."
       },
       "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
       "hours_source": "Citizen's Charter 2025 (2nd ed.), p. 5, Service Availability Schedule",
