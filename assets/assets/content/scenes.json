@@ -1,5 +1,5 @@
 {
-  "_comment": "Tours for the four offices. Photos from the group's 13 and 14 December shoots, faces blurred (tools/faces.json), turned so each scene opens facing its subject at lon 0 (tools/make_scenes.py). Captions say only what the photo shows. Each tour's scenes are the walk in routes.json, in order. Student Affairs carries no floor number in its captions while the wall directory and the group disagree on the floor.",
+  "_comment": "Tours for the seven offices. Photos from the group's 13 and 14 December shoots and the 15 December upload (folders SRAU - SFAO, MISO, PROMENADE TO BAO), faces blurred (tools/faces.json), turned so each scene opens facing its subject at lon 0 (tools/make_scenes.py). Captions say only what the photo shows. Each tour's scenes are the walk in routes.json, in order. Student Affairs carries no floor number in its captions while the wall directory and the group disagree on the floor.",
   "campus": "Mandaluyong",
   "tours": {
     "srau": {
@@ -213,6 +213,223 @@
               "lon": 80,
               "label": "Back to waiting area",
               "to": "hallway"
+            }
+          ]
+        }
+      ]
+    },
+    "sfao": {
+      "label": "Scholarship and Financial Assistance",
+      "scenes": [
+        {
+          "id": "lobby",
+          "title": "Ground floor",
+          "image": "assets/scenes/sfao_lobby.jpg",
+          "caption": "Ground floor of the Wellness Building, the lift and the stairs to the second floor",
+          "hotspots": [
+            {
+              "lat": -3,
+              "lon": 0,
+              "label": "Up the stairs",
+              "to": "landing"
+            }
+          ]
+        },
+        {
+          "id": "landing",
+          "title": "Stairs",
+          "image": "assets/scenes/sfao_landing.jpg",
+          "caption": "Landing on the stairs of the Wellness Building, halfway up to the second floor",
+          "hotspots": [
+            {
+              "lat": -3,
+              "lon": 0,
+              "label": "Up to the second floor",
+              "to": "corridor"
+            },
+            {
+              "lat": -3,
+              "lon": -78,
+              "label": "Back to the lobby",
+              "to": "lobby"
+            }
+          ]
+        },
+        {
+          "id": "corridor",
+          "title": "Offices",
+          "image": "assets/scenes/sfao_corridor.jpg",
+          "caption": "Second floor corridor, past the offices of the Wellness Building",
+          "hotspots": [
+            {
+              "lat": -3,
+              "lon": 0,
+              "label": "To the SFAO",
+              "to": "office"
+            },
+            {
+              "lat": -3,
+              "lon": 180,
+              "label": "Back to the landing",
+              "to": "landing"
+            }
+          ]
+        },
+        {
+          "id": "office",
+          "title": "SFAO",
+          "image": "assets/scenes/sfao_office.jpg",
+          "caption": "Scholarship and Financial Assistance Unit, second floor, Wellness Building",
+          "hotspots": [
+            {
+              "lat": -2,
+              "lon": 0,
+              "label": "Services here",
+              "action": "panel"
+            },
+            {
+              "lat": -3,
+              "lon": -162,
+              "label": "Back to the corridor",
+              "to": "corridor"
+            }
+          ]
+        }
+      ]
+    },
+    "miso": {
+      "label": "Management Information System",
+      "scenes": [
+        {
+          "id": "exterior",
+          "title": "Profeta Building",
+          "image": "assets/scenes/miso_exterior.jpg",
+          "caption": "Dr. Lydia M. Profeta Building, the Management Information System Office is on its ground floor",
+          "hotspots": [
+            {
+              "lat": -2,
+              "lon": 0,
+              "label": "Go inside",
+              "to": "door"
+            }
+          ]
+        },
+        {
+          "id": "door",
+          "title": "MIC",
+          "image": "assets/scenes/miso_door.jpg",
+          "caption": "Management Information Center, the door on the ground floor corridor of the Profeta Building",
+          "hotspots": [
+            {
+              "lat": -3,
+              "lon": 95,
+              "label": "To the MISO windows",
+              "to": "office"
+            },
+            {
+              "lat": -3,
+              "lon": -78,
+              "label": "Back to the facade",
+              "to": "exterior"
+            }
+          ]
+        },
+        {
+          "id": "office",
+          "title": "MISO",
+          "image": "assets/scenes/miso_office.jpg",
+          "caption": "Management Information System Office, window on the ground floor of the Profeta Building",
+          "hotspots": [
+            {
+              "lat": -2,
+              "lon": 0,
+              "label": "Services here",
+              "action": "panel"
+            },
+            {
+              "lat": -3,
+              "lon": -104,
+              "label": "Back to the door",
+              "to": "door"
+            }
+          ]
+        }
+      ]
+    },
+    "bao": {
+      "label": "Business Affairs",
+      "scenes": [
+        {
+          "id": "promenade",
+          "title": "Promenade",
+          "image": "assets/scenes/bao_promenade.jpg",
+          "caption": "The Promenade on the campus courtyard, where the walk to the Business Affairs Office starts",
+          "hotspots": [
+            {
+              "lat": -3,
+              "lon": 0,
+              "label": "Toward BAO",
+              "to": "concourse"
+            }
+          ]
+        },
+        {
+          "id": "concourse",
+          "title": "Concourse",
+          "image": "assets/scenes/bao_concourse.jpg",
+          "caption": "Covered concourse leading to the Business Affairs Office on the ground floor",
+          "hotspots": [
+            {
+              "lat": -3,
+              "lon": 0,
+              "label": "To the entrance",
+              "to": "entrance"
+            },
+            {
+              "lat": -3,
+              "lon": 128,
+              "label": "Back to the Promenade",
+              "to": "promenade"
+            }
+          ]
+        },
+        {
+          "id": "entrance",
+          "title": "Entrance",
+          "image": "assets/scenes/bao_entrance.jpg",
+          "caption": "Business Affairs Office info board on the covered walk, ground floor, Old Building",
+          "hotspots": [
+            {
+              "lat": -2,
+              "lon": 54,
+              "label": "To the BAO door",
+              "to": "office"
+            },
+            {
+              "lat": -3,
+              "lon": 133,
+              "label": "Back to the concourse",
+              "to": "concourse"
+            }
+          ]
+        },
+        {
+          "id": "office",
+          "title": "BAO",
+          "image": "assets/scenes/bao_office.jpg",
+          "caption": "Business Affairs Office, the door signed Room 2, ground floor, Old Building",
+          "hotspots": [
+            {
+              "lat": -2,
+              "lon": 0,
+              "label": "Services here",
+              "action": "panel"
+            },
+            {
+              "lat": -3,
+              "lon": -54,
+              "label": "Back to the entrance",
+              "to": "entrance"
             }
           ]
         }

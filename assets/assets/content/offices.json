@@ -6,7 +6,7 @@
     "pages": 635,
     "url": "https://rtu.edu.ph/citizens-charter"
   },
-  "generated": "2026-12-13T17:35:44+08:00",
+  "generated": "2026-12-15T23:41:10+08:00",
   "note": "Every service entry is transcribed from the handbook. \"source_pages\" are PDF page numbers.",
   "service_availability": {
     "all_offices": "Monday to Friday, 8:00 AM to 5:00 PM",
@@ -7898,6 +7898,2747 @@
       "charter_title": "COUNSELING AND ASSESSMENT SERVICES UNIT"
     },
     {
+      "id": "sfao",
+      "name": "Scholarship and Financial Assistance Unit",
+      "short_name": "Scholarship",
+      "tagline": "Scholarship & Financial Assistance",
+      "scene_prefix": "sfao",
+      "description": "14 transactions are documented for this office in the Citizen's Charter 2025 (2nd ed.).",
+      "location": {
+        "mandaluyong": "Office on the second floor of the Wellness Building, photographed during the group walk on 15 December 2026 beside SRAU and the URO Registrar's Office. The 2025 charter's Where to Secure column and the wall directory put the Scholarship and Grant Office at the Main Academic Building, while the group's own campus walk found it in Wellness.",
+        "pasig": "",
+        "summary": "Office, second floor Wellness Building (Mandaluyong).",
+        "source": "Checklist of Requirements, \"Where to Secure\" column",
+        "chat_note": "GTTGB APP group chat, 13 Dec 2026, 20:11: SFAO, Wellness Building second floor; the 15 Dec 2026 group walk climbed Wellness to the second floor and ended at the SFAO office. The 2025 charter (p. 138) lists the unit at the Main Academic Building ground floor."
+      },
+      "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
+      "hours_source": "Citizen's Charter 2025 (2nd ed.), p. 5, Service Availability Schedule",
+      "contact": {
+        "phone": "8534-8267 loc. 1245",
+        "email": "scholarship@rtu.edu.ph",
+        "note": "From the List of Offices, p. 632 of the handbook."
+      },
+      "source_pages": [
+        139,
+        170
+      ],
+      "services": [
+        {
+          "id": "sfao-01",
+          "no": 1,
+          "title": "Scholarship Recognition of Scholar – Graduates",
+          "description": "Submission of applications for scholarship recognition by scholar-graduates",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens",
+          "who_may_avail": "Undergraduate Graduating Scholar-Students",
+          "requirements": [
+            {
+              "item": "1. RTU-OVPASA-OSAAS-SFAU-F002: Scholar- Graduate Recognition Application Form (1 original copy)",
+              "where_to_secure": "Scholarship and Financial Assistance Unit (MAB Ground floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Certificate of Scholarship (1 original copy)",
+              "where_to_secure": "Sponsors (private or government agencies)",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Submit the following requirements • RTU-OVPASA- OSAAS-SFAU- F002: Scholar- Graduate Recognition Application Form • Certificate of Scholarship",
+              "agency_action": "1.1 Receive the required documents and check for completeness",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "2. Attend the recognition rites ceremony",
+              "agency_action": "2.1 Prepare the list and certificates of scholar-graduates",
+              "fees": "None",
+              "processing_time": "2 days",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.2 Awarding medals and certificates during the recognition rites ceremony",
+              "fees": "None",
+              "processing_time": "4 hours",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "2 days, 4 hours and 2 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Staff/Head",
+            "None"
+          ],
+          "release": "1. Submit the following requirements • RTU-OVPASA- OSAAS-SFAU- F002: Scholar- Graduate Recognition Application Form • Certificate of Scholarship. 1.1 Receive the required documents and check for completeness",
+          "source_pages": [
+            139,
+            140
+          ]
+        },
+        {
+          "id": "sfao-02",
+          "no": 2,
+          "title": "Online Scholarship Recognition of Scholar – Graduates",
+          "description": "Submission of applications for scholarship recognition by scholar-graduates",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens",
+          "who_may_avail": "Undergraduate Graduating Scholar-Students",
+          "requirements": [
+            {
+              "item": "1. RTU-OVPASA-OSAAS-SFAU-F002: Scholar- Graduate Recognition Application Form (1 original copy)",
+              "where_to_secure": "www.rtu.edu.ph",
+              "kind": "item"
+            },
+            {
+              "item": "2. Certificate of Scholarship (1 original copy)",
+              "where_to_secure": "Sponsors (private or government agencies)",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "3. Download and secure the scholar-graduate recognition application form from www.rtu.edu.ph and submit the following requirements to scholarship@rtu.edu.ph • RTU-OVPASA- OSAAS-SFAU- F002: Scholar- Graduate Recognition Application Form one (1 pdf copy) • Certificate of Scholarship one (1 scan copy)",
+              "agency_action": "3.1 Receive the required documents and check for completeness",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "4. Attend the recognition rites ceremony",
+              "agency_action": "4.1 Prepare the list and certificates of scholar-graduates",
+              "fees": "None",
+              "processing_time": "2 days",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "4.2 Awarding medals and certificates during the recognition rites ceremony",
+              "fees": "None",
+              "processing_time": "4 hours",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "2 days, 4 hours and 2 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Staff/Head",
+            "None"
+          ],
+          "release": "3. Download and secure the scholar-graduate recognition application form from www.rtu.edu.ph and submit the following requirements to scholarship@rtu.edu.ph • RTU-OVPASA- OSAAS-SFAU- F002: Scholar- Graduate Recognition Application Form one (1 pdf copy) • Certificate of Scholarship one (1 scan copy). 3.1 Receive the required documents and check for completeness",
+          "source_pages": [
+            141,
+            142
+          ]
+        },
+        {
+          "id": "sfao-03",
+          "no": 3,
+          "title": "Filing of Leave of Absence (LOA) Appeal",
+          "description": "Filing for Appeal of Leave of Absence (LOA) for students with unfiled LOA",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens",
+          "who_may_avail": "Students who did not file a leave of absence (LOA)",
+          "requirements": [
+            {
+              "item": "1. Sales invoice (1 photocopy)",
+              "where_to_secure": "Cash Disbursement Office (Lydia Profeta Bldg. Ground floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. RTU-OVPASA-OSAAS-SFAU-F003: Request for Leave of Absence (LOA) Appeal Form (1 original copy and photocopy)",
+              "where_to_secure": "Scholarship and Financial Assistance Unit (MAB Ground floor)",
+              "kind": "item"
+            },
+            {
+              "item": "3. Explanation letter for late filing of LOA (1 original copy)",
+              "where_to_secure": "Client",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Pay the LOA appeal fee at the Cash Disbursement Office",
+              "agency_action": "1.1 Receive the payment and issue the sales invoice",
+              "fees": "PHP 250.00",
+              "processing_time": "2 minutes",
+              "person": "CDO Staff"
+            },
+            {
+              "client_step": "2. Secure and submit the following requirements to the Scholarship and Financial Assistance Unit • RTU-OVPASA- OSAAS-SFAU- F003: Request for Leave of Absence (LOA) Appeal Form (1 original copy and photocopy) • Sales invoice (1 photocopy) • Explanation letter for late filing of LOA (1 original copy)",
+              "agency_action": "2.1 Receive the required documents and check for completeness",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.2 Give the signed photocopy of the LOA appeal form",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SFAU Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.3 File all required documents submitted",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [
+            "PHP 250.00"
+          ],
+          "fees_total": "PHP 250.00",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "CDO Staff",
+            "SFAU Staff/Head",
+            "SFAU Head"
+          ],
+          "release": "2. Secure and submit the following requirements to the Scholarship and Financial Assistance Unit • RTU-OVPASA- OSAAS-SFAU- F003: Request for Leave of Absence (LOA) Appeal Form (1 original copy and photocopy) • Sales invoice (1 photocopy) • Explanation letter for late filing of LOA (1 original copy). 2.1 Receive the required documents and check for completeness",
+          "source_pages": [
+            143,
+            144
+          ]
+        },
+        {
+          "id": "sfao-04",
+          "no": 4,
+          "title": "Online Filing of Leave of Absence (LOA) Appeal",
+          "description": "Filing for Appeal of Leave of Absence (LOA) for students with unfiled LOA",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens",
+          "who_may_avail": "Students who did not file a leave of absence (LOA)",
+          "requirements": [
+            {
+              "item": "1. Sales invoice (1 photocopy)",
+              "where_to_secure": "Cash Disbursement Office (Lydia Profeta Bldg. Ground floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. RTU-OVPASA-OSAAS-SFAU-F003: Request for Leave of Absence (LOA) Appeal Form (1 original copy and photocopy)",
+              "where_to_secure": "www.rtu.edu.ph",
+              "kind": "item"
+            },
+            {
+              "item": "3. Explanation letter for late filing of LOA (1 original copy)",
+              "where_to_secure": "Client",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Pay the LOA appeal fee at the Cash Disbursement Office 2. Download and secure the LOA appeal form from www.rtu.edu.ph and submit the",
+              "agency_action": "1.1 Receive the payment and issue the sales invoice 2.1 Receive the required documents and check for completeness",
+              "fees": "PHP 250.00 None",
+              "processing_time": "PROCESSING TIME PERSON RESPONSIBLE",
+              "person": ""
+            },
+            {
+              "client_step": "following requirements to scholarship@rtu.edu.ph • RTU-OVPASA- OSAAS-SFAU- F003: Request for Leave of Absence (LOA) Appeal Form (1 pdf copy) • Sales invoice (1 scan copy) • Explanation letter for late filing of LOA (1 scan copy)",
+              "agency_action": "2.2 Send back the signed copy of the LOA appeal form",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SFAU Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.3 File all required documents submitted",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [
+            "PHP 250.00"
+          ],
+          "fees_total": "PHP 250.00",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Head",
+            "SFAU Staff/Head"
+          ],
+          "release": "1. Pay the LOA appeal fee at the Cash Disbursement Office 2. Download and secure the LOA appeal form from www.rtu.edu.ph and submit the. 1.1 Receive the payment and issue the sales invoice 2.1 Receive the required documents and check for completeness",
+          "source_pages": [
+            145,
+            146
+          ]
+        },
+        {
+          "id": "sfao-05",
+          "no": 5,
+          "title": "Free Higher Education (FHE) Re-Tagging",
+          "description": "Process of manual Free Higher Education re-tagging",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens Students who have regained good academic standing after academic warning or",
+          "who_may_avail": "probation, transferees with good academic standing, and returnees (absent for not more than one year)",
+          "requirements": [
+            {
+              "item": "1. Grades (electronic copy)",
+              "where_to_secure": "Student portal",
+              "kind": "item"
+            },
+            {
+              "item": "2. RTU-OVPASA-OSAAS-SFAU-F001: FHE Re- Tagging Form (1 electronic copy)",
+              "where_to_secure": "Scholarship and Financial Assistance Unit (MAB Ground floor)",
+              "kind": "item"
+            },
+            {
+              "item": "3. RTU-OVPASA-OSAAS-SFAU-F008: FHE Statement and Agreement Form (1 PDF/JPEG/PNG copy)",
+              "where_to_secure": "",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Present the electronic copy of grades to the Scholarship and Financial Assistance Unit",
+              "agency_action": "1.1 Check and assess the grades",
+              "fees": "",
+              "processing_time": "None",
+              "person": "3 minutes"
+            },
+            {
+              "client_step": "",
+              "agency_action": "1.2 Distribute RTU- OVPASA-OSAAS- SFAU-F008: FHE Statement and Agreement Form",
+              "fees": "",
+              "processing_time": "",
+              "person": ""
+            },
+            {
+              "client_step": "",
+              "agency_action": "1.3 Provide QR code for FHE Re-Tagging Form (RTU- OVPASA-OSAAS- SFAU-F001)",
+              "fees": "",
+              "processing_time": "",
+              "person": ""
+            },
+            {
+              "client_step": "2. Scan the QR code to fill out the RTU- OVPASA-OSAAS- SFAU-F001: FHE Re- Tagging Form via Google form. • Before submitting the RTU- OVPASA-OSAAS- SFAU-F001: FHE Re-Tagging Form via Google Forms, you must submit the RTU- OVPASA-OSAAS- SFAU-F008: FHE Statement and Agreement Form (electronic copy) in the same Google Form",
+              "agency_action": "2.1 Check the responses for completeness and re-tag FHE",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "3 minutes",
+            "SFAU Staff/Head",
+            "None"
+          ],
+          "release": "2. Scan the QR code to fill out the RTU- OVPASA-OSAAS- SFAU-F001: FHE Re- Tagging Form via Google form. • Before submitting the RTU- OVPASA-OSAAS- SFAU-F001: FHE Re-Tagging Form via Google Forms, you must submit the RTU- OVPASA-OSAAS- SFAU-F008: FHE Statement and Agreement Form (electronic copy) in the same Google Form. 2.1 Check the responses for completeness and re-tag FHE",
+          "source_pages": [
+            147,
+            148
+          ]
+        },
+        {
+          "id": "sfao-06",
+          "no": 6,
+          "title": "Online Free Higher Education (FHE) Re-Tagging",
+          "description": "Process of manual Free Higher Education re-tagging",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens Students who have regained good academic standing after academic warning or",
+          "who_may_avail": "probation, transferees with good academic standing, and returnees (absent for not more than one year)",
+          "requirements": [
+            {
+              "item": "1. RTU-OVPASA-OSAAS-SFAU-F001: FHE Re- Tagging Form (1 electronic copy)",
+              "where_to_secure": "www.rtu.edu.ph",
+              "kind": "item"
+            },
+            {
+              "item": "2. RTU-OVPASA-OSAAS-SFAU-F008: FHE Statement and Agreement Form (1 scan copy)",
+              "where_to_secure": "",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Secure the FHE-re- tagging form link from www.rtu.edu.ph and submit the following requirements to scholarship@rtu.edu.ph • RTU-OVPASA- OSAAS-SFAU- F008: FHE Statement and Agreement Form (1 scan copy)",
+              "agency_action": "1.1 Receive the required documents and check for completeness",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "1.2 Check and assess the grades",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "2. Wait for the confirmation email from SFAU and check the student portal and click the compute and print in the registration form icon",
+              "agency_action": "2.1 Tag the FHE grants and email the client for the confirmation of re-tagging",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Staff/Head",
+            "None"
+          ],
+          "release": "1. Secure the FHE-re- tagging form link from www.rtu.edu.ph and submit the following requirements to scholarship@rtu.edu.ph • RTU-OVPASA- OSAAS-SFAU- F008: FHE Statement and Agreement Form (1 scan copy). 1.1 Receive the required documents and check for completeness",
+          "source_pages": [
+            149,
+            150
+          ]
+        },
+        {
+          "id": "sfao-07",
+          "no": 7,
+          "title": "Request to Avail Scholarship Grants Within the University",
+          "description": "Process of manual Free Higher Education re-tagging",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens",
+          "who_may_avail": "Students who are enrolled in the University",
+          "requirements": [
+            {
+              "item": "1. Grades (1 photocopy)",
+              "where_to_secure": "Student Portal",
+              "kind": "item"
+            },
+            {
+              "item": "2. Registration Form (1 photocopy)",
+              "where_to_secure": "Management and Information System Office (Lydia Profeta",
+              "kind": "item"
+            },
+            {
+              "item": "3. Letter of Intent of Academic Scholar (1 original copy)",
+              "where_to_secure": "Bldg. Ground floor)",
+              "kind": "item"
+            },
+            {
+              "item": "4. Service Record of Employee (1 original or photocopy)",
+              "where_to_secure": "Client HRMO-CBU (Lydia Profeta Bldg. 3rd floor)",
+              "kind": "item"
+            },
+            {
+              "item": "5. RTU-OVPASA-OSAAS-SFAU-F004: Scholarship Pooling Form (1 original copy)",
+              "where_to_secure": "Scholarship and Financial Assistance Unit (MAB Ground floor)",
+              "kind": "item"
+            },
+            {
+              "item": "6. RTU-OVPASA-OSAAS-SFAU-F005: University Scholarship Application Form (1 original copy)",
+              "where_to_secure": "Scholarship and Financial Assistance Unit (MAB Ground floor)",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Proceed to Scholarship and Financial Assistance Unit for application",
+              "agency_action": "1.1 Interview and approval of the scholarship grant",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "1.2 Distribute the forms",
+              "fees": "",
+              "processing_time": "",
+              "person": ""
+            },
+            {
+              "client_step": "2. Secure and submit the following requirements 3. • Grades (1 photocopy) • Registration Form after the tagging of scholarship grant (1 photocopy) • Letter of Intent of Academic Scholar (1 original copy) • Service Record of Employee Grants (1 original or photocopy) • RTU-OVPASA- OSAAS-SFAU- F004: Scholarship Pooling Form (1 original copy) • RTU-OVPASA- OSAAS-SFAU- F005: University Scholarship Application Form (1 original copy)",
+              "agency_action": "check for completeness",
+              "fees": "",
+              "processing_time": "",
+              "person": ""
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.1 Receive the required documents and",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "3.2 Tag the scholarship grant in the RTU portal",
+              "fees": "",
+              "processing_time": "",
+              "person": ""
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "10 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Staff/Head",
+            "None"
+          ],
+          "release": "2.1 Receive the required documents and",
+          "source_pages": [
+            151,
+            153
+          ]
+        },
+        {
+          "id": "sfao-08",
+          "no": 8,
+          "title": "Online Request to Avail Scholarship Grants Within the University",
+          "description": "Request in availing scholarship grants within the University",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens",
+          "who_may_avail": "Students who are enrolled in the University",
+          "requirements": [
+            {
+              "item": "1. Grades (1 scan copy)",
+              "where_to_secure": "Student Portal",
+              "kind": "item"
+            },
+            {
+              "item": "2. Registration Form (1 scan copy)",
+              "where_to_secure": "Management and Information System Office (Lydia Profeta",
+              "kind": "item"
+            },
+            {
+              "item": "3. Letter of Intent of Academic Scholar (1 pdf copy)",
+              "where_to_secure": "Bldg. Ground floor)",
+              "kind": "item"
+            },
+            {
+              "item": "4. Service Record of Employee (1 scan copy)",
+              "where_to_secure": "Client",
+              "kind": "item"
+            },
+            {
+              "item": "5. RTU-OVPASA-OSAAS-SFAU-F004: Scholarship Pooling Form (1 pdf copy)",
+              "where_to_secure": "HRMO-CBU (Lydia Profeta Bldg. 3rd floor) Email of SFAU: scholarship@rtu.edu.ph",
+              "kind": "item"
+            },
+            {
+              "item": "6. RTU-OVPASA-OSAAS-SFAU-F005: University Scholarship Application Form (1 pdf copy)",
+              "where_to_secure": "",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Email the SFAU at scholarship@rtu.edu.ph to express your interest in applying for scholarship grants and wait for response",
+              "agency_action": "1.1 Received the email, and scheduled an online interview",
+              "fees": "",
+              "processing_time": "None None",
+              "person": "2 minutes"
+            },
+            {
+              "client_step": "2. Wait for the email regarding scheduled interview",
+              "agency_action": "2.2 Send the list of required documents after a successful interview",
+              "fees": "None",
+              "processing_time": "",
+              "person": ""
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.1 Interview the client via g meet/zoom",
+              "fees": "",
+              "processing_time": "",
+              "person": "5 minutes"
+            },
+            {
+              "client_step": "3. Secure and submit the following requirements to scholarship@rtu.edu.ph • Grades (1 scan copy) • Registration Form after the tagging of scholarship grant (1 scan copy) • Letter of Intent of Academic Scholar (1 pdf copy) • Service Record of Employee Grants (1 scan copy) • RTU-OVPASA- OSAAS-SFAU- F004: Scholarship Pooling Form (1 pdf copy) • RTU-OVPASA- OSAAS-SFAU- F005: University Scholarship",
+              "agency_action": "3.1 Receive the required documents and check for completeness",
+              "fees": "None",
+              "processing_time": "3 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "3.2 Tag the scholarship grant in the RTU portal",
+              "fees": "None",
+              "processing_time": "",
+              "person": ""
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "10 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "2 minutes",
+            "5 minutes",
+            "SFAU Staff/Head"
+          ],
+          "release": "3. Secure and submit the following requirements to scholarship@rtu.edu.ph • Grades (1 scan copy) • Registration Form after the tagging of scholarship grant (1 scan copy) • Letter of Intent of Academic Scholar (1 pdf copy) • Service Record of Employee Grants (1 scan copy) • RTU-OVPASA- OSAAS-SFAU- F004: Scholarship Pooling Form (1 pdf copy) • RTU-OVPASA- OSAAS-SFAU- F005: University Scholarship. 3.1 Receive the required documents and check for completeness",
+          "source_pages": [
+            154,
+            156
+          ]
+        },
+        {
+          "id": "sfao-09",
+          "no": 9,
+          "title": "Partnership with The External Sponsors",
+          "description": "Process of manual Free Higher Education re-tagging",
+          "classification": "Complex",
+          "type_of_transaction": "G2B – Government to Business & G2C – Government to Citizens Local or International agencies or individuals, Students who are enrolled in the",
+          "who_may_avail": "University",
+          "requirements": [
+            {
+              "item": "1. Certificate of Indigence/ Affidavit of non-filing of ITR (1 original copy)",
+              "where_to_secure": "Notary Public Office",
+              "kind": "item"
+            },
+            {
+              "item": "2. Grades (1 photocopy)",
+              "where_to_secure": "RTU Student Portal",
+              "kind": "item"
+            },
+            {
+              "item": "3. Registration Form (1 photocopy)",
+              "where_to_secure": "Management Information System Office (Lydia Profeta Bldg,",
+              "kind": "item"
+            },
+            {
+              "item": "4. Partnership Agreement (1 original copy and 1 photocopy)",
+              "where_to_secure": "Ground floor) Scholarship and Financial Assistance Unit (MAB Ground",
+              "kind": "item"
+            },
+            {
+              "item": "5. RTU-OVPASA-OSAAS-SFAU-F006: External Sponsors Scholarship Application Form (1 original copy)",
+              "where_to_secure": "floor) Scholarship and Financial Assistance Unit (MAB Ground floor)",
+              "kind": "item"
+            },
+            {
+              "item": "6. Data Sharing Agreement Form (1 original copy)",
+              "where_to_secure": "Data Privacy Office (Estolas Bldg, 2nd floor)",
+              "kind": "item"
+            },
+            {
+              "item": "7. Non- Disclosure Agreement (1 original copy)",
+              "where_to_secure": "Data Privacy Office (Estolas Bldg, 2nd floor)",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Present or submit the proposed scholarship program’s objective and guidelines to the Scholarship and Financial Assistance Unit",
+              "agency_action": "1.1 Assess the sponsor's interest and eligibility",
+              "fees": "None",
+              "processing_time": "6 hours",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "1.2 Prepare a formal partnership agreement that clearly defines the roles and responsibilities of both parties",
+              "fees": "None",
+              "processing_time": "",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "2. Submit the Partnership Agreement",
+              "agency_action": "2.1 Implement the scholarship program according to the agreed-upon terms",
+              "fees": "None",
+              "processing_time": "2 days",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.2 Post the opportunities and requirements of the sponsors to the official website and Facebook page of RTU",
+              "fees": "None",
+              "processing_time": "",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "3. Applicant must secure and submits the following requirements: • Certificate of Indigence/ Affidavit of non- filing of ITR (1 original copy) • Grades (1 photocopy) • Registration Form (1 photocopy) • RTU-OVPASA- OSAAS-SFAU- F006: External Sponsors Scholarship Application Form (1 original copy) • Data Sharing Agreement Form (1 original copy)",
+              "agency_action": "3.1 Received and evaluate the requirements",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "SFAU Staff/Head Data Privacy Office (DPO)"
+            },
+            {
+              "client_step": "4. Approved and submit the non-disclosure agreement",
+              "agency_action": "4.1 Prepare and submit the list of qualified applicants and required documents",
+              "fees": "None",
+              "processing_time": "1 day",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "4.2 Post the list of qualified applicants on the official RTU website",
+              "fees": "None",
+              "processing_time": "",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "3 days, 6 hours and 5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Staff/Head",
+            "SFAU Staff/Head Data Privacy Office (DPO)",
+            "None"
+          ],
+          "release": "3. Applicant must secure and submits the following requirements: • Certificate of Indigence/ Affidavit of non- filing of ITR (1 original copy) • Grades (1 photocopy) • Registration Form (1 photocopy) • RTU-OVPASA- OSAAS-SFAU- F006: External Sponsors Scholarship Application Form (1 original copy) • Data Sharing Agreement Form (1 original copy). 3.1 Received and evaluate the requirements",
+          "source_pages": [
+            157,
+            159
+          ]
+        },
+        {
+          "id": "sfao-10",
+          "no": 10,
+          "title": "Partnership with The External Sponsors (Online)",
+          "description": "Process of manual Free Higher Education re-tagging",
+          "classification": "Complex",
+          "type_of_transaction": "G2B – Government to Business & G2C – Government to Citizens Local or International agencies or individuals, Students who are enrolled in the",
+          "who_may_avail": "University",
+          "requirements": [
+            {
+              "item": "1. Certificate of Indigence/ Affidavit of non-filing of ITR (1 original copy)",
+              "where_to_secure": "Notary Public Office",
+              "kind": "item"
+            },
+            {
+              "item": "2. Grades (1 photocopy)",
+              "where_to_secure": "RTU Student Portal",
+              "kind": "item"
+            },
+            {
+              "item": "3. Registration Form (1 photocopy)",
+              "where_to_secure": "Management Information System Office (Lydia Profeta Bldg,",
+              "kind": "item"
+            },
+            {
+              "item": "4. Partnership Agreement (1 original copy and 1 photocopy)",
+              "where_to_secure": "Ground floor) Scholarship and Financial Assistance Unit (MAB Ground",
+              "kind": "item"
+            },
+            {
+              "item": "5. RTU-OVPASA-OSAAS-SFAU-F006: External Sponsors Scholarship Application Form (1 original copy)",
+              "where_to_secure": "floor) Scholarship and Financial Assistance Unit (MAB Ground floor)",
+              "kind": "item"
+            },
+            {
+              "item": "6. Data Sharing Agreement Form (1 original copy)",
+              "where_to_secure": "Data Privacy Office (Estolas Bldg, 2nd floor)",
+              "kind": "item"
+            },
+            {
+              "item": "7. Non- Disclosure Agreement (1 original copy)",
+              "where_to_secure": "Data Privacy Office (Estolas Bldg, 2nd floor)",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Submit the proposed scholarship program’s objective and guidelines to the Scholarship and Financial Assistance Unit email scholarship@rtu.edu.ph",
+              "agency_action": "1.1 Assess the sponsor's interest and eligibility",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "SFAU Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "1.2 Prepare a formal partnership agreement",
+              "fees": "None",
+              "processing_time": "",
+              "person": "SFAU Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "1.3 Indorse the partnership agreement to the Legal Office for review",
+              "fees": "None",
+              "processing_time": "2 days",
+              "person": "Office of the Legal Affairs (OLA)"
+            },
+            {
+              "client_step": "2. Submit the Partnership Agreement",
+              "agency_action": "2.1 Implement the scholarship program according to the agreed-upon terms",
+              "fees": "None",
+              "processing_time": "2 days",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.2 Post the opportunities and requirements of the sponsors to the official website and Facebook page of RTU",
+              "fees": "None",
+              "processing_time": "",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "3. Applicant must secure and submits the following requirements: • Certificate of Indigence/ Affidavit of non- filing of ITR (1 original copy) • Grades (1 photocopy) • Registration Form (1 photocopy) • RTU-OVPASA- OSAAS-SFAU- F006: External Sponsors Scholarship Application Form (1 original copy) • Data Sharing Agreement Form (1 original copy)",
+              "agency_action": "3.1 Received and evaluate the requirements",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "SFAU Staff/Head Data Privacy Office (DPO)"
+            },
+            {
+              "client_step": "4. Approved and submit the non-disclosure agreement",
+              "agency_action": "4.1 Prepare and submit the list of qualified applicants and required documents",
+              "fees": "None",
+              "processing_time": "8 hours",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "4.2 Post the list of qualified applicants on the official RTU website",
+              "fees": "None",
+              "processing_time": "",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "10 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Head",
+            "Office of the Legal Affairs (OLA)",
+            "SFAU Staff/Head",
+            "SFAU Staff/Head Data Privacy Office (DPO)",
+            "None"
+          ],
+          "release": "3. Applicant must secure and submits the following requirements: • Certificate of Indigence/ Affidavit of non- filing of ITR (1 original copy) • Grades (1 photocopy) • Registration Form (1 photocopy) • RTU-OVPASA- OSAAS-SFAU- F006: External Sponsors Scholarship Application Form (1 original copy) • Data Sharing Agreement Form (1 original copy). 3.1 Received and evaluate the requirements",
+          "source_pages": [
+            160,
+            162
+          ]
+        },
+        {
+          "id": "sfao-11",
+          "no": 11,
+          "title": "Scholarship Grant Renewal",
+          "description": "Submission of requirements for scholarship renewal",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens",
+          "who_may_avail": "Scholar Students who are enrolled in the University",
+          "requirements": [
+            {
+              "item": "1. Grades (1 photocopy)",
+              "where_to_secure": "RTU student portal",
+              "kind": "item"
+            },
+            {
+              "item": "2. Registration Form (1 photocopy)",
+              "where_to_secure": "Management Information System Office (Lydia Profeta Bldg",
+              "kind": "item"
+            },
+            {
+              "item": "3. RTU-OVPASA-OSAAS-SFAU-F007: Scholarship Renewal Form (1 original copy)",
+              "where_to_secure": "Ground floor) Scholarship and Financial Assistance Unit (MAB Ground floor)",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Proceed to the Scholarship and Financial Assistance Unit",
+              "agency_action": "1.1 Distribute and control form",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "2. Secure and submit complete requirements • Grades (1 photocopy) • Registration Form (1 photocopy) RTU-OVPASA- OSAAS-SFAU-F007: Scholarship Renewal Form (1 original copy)",
+              "agency_action": "2.1 Receive the required documents and check for completeness",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.2 Tag the scholarship grant in the RTU porta",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.3 File all required documents submitted",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Staff/Head",
+            "None"
+          ],
+          "release": "2. Secure and submit complete requirements • Grades (1 photocopy) • Registration Form (1 photocopy) RTU-OVPASA- OSAAS-SFAU-F007: Scholarship Renewal Form (1 original copy). 2.1 Receive the required documents and check for completeness",
+          "source_pages": [
+            163,
+            164
+          ]
+        },
+        {
+          "id": "sfao-12",
+          "no": 12,
+          "title": "Scholarship Grant Renewal (Online)",
+          "description": "Submission of requirements for scholarship renewal",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens",
+          "who_may_avail": "Scholar Students who are enrolled in the University",
+          "requirements": [
+            {
+              "item": "1. Grades (1 scan copy)",
+              "where_to_secure": "RTU student portal",
+              "kind": "item"
+            },
+            {
+              "item": "2. Registration Form (1 scan copy)",
+              "where_to_secure": "Management Information System Office (Lydia Profeta Bldg",
+              "kind": "item"
+            },
+            {
+              "item": "3. RTU-OVPASA-OSAAS-SFAU-F007: Scholarship Renewal Form (1 pdf copy)",
+              "where_to_secure": "Ground floor) www.rtu.edu.ph",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Download the “Scholarship Grant Renewal Form” which is posted on the RTU website and submit the following requirements to the scholarship@rtu.edu.ph • Grades (1 scan copy) • Registration Form (1 scan copy) • RTU-OVPASA- OSAAS-SFAU- F007: Scholarship Renewal Form (1 pdf copy)",
+              "agency_action": "1.1 Receive the required documents and check for completeness",
+              "fees": "None",
+              "processing_time": "2 minute",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "2. Wait for the email of the SFAU for the confirmation of tagging of the grants",
+              "agency_action": "2.1 Tag the scholarship grant in the RTU portal and email the client",
+              "fees": "None",
+              "processing_time": "3 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.2 File all required documents submitted",
+              "fees": "None",
+              "processing_time": "",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Staff/Head",
+            "None"
+          ],
+          "release": "1. Download the “Scholarship Grant Renewal Form” which is posted on the RTU website and submit the following requirements to the scholarship@rtu.edu.ph • Grades (1 scan copy) • Registration Form (1 scan copy) • RTU-OVPASA- OSAAS-SFAU- F007: Scholarship Renewal Form (1 pdf copy). 1.1 Receive the required documents and check for completeness",
+          "source_pages": [
+            165,
+            166
+          ]
+        },
+        {
+          "id": "sfao-13",
+          "no": 13,
+          "title": "Request for Free Higher Education (FHE) Voluntary Opt Out",
+          "description": "Submission of requirements for scholarship renewal",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens",
+          "who_may_avail": "Scholar Students who are enrolled in the University",
+          "requirements": [
+            {
+              "item": "1. RTU-OVPASA-OSAAS-SFAU-F010: FREE HIGHER EDUCATION (FHE) Voluntary Opt-Out Form (1 original copy)",
+              "where_to_secure": "Scholarship and Financial Assistance Unit (MAB Ground floor)",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Proceed to the Scholarship and Financial Assistance Unit",
+              "agency_action": "1.1 Distribute and control form",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "2. Secure and submit the form to the Scholarship and Financial Assistance Unit. (1) RTU-OVPASA- OSAAS-SFAU-F010: FREE HIGHER EDUCATION (FHE) Voluntary Opt-Out Form",
+              "agency_action": "2.1 Receive the required documents and check for completeness",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.2 File the required documents submitted",
+              "fees": "None",
+              "processing_time": "1 minutes",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Staff/Head",
+            "None"
+          ],
+          "release": "2. Secure and submit the form to the Scholarship and Financial Assistance Unit. (1) RTU-OVPASA- OSAAS-SFAU-F010: FREE HIGHER EDUCATION (FHE) Voluntary Opt-Out Form. 2.1 Receive the required documents and check for completeness",
+          "source_pages": [
+            167,
+            168
+          ]
+        },
+        {
+          "id": "sfao-14",
+          "no": 14,
+          "title": "Online Request for Free Higher Education (FHE) Voluntary Opt Out",
+          "description": "Submission of requirements for scholarship renewal",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizens",
+          "who_may_avail": "Scholar Students who are enrolled in the University",
+          "requirements": [
+            {
+              "item": "1. RTU-OVPASA-OSAAS-SFAU-F010: FREE HIGHER EDUCATION (FHE) Voluntary Opt-Out Form (1 scan copy)",
+              "where_to_secure": "Scholarship and Financial Assistance Unit (MAB Ground floor)",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Sen an email to the scholarship@rtu.edu.ph",
+              "agency_action": "1.1 Review the email and send the requirements for voluntary opt out",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SFAU Staff/Head"
+            },
+            {
+              "client_step": "regarding the voluntary payment of the tuition fee",
+              "agency_action": "",
+              "fees": "",
+              "processing_time": "",
+              "person": ""
+            },
+            {
+              "client_step": "2. Secure and submit the following requirement to the scholarship@rtu.edu.ph • RTU-OVPASA- OSAAS-SFAU- F010: FREE HIGHER",
+              "agency_action": "2.1 Receive the required documents and check for completeness",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SFAU Staff/Head"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SFAU Staff/Head"
+          ],
+          "release": "2. Secure and submit the following requirement to the scholarship@rtu.edu.ph • RTU-OVPASA- OSAAS-SFAU- F010: FREE HIGHER. 2.1 Receive the required documents and check for completeness",
+          "source_pages": [
+            169,
+            170
+          ]
+        }
+      ],
+      "service_count": 14,
+      "transactions": [
+        "Scholarship Recognition of Scholar – Graduates",
+        "Online Scholarship Recognition of Scholar – Graduates",
+        "Filing of Leave of Absence (LOA) Appeal",
+        "Online Filing of Leave of Absence (LOA) Appeal",
+        "Free Higher Education (FHE) Re-Tagging",
+        "Online Free Higher Education (FHE) Re-Tagging",
+        "Request to Avail Scholarship Grants Within the University",
+        "Online Request to Avail Scholarship Grants Within the University",
+        "Partnership with The External Sponsors",
+        "Partnership with The External Sponsors (Online)",
+        "Scholarship Grant Renewal",
+        "Scholarship Grant Renewal (Online)",
+        "Request for Free Higher Education (FHE) Voluntary Opt Out",
+        "Online Request for Free Higher Education (FHE) Voluntary Opt Out"
+      ],
+      "charter_title": "SCHOLARSHIP AND FINANCIAL ASSISTANCE UNIT"
+    },
+    {
+      "id": "miso",
+      "name": "Management Information System Office",
+      "short_name": "MIS",
+      "tagline": "Management Information System Office",
+      "scene_prefix": "miso",
+      "description": "14 transactions are documented for this office in the Citizen's Charter 2025 (2nd ed.).",
+      "location": {
+        "mandaluyong": "Office on the ground floor of the Profeta Building, photographed during the group walk on 15 December 2026. The 2025 charter's Where to Secure column names the ITB Building ground floor.",
+        "pasig": "",
+        "summary": "Ground floor, Profeta Building (Mandaluyong).",
+        "source": "Checklist of Requirements, \"Where to Secure\" column",
+        "chat_note": "GTTGB APP group chat, 13 Dec 2026, 20:11: MISO, ground floor Profeta Building; the 15 Dec 2026 group walk starts at the Profeta Building facade and ends at the MISO office."
+      },
+      "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
+      "hours_source": "Citizen's Charter 2025 (2nd ed.), p. 5, Service Availability Schedule",
+      "contact": {
+        "phone": "8534-8267 loc. 1603",
+        "email": "javillanueva02@rtu.edu.ph",
+        "note": "From the List of Offices, p. 632 of the handbook."
+      },
+      "source_pages": [
+        495,
+        620
+      ],
+      "services": [
+        {
+          "id": "miso-01",
+          "no": 1,
+          "title": "School Management System – Request of Withdrawal of Subject/S",
+          "description": "This service facilitates the withdrawal of enrolled subjects through the RTU School Management System. Students who wish to drop a subject must follow the online process to ensure proper documentation and update of academic records",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizen",
+          "who_may_avail": "RTU- Students",
+          "requirements": [
+            {
+              "item": "1. Valid RTU ID (Scanned Copy)",
+              "where_to_secure": "RTU Registrar Office (MAB Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Proof of Enrollment (Screenshot or Scanned Copy)",
+              "where_to_secure": "",
+              "kind": "item"
+            },
+            {
+              "item": "3. Accomplished Withdrawal Request Form",
+              "where_to_secure": "RTU School Management System Online Portal",
+              "kind": "item"
+            },
+            {
+              "item": "4. Justification Letter (if required)",
+              "where_to_secure": "Student’s Own Submission",
+              "kind": "item"
+            },
+            {
+              "item": "5. Approval from Department Head/Dean",
+              "where_to_secure": "Respective College Office",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Submit an online request via the RTU School Management System, including required documents",
+              "agency_action": "1.1 Receive and assess the request",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "2. Wait for validation of identity and account status",
+              "agency_action": "2.1 Verify submitted documents and check account details",
+              "fees": "None",
+              "processing_time": "10 minutes",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "3. Wait for approval from the Department Head/Dean",
+              "agency_action": "3.1 Forward the request to the respective academic department for evaluation",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "MISO, Program Head"
+            },
+            {
+              "client_step": "4. Receive notification of approval or denial",
+              "agency_action": "4.1 Update records in the School Management System and notify the student of the decision",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "5. Confirm withdrawal of subject/s in the system",
+              "agency_action": "5.1 Log the request and resolution details for record-keeping",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "18 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "MISO Staff",
+            "MISO, Program Head",
+            "None"
+          ],
+          "release": "4. Receive notification of approval or denial. 4.1 Update records in the School Management System and notify the student of the decision",
+          "source_pages": [
+            495,
+            496
+          ]
+        },
+        {
+          "id": "miso-02",
+          "no": 2,
+          "title": "School Management System – Request of Change of Subject/S",
+          "description": "This service allows students to request the change of subjects in the School Management System (SMS) due to schedule conflicts or academic reasons. The MISO team ensures that the request is processed promptly and accurately",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizen",
+          "who_may_avail": "RTU- Students",
+          "requirements": [
+            {
+              "item": "1. Valid RTU ID (Scanned Copy)",
+              "where_to_secure": "RTU Registrar Office (MAB Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Proof of Enrollment (Screenshot or Scanned Copy)",
+              "where_to_secure": "",
+              "kind": "item"
+            },
+            {
+              "item": "3. Accomplished Withdrawal Request Form",
+              "where_to_secure": "RTU School Management System Online Portal",
+              "kind": "item"
+            },
+            {
+              "item": "4. Justification Letter (if required)",
+              "where_to_secure": "Student’s Own Submission",
+              "kind": "item"
+            },
+            {
+              "item": "5. Approval from Department Head/Dean",
+              "where_to_secure": "Respective College Office",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Submit an online request via the RTU School Management System, including required documents",
+              "agency_action": "1.1 Receive and assess the request",
+              "fees": "",
+              "processing_time": "None None",
+              "person": "1 minute"
+            },
+            {
+              "client_step": "2. Provide additional details if required",
+              "agency_action": "2.1 Verify the student’s eligibility and approval from the academic department",
+              "fees": "",
+              "processing_time": "",
+              "person": "2 minutes"
+            },
+            {
+              "client_step": "3. Wait for confirmation of subject change",
+              "agency_action": "3.1 Process the request and update the system",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "4. Receive confirmation of successful request",
+              "agency_action": "4.1 Notify the student of the updated enrollment record",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "1 minute",
+            "2 minutes",
+            "MISO Staff",
+            "None"
+          ],
+          "release": "4. Receive confirmation of successful request. 4.1 Notify the student of the updated enrollment record",
+          "source_pages": [
+            497,
+            498
+          ]
+        },
+        {
+          "id": "miso-03",
+          "no": 3,
+          "title": "School Management System – Request of Dropping of Subject/S",
+          "description": "This service allows students to request the dropping of subjects in the School Management System (SMS) due to personal, academic, or other valid reasons. The MISO team ensures that the request is processed promptly and accurately",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizen",
+          "who_may_avail": "RTU- Students",
+          "requirements": [
+            {
+              "item": "1. Valid RTU ID (Scanned Copy)",
+              "where_to_secure": "RTU Registrar Office (MAB Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Proof of Enrollment (Screenshot or Scanned Copy)",
+              "where_to_secure": "",
+              "kind": "item"
+            },
+            {
+              "item": "3. Accomplished Withdrawal Request Form",
+              "where_to_secure": "RTU School Management System Online Portal",
+              "kind": "item"
+            },
+            {
+              "item": "4. Justification Letter (if required)",
+              "where_to_secure": "Student’s Own Submission",
+              "kind": "item"
+            },
+            {
+              "item": "5. Approval from Department Head/Dean",
+              "where_to_secure": "Respective College Office",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Submit the Request for Dropping of Subject Form with approval",
+              "agency_action": "1.1 Receive and assess the request",
+              "fees": "",
+              "processing_time": "None None",
+              "person": "1 minute"
+            },
+            {
+              "client_step": "2. Provide additional details if required",
+              "agency_action": "2.1 Verify the student’s eligibility and approval from the academic department",
+              "fees": "",
+              "processing_time": "",
+              "person": "2 minutes"
+            },
+            {
+              "client_step": "3. Wait for confirmation of subject dropping",
+              "agency_action": "3.1 Process the request and update the system",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "4. Receive confirmation of successful request",
+              "agency_action": "4.1 Notify the student of the updated enrollment record",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "1 minute",
+            "2 minutes",
+            "MISO Staff",
+            "None"
+          ],
+          "release": "4. Receive confirmation of successful request. 4.1 Notify the student of the updated enrollment record",
+          "source_pages": [
+            499,
+            500
+          ]
+        },
+        {
+          "id": "miso-04",
+          "no": 4,
+          "title": "School Management System – Request of Adding of Subject/S",
+          "description": "This service allows students to request the addition of subjects in the School Management System (SMS) after initial enrollment. The MISO team ensures that the request is processed promptly and accurately",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizen",
+          "who_may_avail": "RTU- Students",
+          "requirements": [
+            {
+              "item": "1. Valid RTU ID (Scanned Copy)",
+              "where_to_secure": "RTU Registrar Office (MAB Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Proof of Enrollment (Screenshot or Scanned Copy)",
+              "where_to_secure": "",
+              "kind": "item"
+            },
+            {
+              "item": "3. Accomplished Withdrawal Request Form",
+              "where_to_secure": "RTU School Management System Online Portal",
+              "kind": "item"
+            },
+            {
+              "item": "4. Justification Letter (if required)",
+              "where_to_secure": "Student’s Own Submission",
+              "kind": "item"
+            },
+            {
+              "item": "5. Approval from Department Head/Dean",
+              "where_to_secure": "Respective College Office",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Submit the Request for Adding of Subject Form with approval",
+              "agency_action": "1.1 Receive and assess the request",
+              "fees": "",
+              "processing_time": "None None",
+              "person": "1 minute"
+            },
+            {
+              "client_step": "2. Provide additional details if required",
+              "agency_action": "2.1 Verify the student’s eligibility and approval from the academic department",
+              "fees": "",
+              "processing_time": "",
+              "person": "2 minutes"
+            },
+            {
+              "client_step": "3. Wait for confirmation of subject addition",
+              "agency_action": "3.1 Process the request and update the system",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "4. Receive confirmation of successful request",
+              "agency_action": "4.1 Notify the student of the updated enrollment record",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "5 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "1 minute",
+            "2 minutes",
+            "MISO Staff",
+            "None"
+          ],
+          "release": "4. Receive confirmation of successful request. 4.1 Notify the student of the updated enrollment record",
+          "source_pages": [
+            501,
+            502
+          ]
+        },
+        {
+          "id": "miso-05",
+          "no": 5,
+          "title": "Releasing of Borrowed IT Equipment",
+          "description": "This service allows students, faculty, and staff to claim IT equipment previously borrowed from the MISO Office. The process ensures that all borrowed equipment is properly tracked and released to the rightful borrower in an efficient manner",
+          "classification": "Simple",
+          "type_of_transaction": "G2G – Government to Government",
+          "who_may_avail": "RTU- Community",
+          "requirements": [
+            {
+              "item": "1. Approved IT Equipment Borrowing Form",
+              "where_to_secure": "MISO Office (ITB bldg. Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Valid University ID",
+              "where_to_secure": "Requesting Party",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Fill up the Borrower’s Form",
+              "agency_action": "1.1 The client will complete the form",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "Borrower"
+            },
+            {
+              "client_step": "2. Fill up the Borrower’s Form",
+              "agency_action": "2.1 TSH will check the notation (confirmation of reservation) on the borrower’s form presented by the borrower",
+              "fees": "None",
+              "processing_time": "3 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "3. Verify the reserve schedule",
+              "agency_action": "3.1 TSH will check the reservation of the borrower from the Equipment Reservation Calendar",
+              "fees": "None",
+              "processing_time": "3 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "4. Retrieve and Test the Equipment",
+              "agency_action": "4.1 TSH will retrieve the equipment from the storage area then test the equipment",
+              "fees": "None",
+              "processing_time": "10 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "",
+              "agency_action": "4.2 If No there is another available unit (equipment) retrieve and borrower that the equipment is not working then end the process",
+              "fees": "None",
+              "processing_time": "",
+              "person": ""
+            },
+            {
+              "client_step": "5. Record the Details of the Equipment",
+              "agency_action": "5.2 TSH will record the details of the equipment (e.g., brand name, serial number/property tag) on the borrower’s form",
+              "fees": "None",
+              "processing_time": "10 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "",
+              "agency_action": "5.3 Let the employee countersign on the “release by” part of the form to signify that they have received the equipment in good condition",
+              "fees": "None",
+              "processing_time": "",
+              "person": "RTU Employee"
+            },
+            {
+              "client_step": "",
+              "agency_action": "5.4 Release the equipment",
+              "fees": "None",
+              "processing_time": "",
+              "person": "Technical Support Personnel"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "2 hours and 30 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "Borrower",
+            "Technical Support Personnel",
+            "RTU Employee",
+            "None"
+          ],
+          "release": "5.4 Release the equipment",
+          "source_pages": [
+            503,
+            505
+          ]
+        },
+        {
+          "id": "miso-06",
+          "no": 6,
+          "title": "School Management System – Reprinting Process (Official Receipt, Grade Slip, Registration Form, Id)",
+          "description": "This service allows students and employees to request a reprint of their official receipts for payments made through the RTU School Management System. The process ensures that financial records are properly maintained and reissued in case of lost or damaged receipts",
+          "classification": "Simple",
+          "type_of_transaction": "G2G – Government to Government",
+          "who_may_avail": "RTU- Community",
+          "requirements": [
+            {
+              "item": "1. 1 Valid RTU ID (Scanned Copy)",
+              "where_to_secure": "RTU Registrar Office (MAB Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Proof of Payment (if available)",
+              "where_to_secure": "Student own Record",
+              "kind": "item"
+            },
+            {
+              "item": "3. Accomplished Reprint Request Form",
+              "where_to_secure": "RTU School Management System Online Portal / Form",
+              "kind": "item"
+            },
+            {
+              "item": "4. Affidavit of Loss (Reprinting of ID",
+              "where_to_secure": "Notary Public (Reprinting of ID)",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Submit an online request via the RTU School Management System, including required documents",
+              "agency_action": "1.1 Receive and assess the request",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "2. Wait for validation of identity and payment records",
+              "agency_action": "2.1 Verify submitted documents and confirm payment details",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "3. Wait for reprint processing",
+              "agency_action": "3.1 Generate the reprinted request and submit for approval",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "MISO Staff, Program Head"
+            },
+            {
+              "client_step": "4. Receive notification of receipt availability",
+              "agency_action": "4.1 Notify the client when the reprint is ready for release",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "5. Claim the reprinted request receipt",
+              "agency_action": "5.1 Log the request and resolution details for record-keeping",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "6 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "MISO Staff",
+            "MISO Staff, Program Head",
+            "None"
+          ],
+          "release": "5. Claim the reprinted request receipt. 5.1 Log the request and resolution details for record-keeping",
+          "source_pages": [
+            506,
+            507
+          ]
+        },
+        {
+          "id": "miso-07",
+          "no": 7,
+          "title": "School Management System – System Customization Online Request",
+          "description": "This service allows students, faculty, and staff to request customization or modifications to the RTU School Management System based on their academic or administrative needs. The process ensures that system enhancements and adjustments are properly reviewed and implemented",
+          "classification": "Complex",
+          "type_of_transaction": "G2G – Government to Government",
+          "who_may_avail": "RTU- Community",
+          "requirements": [
+            {
+              "item": "1. Customization Request",
+              "where_to_secure": "MISO Office or Online Portal",
+              "kind": "item"
+            },
+            {
+              "item": "2. Justification Letter (if Applicable)",
+              "where_to_secure": "Requesting Department",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Email the Management Information Center",
+              "agency_action": "1.1 The process owner will email the SysDbase Admin requesting for system customization attaching additional documents for the design flow, reports layout, additional field that should be included in the routine",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "2. Discuss to the Systems Provider",
+              "agency_action": "2.1 SysDbase Admin will now contact the system provider for the possibility to include the customization request. Instances, the request might not be granted if it is not covered in the scope of the contract. Request will then be emailed to the provider for review",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "3. Validation from the system Provider",
+              "agency_action": "3.1 The system provider will review the request for the possibility of the customization. If the request will not be approved from the provider a notice will be emailed or hand carry notice for disapproval",
+              "fees": "None",
+              "processing_time": "1 day",
+              "person": "DMC"
+            },
+            {
+              "client_step": "4. Design the program",
+              "agency_action": "4.1 If the request is approved, an online meeting with the process owner will be conducted to clearly explain the work around of the routine process. The system provider will design the program based from the customization request",
+              "fees": "None",
+              "processing_time": "5 days",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "5. System Routine/Report Testing",
+              "agency_action": "5.1 The routine will be initially test by the SysDbase Admin before it will be run by the process owner for testing. If the system has found bugs and still need revision, re- programming is required",
+              "fees": "None",
+              "processing_time": "30 minutes",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "6. System Routine/Report Implementation",
+              "agency_action": "6.1 The added routine already meets the requirement of the process owner and running, the system is now ready for implementation. Roll- out will be conducted to the process owner via google meet or zoom. Note: Routine process ends with a productive output if the process owner utilized it every day to meet the expectation from its client",
+              "fees": "None",
+              "processing_time": "30 minutes",
+              "person": "SysDbase Admin"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "6 days, 1 hour and 3 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SysDbase Admin",
+            "DMC",
+            "None"
+          ],
+          "release": "6. System Routine/Report Implementation. 6.1 The added routine already meets the requirement of the process owner and running, the system is now ready for implementation. Roll- out will be conducted to the process owner via google meet or zoom. Note: Routine process ends with a productive output if the process owner utilized it every day to meet the expectation from its client",
+          "source_pages": [
+            508,
+            511
+          ]
+        },
+        {
+          "id": "miso-08",
+          "no": 8,
+          "title": "School Management System – Online Request for System’s Support",
+          "description": "This covers an online support to the end-users of the school management system (Employee, Department Head, Deans, Students, Administration",
+          "classification": "Simple",
+          "type_of_transaction": "G2B – Government to Government",
+          "who_may_avail": "RTU- Community",
+          "requirements": [
+            {
+              "item": "1. Duly Accomplished System Support Request Form",
+              "where_to_secure": "MISO Office (ITB bldg. Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Description of Issue and Screenshots (if applicable)",
+              "where_to_secure": "Requesting Party",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Request for Online Support Email",
+              "agency_action": "1.1 The end-user will contact the System Support/SysDbase Admin. how to go about the routine process via email",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "2. Provide the Process Flow or Discuss the Process via Google Meet or Zoom",
+              "agency_action": "2.1 The System Support/SysDbase Admin. will provide the process flow w/ attached screenshot to clearly explain themprocess (manual) or demonstrate the process via google meet or zoom. Note: End-user should maximize the use of the SMS and explore the different functions of the system",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "SysDbase Admin"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "6 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SysDbase Admin",
+            "None"
+          ],
+          "release": "2. Provide the Process Flow or Discuss the Process via Google Meet or Zoom. 2.1 The System Support/SysDbase Admin. will provide the process flow w/ attached screenshot to clearly explain themprocess (manual) or demonstrate the process via google meet or zoom. Note: End-user should maximize the use of the SMS and explore the different functions of the system",
+          "source_pages": [
+            602,
+            603
+          ]
+        },
+        {
+          "id": "miso-09",
+          "no": 9,
+          "title": "School Management System – System Customization OTC Request",
+          "description": "This covers an online support to the end-users of the school management system (Employee, Department Head, Deans, Students, Administration",
+          "classification": "Complex",
+          "type_of_transaction": "G2C – Government to Government",
+          "who_may_avail": "RTU- Community",
+          "requirements": [
+            {
+              "item": "1. Duly Accomplished System Support Request Form",
+              "where_to_secure": "MISO Office (ITB bldg. Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Description of Issue and Screenshots (if applicable)",
+              "where_to_secure": "Requesting Party",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Request for Customization",
+              "agency_action": "1.1 The process owner will accomplish the request form and attached additional documents for the design flow, reports layout, additional field that should be included in the routine/process",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "2. Discuss to the Systems Provider",
+              "agency_action": "2.1 SysDbase Admin will now contact the system provider for the possibility to include the customization request. Instances, the request might not be granted if it is not covered in the scope of the contract. Request will then be emailed to the provider for review",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "3. Validation from the System Provider",
+              "agency_action": "3.1 The system provider will review the request for the possibility of the customization. If the request will not be approved from the provider a notice will be emailed or hand carry notice for disapproval",
+              "fees": "None",
+              "processing_time": "1 day",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "4. Design the program",
+              "agency_action": "4.1 If the request is approved, a meeting with the process owner will be conducted to clearly explain the work around of the routine process. The system provider will design the program based from customization request",
+              "fees": "None",
+              "processing_time": "5 days",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "5. System Routine/Report Testing",
+              "agency_action": "5.1 The routine will be initially test by the SysDbase Admin before it will be run by the process owner for testing. If the system has found bugs and still need revision, reprogramming is required",
+              "fees": "None",
+              "processing_time": "30 minutes",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "6. System Routine/ Report Implementation",
+              "agency_action": "6.1 The added routine already meets the requirement of the process owner and running, the system is now ready for implementation. Roll-out will be conducted to the process owner via google meet or zoom Note: Routine process ends with a productive output if the process owner utilized it every day to meet the expectation from its client",
+              "fees": "None",
+              "processing_time": "30 minutes",
+              "person": "SysDbase Admin"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "6 days and 4 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SysDbase Admin",
+            "None"
+          ],
+          "release": "6. System Routine/ Report Implementation. 6.1 The added routine already meets the requirement of the process owner and running, the system is now ready for implementation. Roll-out will be conducted to the process owner via google meet or zoom Note: Routine process ends with a productive output if the process owner utilized it every day to meet the expectation from its client",
+          "source_pages": [
+            604,
+            607
+          ]
+        },
+        {
+          "id": "miso-10",
+          "no": 10,
+          "title": "Technical Support Services",
+          "description": "This covers an online support to the end-users of the school management system (Employee, Department Head, Deans, Students, Administration",
+          "classification": "Simple",
+          "type_of_transaction": "G2G – Government to Government",
+          "who_may_avail": "RTU- Community",
+          "requirements": [
+            {
+              "item": "1. Technical Support Request Form",
+              "where_to_secure": "MISO Office (ITB bldg. Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Valid University ID",
+              "where_to_secure": "Requesting Party",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Submit a request for technical support through the MISO helpdesk, email, or in- person",
+              "agency_action": "1.1 Receive and log the request for documentation",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "2. Provide details of the issue and any relevant information",
+              "agency_action": "2.1 Assess and prioritize the request based on urgency and impact",
+              "fees": "None",
+              "processing_time": "10 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "3. Wait for confirmation of the assigned technician and schedule",
+              "agency_action": "3.1 Assign a technician and communicate the estimated response time",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "4. Allow the technician to troubleshoot and resolve the issue",
+              "agency_action": "4.1 Perform diagnostics, troubleshooting, and issue resolution",
+              "fees": "None",
+              "processing_time": "Varies (depending on complexity)",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "5. Confirm if the issue has been resolved and sign the acknowledgment form",
+              "agency_action": "5.1 Verify the resolution with the requester and close the request",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "Technical Support Personnel"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "30 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "Technical Support Personnel",
+            "None"
+          ],
+          "release": "1. Submit a request for technical support through the MISO helpdesk, email, or in- person. 1.1 Receive and log the request for documentation",
+          "source_pages": [
+            608,
+            609
+          ]
+        },
+        {
+          "id": "miso-11",
+          "no": 11,
+          "title": "Wi-Fi Connection Request Service (Lan & Wireless)",
+          "description": "This service allows students, faculty, and staff to request access to the institution’s Internet network. The request must be submitted to MISO for verification and approval to ensure secure and authorized network access",
+          "classification": "Simple",
+          "type_of_transaction": "G2G – Government to Government",
+          "who_may_avail": "RTU- Community",
+          "requirements": [
+            {
+              "item": "1. Internet Connection Request Form",
+              "where_to_secure": "MISO Office (ITB bldg. Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "2. Valid University ID",
+              "where_to_secure": "Requesting Party",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Submit a request for a wired network connection through the MISO office, helpdesk, or online form",
+              "agency_action": "1.1 Submit a request for a wired network connection through the MISO office, helpdesk, or online form",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "2. Provide necessary details (user information, location, device specifications)",
+              "agency_action": "2.1 Verify eligibility and assess network capacity for approval",
+              "fees": "None",
+              "processing_time": "10 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "3. Wait for confirmation of installation schedule",
+              "agency_action": "3.1 Assign a technician and schedule the installation",
+              "fees": "None",
+              "processing_time": "10 munites",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "4. Allow the technician to install and configure the wired connection",
+              "agency_action": "4.1 Set up the LAN/ Wireless cable and configure network settings",
+              "fees": "None",
+              "processing_time": "2 hours",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "5. Test the connection and confirm successful access",
+              "agency_action": "5.1 Finalize the request and provide necessary network credentials",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "Technical Support Personnel"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "2 hours and 30 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "Technical Support Personnel",
+            "None"
+          ],
+          "release": "5. Test the connection and confirm successful access. 5.1 Finalize the request and provide necessary network credentials",
+          "source_pages": [
+            610,
+            611
+          ]
+        },
+        {
+          "id": "miso-12",
+          "no": 12,
+          "title": "Releasing of Borrowed IT Equipment",
+          "description": "This service allows students, faculty, and staff to claim IT equipment previously borrowed from the MISO Office. The process ensures that all borrowed equipment is properly tracked and released to the rightful borrower in an efficient manner",
+          "classification": "Simple",
+          "type_of_transaction": "G2G – Government to Government",
+          "who_may_avail": "RTU- Community",
+          "requirements": [
+            {
+              "item": "3. Approved IT Equipment Borrowing Form",
+              "where_to_secure": "MISO Office (ITB bldg. Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "4. Valid University ID",
+              "where_to_secure": "Requesting Party",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "6. Fill up the Borrower’s Form",
+              "agency_action": "5.1 The client will complete the form",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "Borrower"
+            },
+            {
+              "client_step": "7. Fill up the Borrower’s Form",
+              "agency_action": "6.1 TSH will check the notation (confirmation of reservation) on the borrower’s form presented by the borrower",
+              "fees": "None",
+              "processing_time": "3 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "8. Verify the reserve schedule",
+              "agency_action": "7.1 TSH will check the reservation of the borrower from the Equipment Reservation Calendar",
+              "fees": "None",
+              "processing_time": "3 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "9. Retrieve and Test the Equipment",
+              "agency_action": "8.1 TSH will retrieve the equipment from the storage area then test the equipment",
+              "fees": "None",
+              "processing_time": "10 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "",
+              "agency_action": "9.2 If No there is another available unit (equipment) retrieve and borrower that the equipment is not working then end the process",
+              "fees": "None",
+              "processing_time": "",
+              "person": ""
+            },
+            {
+              "client_step": "10. Record the Details of the Equipment",
+              "agency_action": "5.2 TSH will record the details of the equipment (e.g., brand name, serial number/property tag) on the borrower’s form",
+              "fees": "None",
+              "processing_time": "10 minutes",
+              "person": "Technical Support Personnel"
+            },
+            {
+              "client_step": "",
+              "agency_action": "5.3 Let the employee countersign on the “release by” part of the form to signify that they have received the equipment in good condition",
+              "fees": "None",
+              "processing_time": "",
+              "person": "RTU Employee"
+            },
+            {
+              "client_step": "",
+              "agency_action": "5.4 Release the equipment",
+              "fees": "None",
+              "processing_time": "",
+              "person": "Technical Support Personnel"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "2 hours and 30 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "Borrower",
+            "Technical Support Personnel",
+            "RTU Employee",
+            "None"
+          ],
+          "release": "5.4 Release the equipment",
+          "source_pages": [
+            612,
+            614
+          ]
+        },
+        {
+          "id": "miso-13",
+          "no": 13,
+          "title": "School Management System – Reprinting Process (Official Receipt, Grade Slip, Registration Form, Id)",
+          "description": "This service allows students and employees to request a reprint of their official receipts for payments made through the RTU School Management System. The process ensures that financial records are properly maintained and reissued in case of lost or damaged receipts",
+          "classification": "Simple",
+          "type_of_transaction": "G2G – Government to Government",
+          "who_may_avail": "RTU- Community",
+          "requirements": [
+            {
+              "item": "5. 1 Valid RTU ID (Scanned Copy)",
+              "where_to_secure": "RTU Registrar Office (MAB Ground Floor)",
+              "kind": "item"
+            },
+            {
+              "item": "6. Proof of Payment (if available)",
+              "where_to_secure": "Student own Record",
+              "kind": "item"
+            },
+            {
+              "item": "7. Accomplished Reprint Request Form",
+              "where_to_secure": "RTU School Management System Online Portal / Form",
+              "kind": "item"
+            },
+            {
+              "item": "8. Affidavit of Loss (Reprinting of ID",
+              "where_to_secure": "Notary Public (Reprinting of ID)",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "6. Submit an online request via the RTU School Management System, including required documents",
+              "agency_action": "6.1 Receive and assess the request",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "7. Wait for validation of identity and payment records",
+              "agency_action": "7.1 Verify submitted documents and confirm payment details",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "8. Wait for reprint processing",
+              "agency_action": "8.1 Generate the reprinted request and submit for approval",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "MISO Staff, Program Head"
+            },
+            {
+              "client_step": "9. Receive notification of receipt availability",
+              "agency_action": "9.1 Notify the client when the reprint is ready for release",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            },
+            {
+              "client_step": "10. Claim the reprinted request receipt",
+              "agency_action": "10.1 Log the request and resolution details for record-keeping",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "MISO Staff"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "6 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "MISO Staff",
+            "MISO Staff, Program Head",
+            "None"
+          ],
+          "release": "10. Claim the reprinted request receipt. 10.1 Log the request and resolution details for record-keeping",
+          "source_pages": [
+            615,
+            616
+          ]
+        },
+        {
+          "id": "miso-14",
+          "no": 14,
+          "title": "School Management System – System Customization Online Request",
+          "description": "This service allows students, faculty, and staff to request customization or modifications to the RTU School Management System based on their academic or administrative needs. The process ensures that system enhancements and adjustments are properly reviewed and implemented",
+          "classification": "Complex",
+          "type_of_transaction": "G2G – Government to Government",
+          "who_may_avail": "RTU- Community",
+          "requirements": [
+            {
+              "item": "3. Customization Request",
+              "where_to_secure": "MISO Office or Online Portal",
+              "kind": "item"
+            },
+            {
+              "item": "4. Justification Letter (if Applicable)",
+              "where_to_secure": "Requesting Department",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "7. Email the Management Information Center",
+              "agency_action": "8. The process owner will email the SysDbase Admin requesting for system customization attaching additional documents for the design flow, reports layout, additional field that should be included in the routine",
+              "fees": "None",
+              "processing_time": "1 minute",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "9. Discuss to the Systems Provider",
+              "agency_action": "10. SysDbase Admin will now contact the system provider for the possibility to include the customization request. Instances, the request might not be granted if it is not covered in the scope of the contract. Request will then be emailed to the provider for review",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "11. Validation from the system Provider",
+              "agency_action": "12. The system provider will review the request for the possibility of the customization. If the request will not be approved from the provider a notice will be emailed or hand carry notice for disapproval",
+              "fees": "None",
+              "processing_time": "1 day",
+              "person": "DMC"
+            },
+            {
+              "client_step": "13. Design the program",
+              "agency_action": "14. If the request is approved, an online meeting with the process owner will be conducted to clearly explain the work around of the routine process. The system provider will design the program based from the customization request",
+              "fees": "None",
+              "processing_time": "5 days",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "15. System Routine/Report Testing",
+              "agency_action": "16. The routine will be initially test by the SysDbase Admin before it will be run by the process owner for testing. If the system has found bugs and still need revision, re- programming is required",
+              "fees": "None",
+              "processing_time": "30 minutes",
+              "person": "SysDbase Admin"
+            },
+            {
+              "client_step": "17. System Routine/Report Implementation",
+              "agency_action": "18. The added routine already meets the requirement of the process owner and running, the system is now ready for implementation. Roll- out will be conducted to the process owner via google meet or zoom. 19. Note: Routine process ends with a productive output if the process owner utilized it every day to meet the expectation 20. from its client",
+              "fees": "None",
+              "processing_time": "30 minutes",
+              "person": "SysDbase Admin"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "6 days, 1 hour and 3 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "SysDbase Admin",
+            "DMC",
+            "None"
+          ],
+          "release": "17. System Routine/Report Implementation. 18. The added routine already meets the requirement of the process owner and running, the system is now ready for implementation. Roll- out will be conducted to the process owner via google meet or zoom. 19. Note: Routine process ends with a productive output if the process owner utilized it every day to meet the expectation 20. from its client",
+          "source_pages": [
+            617,
+            620
+          ]
+        }
+      ],
+      "service_count": 14,
+      "transactions": [
+        "School Management System – Request of Withdrawal of Subject/S",
+        "School Management System – Request of Change of Subject/S",
+        "School Management System – Request of Dropping of Subject/S",
+        "School Management System – Request of Adding of Subject/S",
+        "Releasing of Borrowed IT Equipment",
+        "School Management System – Reprinting Process (Official Receipt, Grade Slip, Registration Form, Id)",
+        "School Management System – System Customization Online Request",
+        "School Management System – Online Request for System’s Support",
+        "School Management System – System Customization OTC Request",
+        "Technical Support Services",
+        "Wi-Fi Connection Request Service (Lan & Wireless)",
+        "Releasing of Borrowed IT Equipment",
+        "School Management System – Reprinting Process (Official Receipt, Grade Slip, Registration Form, Id)",
+        "School Management System – System Customization Online Request"
+      ],
+      "charter_title": "MANAGEMENT INFORMATION SYSTEM OFFICE"
+    },
+    {
+      "id": "bao",
+      "name": "Business Affairs Office",
+      "short_name": "Business Affairs",
+      "tagline": "Business Affairs Office",
+      "scene_prefix": "bao",
+      "description": "6 transactions are documented for this office in the Citizen's Charter 2025 (2nd ed.).",
+      "location": {
+        "mandaluyong": "Office on the ground floor of the old building, photographed during the group walk on 15 December 2026; the walk starts on the Promenade.",
+        "pasig": "",
+        "summary": "Ground floor, old building (Mandaluyong).",
+        "source": "Checklist of Requirements, \"Where to Secure\" column",
+        "chat_note": "GTTGB APP group chat, 13 Dec 2026, 20:11: BAO, ground floor OB Building; the 15 Dec 2026 group walk goes from the Promenade to the BAO office."
+      },
+      "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
+      "hours_source": "Citizen's Charter 2025 (2nd ed.), p. 5, Service Availability Schedule",
+      "contact": {
+        "phone": "8534-8267 loc. 1320",
+        "email": "bao@rtu.edu.ph",
+        "note": "From the List of Offices, p. 632 of the handbook."
+      },
+      "source_pages": [
+        435,
+        452
+      ],
+      "services": [
+        {
+          "id": "bao-01",
+          "no": 1,
+          "title": "Rental of RTU Facilities",
+          "description": "Outlines the procedures and requirements for individuals, organizations, or companies seeking to rent the facilities of Rizal Technological University (RTU) for various events and activities",
+          "classification": "Complex",
+          "type_of_transaction": "G2B – Government to Business and G2C – Government to Citizens Outside companies, individuals, or organizations that are interested in renting a",
+          "who_may_avail": "facility of the university",
+          "requirements": [
+            {
+              "item": "1. Letter of Intent",
+              "where_to_secure": "Applicants",
+              "kind": "item"
+            },
+            {
+              "item": "2. Photocopy of Payment Order and Service Invoice",
+              "where_to_secure": "Applicants",
+              "kind": "item"
+            },
+            {
+              "item": "3. Billing Statement",
+              "where_to_secure": "Business Affairs Office",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Submission of Letter of Intent",
+              "agency_action": "1.1 Endorsement of Letter of Intent for approval. Basis of Approval: a. Availability of the facility. b. Applicants agreed on the rate & charges c. The purpose of renting the facility is acceptable and does not conflict with University's function and activities",
+              "fees": "None",
+              "processing_time": "3 days",
+              "person": "Applicant BAO BRGASO OVPFA OP"
+            },
+            {
+              "client_step": "",
+              "agency_action": "1.2 The BAO will inform the interested Individual or Company of the Approved LOI",
+              "fees": "None",
+              "processing_time": "",
+              "person": "BAO"
+            },
+            {
+              "client_step": "2. Conduct the activity at the rented facility",
+              "agency_action": "2.1 The BAO will issue a billing statement to the Individual or Company",
+              "fees": "See table below",
+              "processing_time": "1 day",
+              "person": "BAO Applicant"
+            },
+            {
+              "client_step": "3. Present the Billing Statement to the Accounting Office for the issuance of the Payment Order",
+              "agency_action": "3.1 The company will pay the amount stipulated in the Payment Order issued by the Accounting Office to the Cash and Disbursement Office",
+              "fees": "See table below",
+              "processing_time": "5 minutes",
+              "person": "BAO AO CDO"
+            },
+            {
+              "client_step": "Food Stall (Promenade) Food Stall (Kiosk) Coffee Shop Space (SNAGAH Bldg) Coffee Shop (ITB Bldg) Coffee Shop (ITC Bldg) Photocopying Space (ITB Bldg ground Floor) Photocopying Space (ITC Bldg ground Floor) Photocopying Space (ITB Bldg ground Floor per machine unit) Photocopying Space (HRDM Bldg ground Floor) Photocopying Space (Rnd Bldg ground Floor) Photocopying Space (Old Bldg ground Floor) Photocopying Space (Old Bldg 2nd Floor) Pasig Campus Photocopier Space per unit Main Quadrangle New Facilities Penthouse A (150 pax) Penthouse A (150 pax)",
+              "agency_action": "PHP 2,000.00 (per sq. m. + actual power and water consumption per month) PHP 1,500.00 (per sq. m. + actual power and water consumption per month) PHP 10,000.00 (fixed monthly rate + actual power and water consumption) PHP 10,000.00 (fixed monthly rate + actual power and water consumption) PHP 10,000.00 (fixed monthly rate + actual power and water consumption) PHP 4, 000.00 (fixed monthly rate + actual power consumption) PHP 4, 000.00 (fixed monthly rate + actual power consumption) PHP 2, 500.00 (fixed monthly rate + actual power consumption) PHP 4, 000.00 (fixed monthly rate + actual power consumption) PHP 2, 500.00 (fixed monthly rate + actual power consumption) PHP 2, 500.00 (fixed monthly rate + actual power consumption) PHP 2, 500.00 (fixed monthly rate + actual power consumption) PHP 2, 500.00 (fixed monthly rate + actual power consumption) PHP 1, 500.00 (daytime per hour every 5 sqm) PHP 2, 500.00 (nigh time per hour every 5 sqm) PHP 20, 000.00 (daytime entire quadrangle) PHP 35, 000.00 (night time entire quadrangle until10 PM) PHP 30, 000.00 (for the first 4 hours) PHP 8, 000.00 (per hour in excess of 4 hours) PHP 30, 000.00 (for the first 4 hours) PHP 8, 000.00 (per hour in excess of 4 hours)",
+              "fees": "",
+              "processing_time": "RATE",
+              "person": ""
+            },
+            {
+              "client_step": "Parking",
+              "agency_action": "PHP 1, 000.00 / night (Overnight) PHP 2, 000.00 (unauthorized)",
+              "fees": "",
+              "processing_time": "",
+              "person": ""
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "4 days and 10 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "Applicant BAO BRGASO OVPFA OP",
+            "BAO",
+            "BAO Applicant",
+            "BAO AO CDO",
+            "See table below"
+          ],
+          "release": "3. Present the Billing Statement to the Accounting Office for the issuance of the Payment Order. 3.1 The company will pay the amount stipulated in the Payment Order issued by the Accounting Office to the Cash and Disbursement Office",
+          "source_pages": [
+            435,
+            439
+          ]
+        },
+        {
+          "id": "bao-02",
+          "no": 2,
+          "title": "Issuance of Rental Contract for New Concessionaires",
+          "description": "January to December; Covers the process for the Issuance of Rental Contract to New Concessionaire for Space/ stall rental",
+          "classification": "Simple",
+          "type_of_transaction": "G2B – Government to Business",
+          "who_may_avail": "RTU New Concessionaires",
+          "requirements": [
+            {
+              "item": "1. All documents related to process for the issuance of Rental Contract to New Concessionaire for space/ stall rental",
+              "where_to_secure": "Business Affairs Office",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Interested individuals/company submit a letter of Intent either through email/in person",
+              "agency_action": "1.1 Evaluation of LOI with required permit for recommendation to the VPFA for approval by the President. Conduct of Selection for New Concessionaires",
+              "fees": "None",
+              "processing_time": "30 minutes",
+              "person": "VPFA BAO OP"
+            },
+            {
+              "client_step": "",
+              "agency_action": "1.2 Approved LOI with supporting documents:",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "BAO"
+            },
+            {
+              "client_step": "",
+              "agency_action": "Yes: Preparation and Signing of Notice of Award No: Return the documents to the Requesting concessionaire",
+              "fees": "",
+              "processing_time": "",
+              "person": ""
+            },
+            {
+              "client_step": "2. Acceptance of Notice of Award and Submission of all required documents",
+              "agency_action": "2.1 Orientation by the BRGASO- Business Affairs Office",
+              "fees": "None",
+              "processing_time": "30 minutes",
+              "person": "BAO BRGASO OP"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.2 Preparation of Contract",
+              "fees": "None",
+              "processing_time": "15 minutes",
+              "person": "BRGASO BAO"
+            },
+            {
+              "client_step": "3. Signing of Contract by the concessionaires",
+              "agency_action": "3.1 Preparation and Countersigning of rental contract to be notarized",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "OP BAO AO IAS"
+            },
+            {
+              "client_step": "",
+              "agency_action": "3.2 Preparation and Countersigning of Notice to Proceed",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "OP BAO New Concessionaire"
+            },
+            {
+              "client_step": "4. The concessionaires will accept the prepared notice to proceed from the Business Affairs Office",
+              "agency_action": "4.1 The Business Affairs Office will prepare the notice to proceed for new concessionaire",
+              "fees": "None",
+              "processing_time": "15 minutes",
+              "person": "BAO New Concessionaire"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "1 hour and 455minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "VPFA BAO OP",
+            "BAO",
+            "BAO BRGASO OP",
+            "BRGASO BAO",
+            "OP BAO AO IAS",
+            "OP BAO New Concessionaire",
+            "BAO New Concessionaire",
+            "None"
+          ],
+          "release": "4. The concessionaires will accept the prepared notice to proceed from the Business Affairs Office. 4.1 The Business Affairs Office will prepare the notice to proceed for new concessionaire",
+          "source_pages": [
+            440,
+            441
+          ]
+        },
+        {
+          "id": "bao-03",
+          "no": 3,
+          "title": "Claiming of Graduation Picture",
+          "description": "To effectively distributes the graduation pictures to the alumni and display a competitive process that involves the participation of the official partner of the university in providing graduation pictures",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizen",
+          "who_may_avail": "Alumni of RTU",
+          "requirements": [
+            {
+              "item": "1. Official Receipt",
+              "where_to_secure": "Alumni",
+              "kind": "item"
+            },
+            {
+              "item": "2. Authorization Letter & Photocopy of ID (if applicable)",
+              "where_to_secure": "",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. The alumnus must present their OR to the BAO Staff which will be the basis of the personnel to find their picture. The alumnus who wouldn’t be able to personally claim their graduation picture are permitted to assign their representative The person must bring the authorization duly signed by the graduate student and a photocopy of his/her valid ID",
+              "agency_action": "1.1 The BAO Staff will release the rightful graduation picture to the graduate and make sure that the frame is in excellent condition",
+              "fees": "None",
+              "processing_time": "5minutes",
+              "person": "BAO"
+            },
+            {
+              "client_step": "2. The alumnus must check the graduation pictures before leaving the premises. He/She must assess the quality of the pictures and make sure that the package is complete",
+              "agency_action": "2.1 The BAO Staff will report the damage to the official partner of the graduation picture and will record it as a grievance. The delivery of the grievance shall be delivered to the BAO 2-3 working days after the report. Once delivered, the Staff will be responsible to contact the affected alumnus once the graduation picture is replaced",
+              "fees": "None",
+              "processing_time": "3 minutes",
+              "person": "BAO"
+            },
+            {
+              "client_step": "3. The alumnus must accomplish the log book for record purposes. This will certify that the graduate successfully claimed their paid package in its excellent condition",
+              "agency_action": "3.1 The BAO will ask the alumnus to answer the client satisfaction survey",
+              "fees": "None",
+              "processing_time": "2 minutes",
+              "person": "BAO"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "10 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "BAO",
+            "None"
+          ],
+          "release": "3. The alumnus must accomplish the log book for record purposes. This will certify that the graduate successfully claimed their paid package in its excellent condition. 3.1 The BAO will ask the alumnus to answer the client satisfaction survey",
+          "source_pages": [
+            442,
+            444
+          ]
+        },
+        {
+          "id": "bao-04",
+          "no": 4,
+          "title": "Issuance of Billing Statements and Payment Processes of Concessionaire",
+          "description": "This procedure is applied to the Food Concessionaires and Non-Food Concessionaires of the University",
+          "classification": "Simple",
+          "type_of_transaction": "G2B – Government to Business",
+          "who_may_avail": "RTU Concessionaires",
+          "requirements": [
+            {
+              "item": "1. Letter of Intent",
+              "where_to_secure": "Applicants",
+              "kind": "item"
+            },
+            {
+              "item": "2. Photocopy of Payment Order and Service Invoice",
+              "where_to_secure": "",
+              "kind": "item"
+            },
+            {
+              "item": "3. Billing Statement",
+              "where_to_secure": "Business Affairs Office",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. The concessionaires will claim their respective Billing Statements at the Business Affairs Office. All balances should be settled on or before the actual due date, if not this will automatically incur a penalty of 5% of the total Rental Fee",
+              "agency_action": "1.1 The BAO will issue the designated Billing Statements of the concessionaire",
+              "fees": "None",
+              "processing_time": "3 minutes",
+              "person": "BAO Staff Concessionaires"
+            },
+            {
+              "client_step": "2. The Concessionaire will pay the said balances at the Cash and Disbursement Office in which they will present the Payment Order Issued by the Accounting Office. After paying all the balance they will receive the Official Receipts for the Rental, Water Bill and Electricity Bill",
+              "agency_action": "2.1 The Concessionaire will pay the said balances at the Cash and Disbursement Office in which they will present the Payment Order Issued by the Accounting Office",
+              "fees": "Specific amount indicated in the billing statement",
+              "processing_time": "10 minutes",
+              "person": "BAO Staff AO Staff CDO Staff Concessionaires"
+            },
+            {
+              "client_step": "3. Produce a photocopy of the Official Receipt and Payment Order",
+              "agency_action": "3.1 File the photocopy of payment order and official receipt",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "BAO Staff Concessionaires"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "18 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "BAO Staff Concessionaires",
+            "BAO Staff AO Staff CDO Staff Concessionaires",
+            "None"
+          ],
+          "release": "2. The Concessionaire will pay the said balances at the Cash and Disbursement Office in which they will present the Payment Order Issued by the Accounting Office. After paying all the balance they will receive the Official Receipts for the Rental, Water Bill and Electricity Bill. 2.1 The Concessionaire will pay the said balances at the Cash and Disbursement Office in which they will present the Payment Order Issued by the Accounting Office",
+          "source_pages": [
+            445,
+            446
+          ]
+        },
+        {
+          "id": "bao-05",
+          "no": 5,
+          "title": "Selection of Official Business Partners",
+          "description": "To look for the best official providers in catering the needs of service/products of the constituents within the university",
+          "classification": "Complex",
+          "type_of_transaction": "G2B – Government to Business Outside companies, individuals, or organizations that are interested to be an official",
+          "who_may_avail": "partner of the university",
+          "requirements": [
+            {
+              "item": "1. Letter of Intent/ Proposal",
+              "where_to_secure": "Applicants",
+              "kind": "item"
+            },
+            {
+              "item": "2. Required Permits: • Valid PhilGEPS Registration Certificate • SEC/DTI/CDA • Mayor’s Permit • Sanitary Permit • Tax Clearance • Audited FS • Company Profile • Personal Profile (Bio Data) • Certificate of Health Attendance • BIR Form 2303 Certificate of Registration (COR) • Previous Client References at least 3. - For background checking and initial evaluation • List of products and prices/ Menu • Food Area Preparation (Photo)",
+              "where_to_secure": "",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. Interested individuals/ companies will submit LOI to the BAO with their business proposals",
+              "agency_action": "1.1 The BAO will initially evaluate the qualifications and requirements of the applicants. 1.2 The BAO will send an invitation letter to the qualified applicants which includes the details of the presentation and pitching. 1.3 The BAO will send an email to the applicants who did not meet the qualifications, informing them of the results of the initial evaluation",
+              "fees": "None",
+              "processing_time": "3 days",
+              "person": "Applicant BAO Director and Staff"
+            },
+            {
+              "client_step": "2. The applicants will pitch their services/products to the evaluators. On the other hand, the evaluators will rate the applicants based on the provided criteria",
+              "agency_action": "2.1 The BAO will consolidate and compute the scores given by the evaluators. Subsequently, the BAO will prepare and compile the necessary reports such as narrative report, requirements, final result, score sheets of the evaluators, and others, to be submitted to the BRGAS for RGC resolution",
+              "fees": "None",
+              "processing_time": "1 hour",
+              "person": "Applicant BAO Staff"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.2 The BAO will send a recommendation letter addressed to the University President based on the result of the presentation and pitching",
+              "fees": "None",
+              "processing_time": "30 minutes",
+              "person": "BAO BRGASO OVPFA OP"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.3 Once the office receives the Office Order, the BAO will send a congratulatory email to the Official Provider",
+              "fees": "None",
+              "processing_time": "15 minutes",
+              "person": "BAO Staff"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.4 The BAO will also send a thank you letter to the rest of the applicants",
+              "fees": "",
+              "processing_time": "",
+              "person": ""
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.5 The BAO will create publication materials for the official university provider of a specific project as public announcement",
+              "fees": "None",
+              "processing_time": "10 minutes",
+              "person": "BAO Staff"
+            },
+            {
+              "client_step": "",
+              "agency_action": "2.6 The BAO together with BRGASO, will discuss the terms and conditions to the official provider. Orientation and negotiation with the provider will also be conducted in this activity",
+              "fees": "None",
+              "processing_time": "3 hours",
+              "person": "BAO BRGASO Official Partner"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "3 days, 4 hours and 55 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "Applicant BAO Director and Staff",
+            "Applicant BAO Staff",
+            "BAO BRGASO OVPFA OP",
+            "BAO Staff",
+            "BAO BRGASO Official Partner",
+            "None"
+          ],
+          "release": "2.3 Once the office receives the Office Order, the BAO will send a congratulatory email to the Official Provider",
+          "source_pages": [
+            447,
+            450
+          ]
+        },
+        {
+          "id": "bao-06",
+          "no": 6,
+          "title": "Selling and Distribution of Instructional Materials",
+          "description": "Ensures that students have access to essential learning resources approved by Rizal Technological University (RTU). This service covers the process for the selling of instructional materials to students to support academic programs and enhance learning experiences",
+          "classification": "Simple",
+          "type_of_transaction": "G2C – Government to Citizen",
+          "who_may_avail": "Students of RTU",
+          "requirements": [
+            {
+              "item": "1. Instructional Materials Order Slip",
+              "where_to_secure": "Applicants",
+              "kind": "item"
+            }
+          ],
+          "steps": [
+            {
+              "client_step": "1. The students will book an appointment to purchase their desired instructional materials through the Google link/form provided by the BAO",
+              "agency_action": "1.1 The BAO will collate the data and prepare the list of expected buyers for the next day",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "BAO Staff Students"
+            },
+            {
+              "client_step": "2. The student will secure an order slip from the BAO on their appointment date. The student will complete the order slip containing the details of the instructional materials they want to purchase",
+              "agency_action": "2.1 The BAO staff will check and verify if the written codes and book titles match. Once confirmed, the staff will stamp “For Payment” on the order slip of the student, indicating the date and the staff’s signature",
+              "fees": "None",
+              "processing_time": "5 minutes",
+              "person": "BAO Staff Student"
+            },
+            {
+              "client_step": "3. The student will proceed to the Cashier’s Office to pay for their ordered instructional materials. The Cashier’s Office will issue an official receipt reflecting the paid books and their corresponding amounts",
+              "agency_action": "3.1 The BAO Staff will release the paid instructional materials to the student. Additionally, the staff must encode the claimed instructional materials into the system while the student is accomplishing the log sheet. The staff will stamp the back of the book/s with “Sold” and “released” on the OR, indicating the date and the staff’s signature",
+              "fees": "Depending on the ordered instructional materials",
+              "processing_time": "10 minutes",
+              "person": "BAO Staff CDO Staff Students"
+            }
+          ],
+          "fees": [],
+          "fees_total": "None",
+          "fees_varies": false,
+          "processing_time": "20 minutes",
+          "processing_time_varies": false,
+          "person_responsible": [
+            "BAO Staff Students",
+            "BAO Staff Student",
+            "BAO Staff CDO Staff Students",
+            "Depending on the ordered instructional materials"
+          ],
+          "release": "3. The student will proceed to the Cashier’s Office to pay for their ordered instructional materials. The Cashier’s Office will issue an official receipt reflecting the paid books and their corresponding amounts. 3.1 The BAO Staff will release the paid instructional materials to the student. Additionally, the staff must encode the claimed instructional materials into the system while the student is accomplishing the log sheet. The staff will stamp the back of the book/s with “Sold” and “released” on the OR, indicating the date and the staff’s signature",
+          "source_pages": [
+            451,
+            452
+          ]
+        }
+      ],
+      "service_count": 6,
+      "transactions": [
+        "Rental of RTU Facilities",
+        "Issuance of Rental Contract for New Concessionaires",
+        "Claiming of Graduation Picture",
+        "Issuance of Billing Statements and Payment Processes of Concessionaire",
+        "Selection of Official Business Partners",
+        "Selling and Distribution of Instructional Materials"
+      ],
+      "charter_title": "BUSINESS AFFAIRS OFFICE"
+    },
+    {
       "id": "cashier",
       "name": "Cash and Disbursement Office (Cashier)",
       "short_name": "Cashier",
@@ -7934,7 +10675,7 @@
   ],
   "directory": {
     "url": "https://www.rtu.edu.ph/contact-us/",
-    "note": "Official RTU office contact list, posted in the GTTGB APP group chat, 13 Dec 2026 for offices with no entry in the handbook's List of Offices. The rows below are the group's building directory from its campus walk (20:11); the app has tours only for the four offices in its scope.",
+    "note": "Official RTU office contact list, posted in the GTTGB APP group chat, 13 Dec 2026 for offices with no entry in the handbook's List of Offices. The rows below are the group's building directory from its campus walk (20:11); the app has tours for the seven offices in its scope.",
     "offices": [
       {
         "short": "SASU",

@@ -1,6 +1,6 @@
 {
   "_comment": "The walk from outside each building to the office door, as an ordered list of scenes. Kharla asked for this on 14 December 2026 at 23:17, arrows that lead you to the exact office, not only to the building. A step with a scene id is bound and playable. A step with needs_photo is a gap: the arrow cannot be drawn until the label pass binds a real photo of that spot.",
-  "source": "GTTGB APP group chat, 14 December 2026, 23:17, Kharla Louise, plus the group's 13 and 14 December photo shoots",
+  "source": "GTTGB APP group chat, 14 December 2026, 23:17, Kharla Louise, plus the group's 13 and 14 December photo shoots and the 15 December 2026 upload",
   "offices": {
     "srau": {
       "label": "Student Records and Admission Unit",
@@ -118,6 +118,98 @@
           "text": "Arrive at the payment counter",
           "scene": "counter",
           "scene_title": "Counter"
+        }
+      ]
+    },
+    "sfao": {
+      "label": "Scholarship and Financial Assistance Unit",
+      "building": "wellness",
+      "floor": "2",
+      "steps": [
+        {
+          "kind": "approach",
+          "text": "Walk to the Wellness Building entrance",
+          "needs_photo": "outdoor approach to the Wellness Building"
+        },
+        {
+          "kind": "lobby",
+          "text": "Step into the lobby, by the lift and the stairs",
+          "scene": "lobby",
+          "scene_title": "Ground floor"
+        },
+        {
+          "kind": "stairwell",
+          "text": "Take the stairs to the second floor",
+          "scene": "landing",
+          "scene_title": "Stairs"
+        },
+        {
+          "kind": "corridor",
+          "text": "Follow the corridor past the offices",
+          "scene": "corridor",
+          "scene_title": "Offices"
+        },
+        {
+          "kind": "door",
+          "text": "Arrive at the Scholarship and Financial Assistance Unit",
+          "scene": "office",
+          "scene_title": "SFAO"
+        }
+      ]
+    },
+    "miso": {
+      "label": "Management Information System Office",
+      "building": "profeta",
+      "floor": "1",
+      "steps": [
+        {
+          "kind": "approach",
+          "text": "Walk to the Dr. Lydia M. Profeta Building",
+          "scene": "exterior",
+          "scene_title": "Profeta Building"
+        },
+        {
+          "kind": "corridor",
+          "text": "Follow the ground floor corridor to the Management Information Center",
+          "scene": "door",
+          "scene_title": "MIC"
+        },
+        {
+          "kind": "door",
+          "text": "Arrive at the Management Information System Office window",
+          "scene": "office",
+          "scene_title": "MISO"
+        }
+      ]
+    },
+    "bao": {
+      "label": "Business Affairs Office",
+      "building": "old_building",
+      "floor": "1",
+      "steps": [
+        {
+          "kind": "approach",
+          "text": "Walk to the Promenade",
+          "scene": "promenade",
+          "scene_title": "Promenade"
+        },
+        {
+          "kind": "corridor",
+          "text": "Cross the covered concourse toward the Business Affairs Office",
+          "scene": "concourse",
+          "scene_title": "Concourse"
+        },
+        {
+          "kind": "entrance",
+          "text": "Arrive at the Business Affairs Office entrance",
+          "scene": "entrance",
+          "scene_title": "Entrance"
+        },
+        {
+          "kind": "door",
+          "text": "Arrive at the Business Affairs Office",
+          "scene": "office",
+          "scene_title": "BAO"
         }
       ]
     }
