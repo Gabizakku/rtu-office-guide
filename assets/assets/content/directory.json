@@ -74,6 +74,7 @@
      "ROTC"
     ],
     "2": [
+     "CED Dean's Office",
      "Entrepreneurship Incubation Room"
     ],
     "4": [
@@ -116,7 +117,6 @@
      "Science Laboratory Room"
     ],
     "8": [
-     "CED Dean's Office",
      "SHS Learning Resource Center",
      "CED Department Heads Office",
      "CED Counseling Room",
@@ -166,13 +166,15 @@
    }
   }
  },
- "corrections": [
+ "applied": [
   {
    "office": "CED Dean's Office",
    "poster": "Snagah Building, 8th floor",
    "current": "Old Building, 2nd floor",
-   "source": "GTTGB APP group chat, 14 December 2026, 23:14, Janna: sa ob, 2nd, asked by Jyra who flagged the poster as outdated"
-  },
+   "source": "GTTGB APP group chat, 14 December 2026, 23:14, Janna; confirmed by Jose Buan II, 22 December 2026, 15:18. Moved in buildings above; not shown in the app."
+  }
+ ],
+ "corrections": [
   {
    "office": "Registrar's Office",
    "poster": "Main Academic Building, 1st floor",
