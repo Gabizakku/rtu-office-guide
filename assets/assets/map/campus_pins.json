@@ -40,6 +40,13 @@
    "y_pct": 30.54
   },
   {
+   "id": "rnd",
+   "number": "B8",
+   "title": "R&D Building",
+   "x_pct": 75.76,
+   "y_pct": 25.73
+  },
+  {
    "id": "snagah",
    "number": "",
    "title": "SNAGAH",

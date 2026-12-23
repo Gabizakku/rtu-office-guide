@@ -1,8 +1,9 @@
 {
- "_comment": "Every office the university's own wall directory posts, building by building and floor by floor, as photographed in the GTTGB APP group on 14 December 2026. Data only; the app renders what it needs.",
+ "_comment": "Every office the university's own wall directory posts, building by building and floor by floor, as photographed in the GTTGB APP group on 14 December 2026, with the group's 23 December 2026 change lists applied. Data only; the app renders what it needs.",
  "source": {
   "poster": "Faculty Offices wall directory, RTU Mandaluyong, three panels photographed 14 December 2026 at 23:06",
   "corrections": "GTTGB APP group chat, 14 December 2026, 23:14",
+  "updates": "GTTGB APP group chat, 23 December 2026, 21:12 to 21:15, Louise: relocations, removals, additions and the R&D Building",
   "note": "The poster is a photograph of the building's own signage. Where it is outdated the group's correction is applied and recorded in corrections below."
  },
  "buildings": {
@@ -20,16 +21,24 @@
     ],
     "3": [
      "Fitness Gym",
-     "International Linkages and External Affairs (ILEA)",
-     "CBEA Dean's Office",
-     "CBEA Department Head Office"
+     "International Linkages and External Affairs (ILEA)"
     ],
     "4": [
      "RTU Dulaang Rizalia",
      "Tunog Rizalia Rondalla",
-     "Cultural Affairs Office",
      "RTU Kultura Rizalia Dance Troops",
-     "RTU Himig Rizalia"
+     "RTU Himig Rizalia",
+     "RTU Kultura Rizalia",
+     "Dance Sports"
+    ],
+    "5": [
+     "Sports Training Area"
+    ],
+    "6": [
+     "Pool Area"
+    ],
+    "7": [
+     "Court"
     ]
    }
   },
@@ -56,9 +65,7 @@
     "5": [
      "Supply and Equipment Room",
      "Research and Extension Office",
-     "Accreditation Room (IHK)",
      "Institute of Flexible Learning and Digital Education (IFLDE)",
-     "IHK Reading Center",
      "E-Customer Service Training Center"
     ]
    }
@@ -75,10 +82,13 @@
     ],
     "2": [
      "CED Dean's Office",
-     "Entrepreneurship Incubation Room"
+     "CED Department Heads Office",
+     "The Guardian Publication"
     ],
-    "4": [
-     "Office of AHRMS"
+    "3": [
+     "LHS Faculty Room",
+     "Curriculum and Instruction Office (UCIO)",
+     "Institutional Quality Management System Office (IQMSO)"
     ]
    }
   },
@@ -96,6 +106,17 @@
     ],
     "2": [
      "Office of the President"
+    ],
+    "3": [
+     "Classroom"
+    ],
+    "4": [
+     "Classroom"
+    ],
+    "5": [
+     "Chemistry Lab",
+     "Mini Theater",
+     "Cultural Affairs Office"
     ]
    }
   },
@@ -103,31 +124,37 @@
    "label": "Snagah Building (TED)",
    "floors": {
     "2": [
-     "CBEA Library",
-     "CED Library"
+     "CBEA Library"
     ],
     "3": [
      "ComLab"
     ],
-    "4": [
-     "LHS Faculty Room",
-     "Educational Technology Lab or Speech Lab"
-    ],
     "7": [
-     "Science Laboratory Room"
+     "Marketing Management (MM) Room"
     ],
     "8": [
-     "SHS Learning Resource Center",
-     "CED Department Heads Office",
-     "CED Counseling Room",
-     "SHS Faculty Lounge",
-     "SHS-SSG Office"
+     "Room 801 - CBEA Dean's Office",
+     "Room 802 - Junior Marketing Association (JMA) Office",
+     "Room 804 - Department Head's Office"
     ],
     "10": [
      "Accreditation Office"
     ],
     "11": [
      "Penthouse"
+    ],
+    "Floor not given": [
+     "Office of AHRMS",
+     "Entrepreneurship Incubation Room"
+    ]
+   }
+  },
+  "rnd": {
+   "label": "R&D Building (Research and Development)",
+   "floors": {
+    "4": [
+     "IHK Reading Center",
+     "Accreditation Room (IHK)"
     ]
    }
   },

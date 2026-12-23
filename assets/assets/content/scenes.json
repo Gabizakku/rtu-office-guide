@@ -9,7 +9,7 @@
           "id": "exterior",
           "title": "Stairs",
           "image": "assets/scenes/wellness_registrar_approach.jpg",
-          "caption": "Stairs in the Wellness Building, up to the Student Records and Admission Unit on the second floor",
+          "caption": "Stairs in the Wellness Building, up to the Student Records and Admission Office on the second floor",
           "hotspots": [
             {
               "label": "Up to the registrar",
@@ -23,7 +23,7 @@
           "id": "entrance",
           "title": "Office",
           "image": "assets/scenes/wellness_registrar_unit.jpg",
-          "caption": "Student Records and Admission Unit, second floor, Wellness Building",
+          "caption": "Student Records and Admission Office, second floor, Wellness Building",
           "hotspots": [
             {
               "label": "Services here",
@@ -42,13 +42,13 @@
       ]
     },
     "saasu": {
-      "label": "Student and Alumni Services",
+      "label": "Student Affairs",
       "scenes": [
         {
           "id": "hallway",
           "title": "Landing",
           "image": "assets/scenes/saasu_approach.jpg",
-          "caption": "Wellness Building, a stair landing on the way to the Student and Alumni Services Unit. The stairs go up from here.",
+          "caption": "Wellness Building, a stair landing on the way to the Student Affairs Office (SAO). The stairs go up from here.",
           "hotspots": [
             {
               "lat": -8,
@@ -67,7 +67,7 @@
             {
               "lat": -4,
               "lon": 5,
-              "label": "To the unit door",
+              "label": "To the office door",
               "to": "door"
             },
             {
@@ -82,7 +82,7 @@
           "id": "door",
           "title": "Door",
           "image": "assets/scenes/saasu_door.jpg",
-          "caption": "Student and Alumni Services Unit, the glass door with the citizen's charter and the office's notices",
+          "caption": "Student Affairs Office (SAO), the glass door with the citizen's charter and the office's notices",
           "hotspots": [
             {
               "lat": -2,
@@ -279,7 +279,7 @@
           "id": "office",
           "title": "SFAO",
           "image": "assets/scenes/sfao_office.jpg",
-          "caption": "Scholarship and Financial Assistance Unit, second floor, Wellness Building",
+          "caption": "Scholarship and Financial Assistance Office, second floor, Wellness Building",
           "hotspots": [
             {
               "lat": -2,

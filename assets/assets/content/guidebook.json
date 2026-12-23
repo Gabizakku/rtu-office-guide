@@ -57,102 +57,6 @@
         "lead": "All genders can have their own hairstyles and length provided that they look clean, combed, and neat or fixed inside the University."
       },
       {
-        "title": "Tattoos",
-        "lead": "Full or half-body tattoo is not permitted, only small non-revealing, non-distracting tattoos are allowed."
-      },
-      {
-        "title": "Cross dressing",
-        "lead": "Cross-dressing is permitted for our LGBTQIA+ as long as the dress is within the permissible garments specified in this code."
-      },
-      {
-        "title": "Headwear and grooming",
-        "items": [
-          "No heavy make-up for all genders",
-          "Wearing of face mask is still encouraged",
-          "Unless natural, light hair colors are not permitted; nevertheless, dark brown are allowed",
-          "The wearing of multiple earrings of all genders is not allowed",
-          "Wearing of earrings by male is not allowed",
-          "They are required to wear decent haircut",
-          "All body piercings of any forms are not allowed for all genders"
-        ]
-      },
-      {
-        "title": "Upper garments",
-        "items": [
-          "Must cover shoulder to shoulder",
-          "No obscene, disrespectful, profane language or provocative pictures on clothing or jewelry",
-          "No spaghetti-strapped, sleeveless, haltered, see-through blouses; midriffs; tube backless; plunging necklines",
-          "No sando/sleeveless shirts"
-        ]
-      },
-      {
-        "title": "Lower garments",
-        "items": [
-          "Undergarments and the buttocks must remain entirely covered even while seated",
-          "No rips/tears or skin tight items",
-          "Skirts must be at least 2 inches below the knee",
-          "Jeans with tattered/ripped designs are not allowed"
-        ]
-      },
-      {
-        "title": "Footwear",
-        "items": [
-          "Should be secured to ankle"
-        ],
-        "ok": [
-          "Closed shoes",
-          "Black shoes",
-          "Rubber shoes for men and women"
-        ],
-        "no": [
-          "Sandals",
-          "Crocs",
-          "Slippers"
-        ]
-      },
-      {
-        "title": "Not sure about your outfit?",
-        "lead": "If you are unsure whether what you are wearing is appropriate, please visit the Student and Alumni Affairs Services Unit (SAASU, former CSA) for further information.",
-        "office": "saasu"
-      }
-    ],
-    "source": "Dress Code for all RTU community and guests. The Office of the President, through Office Order No. 419, s. 2023, approved the New Dress Code on March 2, 2023."
-  },
-  "visitor": {
-    "sections": [
-      {
-        "title": "Dress code guidelines",
-        "lead": "Wearing of the following is strictly prohibited inside the University.",
-        "letters": true,
-        "items": [
-          "Slippers of any material, kind or form",
-          "Caps/hats inside the building/classroom",
-          "Spaghetti-strapped, sleeveless, haltered, see-through blouses; midriffs; tube backless; plunging necklines",
-          "Sando/sleeveless shirts",
-          "Obscene, disrespectful, profane language or provocative pictures on clothing or jewelry",
-          "Ripped jeans/torn maong pants, shorts, miniskirts, pedal pushers, sando-type shirts, leggings, sleeveless blouses, bare midribs, see-through garments, clothing which bares the chest and navel, tube tops and halter tops/crop tops",
-          "Skirts with slits reaching the upper thighs; micro-mini skirts",
-          "Short shorts",
-          "No heavy make-up for all genders",
-          "Unless natural, light hair colors are not permitted; nevertheless, dark brown are allowed",
-          "Multiple earrings for all genders",
-          "The wearing of earrings for males is not allowed",
-          "All body piercings of any forms are not allowed for all genders"
-        ]
-      },
-      {
-        "title": "Haircut",
-        "lead": "All genders can have their own hairstyles and length provided that they look clean, combed, and neat or fixed inside the University."
-      },
-      {
-        "title": "Tattoos",
-        "lead": "Full or half-body tattoo is not permitted, only small non-revealing, non-distracting tattoos are allowed."
-      },
-      {
-        "title": "Cross dressing",
-        "lead": "Cross-dressing is permitted for our LGBTQIA+ as long as the dress is within the permissible garments specified in this code."
-      },
-      {
         "title": "Hair colors",
         "swatches_ok": [
           [
@@ -245,6 +149,14 @@
         "lead": "Unconventional hair colors are not acceptable."
       },
       {
+        "title": "Tattoos",
+        "lead": "Full or half-body tattoo is not permitted, only small non-revealing, non-distracting tattoos are allowed."
+      },
+      {
+        "title": "Cross dressing",
+        "lead": "Cross-dressing is permitted for our LGBTQIA+ as long as the dress is within the permissible garments specified in this code."
+      },
+      {
         "title": "Headwear and grooming",
         "items": [
           "No heavy make-up for all genders",
@@ -292,7 +204,95 @@
       },
       {
         "title": "Not sure about your outfit?",
-        "lead": "If you are unsure whether what you are wearing is appropriate, please visit the Student and Alumni Affairs Services Unit (SAASU, former CSA) for further information.",
+        "lead": "If you are unsure whether what you are wearing is appropriate, please visit the Student Affairs Office (SAO, former CSA) for further information.",
+        "office": "saasu"
+      }
+    ],
+    "source": "Dress Code for all RTU community and guests. The Office of the President, through Office Order No. 419, s. 2023, approved the New Dress Code on March 2, 2023."
+  },
+  "visitor": {
+    "sections": [
+      {
+        "title": "Dress code guidelines",
+        "lead": "Wearing of the following is strictly prohibited inside the University.",
+        "letters": true,
+        "items": [
+          "Slippers of any material, kind or form",
+          "Caps/hats inside the building/classroom",
+          "Spaghetti-strapped, sleeveless, haltered, see-through blouses; midriffs; tube backless; plunging necklines",
+          "Sando/sleeveless shirts",
+          "Obscene, disrespectful, profane language or provocative pictures on clothing or jewelry",
+          "Ripped jeans/torn maong pants, shorts, miniskirts, pedal pushers, sando-type shirts, leggings, sleeveless blouses, bare midribs, see-through garments, clothing which bares the chest and navel, tube tops and halter tops/crop tops",
+          "Skirts with slits reaching the upper thighs; micro-mini skirts",
+          "Short shorts",
+          "No heavy make-up for all genders",
+          "Unless natural, light hair colors are not permitted; nevertheless, dark brown are allowed",
+          "Multiple earrings for all genders",
+          "The wearing of earrings for males is not allowed",
+          "All body piercings of any forms are not allowed for all genders"
+        ]
+      },
+      {
+        "title": "Haircut",
+        "lead": "All genders can have their own hairstyles and length provided that they look clean, combed, and neat or fixed inside the University."
+      },
+      {
+        "title": "Tattoos",
+        "lead": "Full or half-body tattoo is not permitted, only small non-revealing, non-distracting tattoos are allowed."
+      },
+      {
+        "title": "Cross dressing",
+        "lead": "Cross-dressing is permitted for our LGBTQIA+ as long as the dress is within the permissible garments specified in this code."
+      },
+      {
+        "title": "Headwear and grooming",
+        "items": [
+          "No heavy make-up for all genders",
+          "Wearing of face mask is still encouraged",
+          "Unless natural, light hair colors are not permitted; nevertheless, dark brown are allowed",
+          "The wearing of multiple earrings of all genders is not allowed",
+          "Wearing of earrings by male is not allowed",
+          "They are required to wear decent haircut",
+          "All body piercings of any forms are not allowed for all genders"
+        ]
+      },
+      {
+        "title": "Upper garments",
+        "items": [
+          "Must cover shoulder to shoulder",
+          "No obscene, disrespectful, profane language or provocative pictures on clothing or jewelry",
+          "No spaghetti-strapped, sleeveless, haltered, see-through blouses; midriffs; tube backless; plunging necklines",
+          "No sando/sleeveless shirts"
+        ]
+      },
+      {
+        "title": "Lower garments",
+        "items": [
+          "Undergarments and the buttocks must remain entirely covered even while seated",
+          "No rips/tears or skin tight items",
+          "Skirts must be at least 2 inches below the knee",
+          "Jeans with tattered/ripped designs are not allowed"
+        ]
+      },
+      {
+        "title": "Footwear",
+        "items": [
+          "Should be secured to ankle"
+        ],
+        "ok": [
+          "Closed shoes",
+          "Black shoes",
+          "Rubber shoes for men and women"
+        ],
+        "no": [
+          "Sandals",
+          "Crocs",
+          "Slippers"
+        ]
+      },
+      {
+        "title": "Not sure about your outfit?",
+        "lead": "If you are unsure whether what you are wearing is appropriate, please visit the Student Affairs Office (SAO, former CSA) for further information.",
         "office": "saasu"
       }
     ],

@@ -3,7 +3,7 @@
   "source": "GTTGB APP group chat, 14 December 2026, 23:17, Kharla Louise, plus the group's 13 and 14 December photo shoots and the 15 December 2026 upload",
   "offices": {
     "srau": {
-      "label": "Student Records and Admission Unit",
+      "label": "Student Records and Admission Office",
       "building": "wellness",
       "floor": "2",
       "steps": [
@@ -25,14 +25,14 @@
         },
         {
           "kind": "door",
-          "text": "Arrive at the unit",
+          "text": "Arrive at the office",
           "scene": "entrance",
           "scene_title": "Office"
         }
       ]
     },
     "saasu": {
-      "label": "Student and Alumni Services Unit",
+      "label": "Student Affairs Office (SAO)",
       "building": "wellness",
       "floor": "2",
       "steps": [
@@ -60,7 +60,7 @@
         },
         {
           "kind": "door",
-          "text": "Arrive at the unit door",
+          "text": "Arrive at the office door",
           "scene": "door",
           "scene_title": "Door"
         }
@@ -122,7 +122,7 @@
       ]
     },
     "sfao": {
-      "label": "Scholarship and Financial Assistance Unit",
+      "label": "Scholarship and Financial Assistance Office",
       "building": "wellness",
       "floor": "2",
       "steps": [
@@ -151,7 +151,7 @@
         },
         {
           "kind": "door",
-          "text": "Arrive at the Scholarship and Financial Assistance Unit",
+          "text": "Arrive at the Scholarship and Financial Assistance Office",
           "scene": "office",
           "scene_title": "SFAO"
         }
