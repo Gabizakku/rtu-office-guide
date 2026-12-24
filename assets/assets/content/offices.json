@@ -10681,8 +10681,8 @@
    "short_name": "Clinic",
    "tagline": "Medical and Dental Services Center",
    "scene_prefix": "walk",
-   "charter_title": null,
-   "description": "",
+   "charter_title": "HEALTH AND SERVICES OFFICE",
+   "description": "12 transactions are documented for this office in the Citizen's Charter 2025 (2nd ed.).",
    "location": {
     "mandaluyong": "Ground floor, Profeta Building. The glass doors across from the cashier hall.",
     "pasig": "",
@@ -10697,11 +10697,879 @@
     "email": "clinic@rtu.edu.ph",
     "note": "From the RTU contact page, rtu.edu.ph/contact-us, read 24 December 2026."
    },
-   "source_pages": [],
-   "services": [],
-   "service_count": 0,
+   "source_pages": [
+    62,
+    542
+   ],
+   "services": [
+    {
+     "id": "clinic-01",
+     "no": 1,
+     "title": "Medical Consultation",
+     "description": "A procedure done wherein a student, employee or their dependents and other clients (visitor’s, concessionaires, external service workers etc.), seeks health advice and treatment from the University Physician",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Student, Dependent of Employee and other clients",
+     "requirements": [
+      {
+       "item": "1. Admission Slip (Student with no ID)",
+       "where_to_secure": "Student Records and Admission / Registrar (Ground Floor, MAB Building)",
+       "kind": "item"
+      },
+      {
+       "item": "2. Identification Document (1 copy)",
+       "where_to_secure": "Management Information System Office (Ground Floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "3. Health Services Record (RTU-HSU-001) (1 copy)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "4. Physical Examination Form (RTU-HSU-002)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "5. Progress Notes (RTU-HSU-003)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "6. Laboratory Result (If needed) (1 original and 1 photocopy)",
+       "where_to_secure": "Client",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Present ID or Admission Slip to the Nurse’s Station. Fill up of forms",
+       "agency_action": "1.1 Creation or Retrieval of Medical Health Record from the Medical Records Section. a. Taking of Vital Signs",
+       "fees": "None",
+       "processing_time": "10 minutes",
+       "person": "Nurse"
+      },
+      {
+       "client_step": "2. Proceed to Physician’s room / Treatment Room",
+       "agency_action": "2.1 Consultation and assessment of medical concern. The University Physician will dispense the following: a. Issuance of prescription b. Request For diagnostic tests (if needed) c. Referral to Specialists (if needed) 2.2 Perform minor medical procedures (cleaning and or suturing of small wounds, incision and drainage or removal of foreign body, ear cleaning, etc.)",
+       "fees": "None",
+       "processing_time": "20 minutes",
+       "person": "Physician/Nurse"
+      },
+      {
+       "client_step": "3. Return to Nurse’s Station / Accomplish customer survey satisfaction form",
+       "agency_action": "3.1 Dispense medicine if needed. b. Provide and instruct to fill out the Client Satisfaction Form. c. Records are returned to Medical Records file",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Nurse"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "33 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Nurse",
+      "Physician/Nurse"
+     ],
+     "release": "3. Return to Nurse’s Station / Accomplish customer survey satisfaction form. 3.1 Dispense medicine if needed. b. Provide and instruct to fill out the Client Satisfaction Form. c. Records are returned to Medical Records file",
+     "source_pages": [
+      62,
+      64
+     ]
+    },
+    {
+     "id": "clinic-02",
+     "no": 2,
+     "title": "Medical Clearance for Students as Pre-requisite for Enrollment",
+     "description": "A medical procedure wherein an incoming freshman (undergraduate and graduate school), a returnee student, transferee student, lateral entry student, foreign student, high-school student and student (enrolling for 2nd and 3rd year), will undergo medical examination and clearance prior to enrolment / re-enrolment",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Student",
+     "requirements": [
+      {
+       "item": "1. Admission Slip (Student with no ID)",
+       "where_to_secure": "Student Records and Admission / Registrar (Ground Floor, MAB Building)",
+       "kind": "item"
+      },
+      {
+       "item": "2. Identification Document (1 copy)",
+       "where_to_secure": "Management Information System Office (Ground Floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "3. Chest X-ray and X-ray plate – within 6 months (1 original and 1 photo copy)",
+       "where_to_secure": "Diagnostic Facility of choice",
+       "kind": "item"
+      },
+      {
+       "item": "4. Drug Test – Incoming students except High School (1 original and 1 photo copy)",
+       "where_to_secure": "Diagnostic Facility of choice",
+       "kind": "item"
+      },
+      {
+       "item": "5. 1x1 ID picture (1 piece)",
+       "where_to_secure": "Client",
+       "kind": "item"
+      },
+      {
+       "item": "6. Health Services Record (RTU-HSU-001) (1 copy)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Online Schedule (*This only applies when the daily client limit has been met)",
+       "agency_action": "1.1 Provide the QR code for the online schedule",
+       "fees": "",
+       "processing_time": "",
+       "person": ""
+      },
+      {
+       "client_step": "2. Present ID or Admission Slip to Nurse’s Station. Fill up of forms",
+       "agency_action": "2.1 Provide blank Student Record Form and attach all laboratory results. 2.2 Taking of Vital Signs",
+       "fees": "",
+       "processing_time": "",
+       "person": ""
+      },
+      {
+       "client_step": "3. Proceed to Physician’s room",
+       "agency_action": "3.1 Consultation and assessment. The University Physician will dispense the following: a. Issuance of Medical Clearance b. Issuance of prescription (if needed) c. Request For diagnostic tests (if needed) d. Referral to Specialists (if needed)",
+       "fees": "",
+       "processing_time": "",
+       "person": ""
+      },
+      {
+       "client_step": "4. Return to Nurse’s Station / Accomplish customer survey satisfaction form",
+       "agency_action": "4.1 Advise client to proceed to Dental Clinic for dental clearance. 4.2 Provide a copy and instruct on how to fill out the Client Satisfaction Form. 4.3 Records are returned to Medical Records file",
+       "fees": "",
+       "processing_time": "",
+       "person": ""
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "23 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [],
+     "release": "4. Return to Nurse’s Station / Accomplish customer survey satisfaction form. 4.1 Advise client to proceed to Dental Clinic for dental clearance. 4.2 Provide a copy and instruct on how to fill out the Client Satisfaction Form. 4.3 Records are returned to Medical Records file",
+     "source_pages": [
+      65,
+      67
+     ]
+    },
+    {
+     "id": "clinic-03",
+     "no": 3,
+     "title": "Medical Clearance for Cooperative Education/ On-The-Job/ Practice Teaching/ University Activity",
+     "description": "This is a procedure where students eligible for COE or OJT Training, Athletes, Artist or any Student who will undergo medical examination and clearance prior their training/event/ activity",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Student who will undergoing COE/OJT/Practice Teaching/University Activity/Athletes/Artist",
+     "requirements": [
+      {
+       "item": "1. Identification Document (1 Photocopy)",
+       "where_to_secure": "Management Information System Office (Ground Floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "2. Medical Health Record (RTU-HSU-001)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "3. Cooperative Education Office (CoEO) Students and Students participating in any University activity • Original Copy and 1 pc photocopy of Chest X-ray results with plates (within 6 months) • 1 pc Health Record Form (c/o HSU)",
+       "where_to_secure": "Diagnostic Facility of choice / Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "4. Practice Teaching (CED) • Chest X-ray results with plates (within 6 months) (1 original and 1 photocopy) • Complete Blood Count and Platelet Count (1 original and 1 photocopy) • Urinalysis (1 original and 1 photocopy) • Practice Teaching Form (c/o CED) (1 original and 1 photocopy)",
+       "where_to_secure": "Diagnostic Facility of choice / College of Education (2nd Floor, Old Building)",
+       "kind": "item"
+      },
+      {
+       "item": "5. Athlete • Chest X-ray results with plates (within 6 months) (1 original and 1 photocopy) • Blood Typing (First time clearance) (1 original and 1 photocopy) • Sports Clearance Form (depending on the event c/o SDU) (1 original and 1 photocopy)",
+       "where_to_secure": "Diagnostic Facility of choice / Sports Dev. & Wellness Center (2nd floor, Wellness Building)",
+       "kind": "item"
+      },
+      {
+       "item": "6. Artist • Chest X-ray results with plates (within 6 months) (1 original and 1 photocopy) • Event Clearance Form (depending on the Event c/o CAU)",
+       "where_to_secure": "Diagnostic Facility of choice / Culture and the Arts Office (4th Floor, Wellness Building)",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Present ID, COE / OJT form, or other Clearance Form to Nurse’s Station. Fill up of forms",
+       "agency_action": "1.1 Retrieval of the Medical Record and attachment of laboratory results. 1.2 Taking of Vital Signs",
+       "fees": "None",
+       "processing_time": "10 minutes",
+       "person": "Nurse"
+      },
+      {
+       "client_step": "2. Proceed to Physician’s room",
+       "agency_action": "2.1 Consultation and assessment of medical concern. The University Physician will dispense the following: a. Issuance of medical clearance b. Issuance of prescription (if needed) c. Request For diagnostic tests (if needed) d. Referral to Specialists (if needed)",
+       "fees": "None",
+       "processing_time": "10 minutes",
+       "person": "Physician"
+      },
+      {
+       "client_step": "3. Return to Nurse’s Station / Accomplish customer survey satisfaction form",
+       "agency_action": "3.1 Advise client to proceed to Dental Clinic for dental clearance. 3.2 Provide a copy and instruct to fill out the Client Satisfaction Form. 3.3 Records are returned to Medical Records file",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Nurse"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "23 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Nurse",
+      "Physician"
+     ],
+     "release": "3. Return to Nurse’s Station / Accomplish customer survey satisfaction form. 3.1 Advise client to proceed to Dental Clinic for dental clearance. 3.2 Provide a copy and instruct to fill out the Client Satisfaction Form. 3.3 Records are returned to Medical Records file",
+     "source_pages": [
+      68,
+      70
+     ]
+    },
+    {
+     "id": "clinic-04",
+     "no": 4,
+     "title": "Medical Clearance for New Employees (Pre-Employment)",
+     "description": "A procedure wherein a new employee or an old employee for change of employment status, will undergo physical examination and clearance as a requirement for employment",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "New Employee",
+     "requirements": [
+      {
+       "item": "1. Identification Document (1 Photocopy)",
+       "where_to_secure": "Management Information System Office (Ground Floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "2. Pre-employment Checklist (1 Copy)",
+       "where_to_secure": "Human Resource Management Office (2nd Floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "3. Original Copy and 1 pc photocopy of the following: • Complete Blood Count with Platelet Count • Blood Typing • Urinalysis • Fecalysis • Chest X-ray results with plates (within 6 months) • Drug Test • Neuro-Psychiatric Exam",
+       "where_to_secure": "Diagnostic Facility of choice",
+       "kind": "item"
+      },
+      {
+       "item": "4. Physical Examination Form (RTU-HSU-002)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "5. Progress Notes (RTU-HSU-003)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Present ID/ Pre- employment checklist and results of diagnostic tests. Fill up of forms",
+       "agency_action": "1.1 Provide blank Physical Examination Form and attach all laboratory results. 1.2 Taking of Vital Signs",
+       "fees": "None",
+       "processing_time": "10 minutes",
+       "person": "Nurse"
+      },
+      {
+       "client_step": "2. Proceed to Physician’s room",
+       "agency_action": "2.1 Consultation and assessment of medical concern. The University Physician will dispense the following: a. Issuance of medical clearance b. Issuance of prescription (if needed) c. Request For diagnostic tests (if needed) d. Referral to Specialists (if needed)",
+       "fees": "None",
+       "processing_time": "10 minutes",
+       "person": "Physician"
+      },
+      {
+       "client_step": "3. Return to Nurse’s Station / Accomplish customer survey satisfaction form",
+       "agency_action": "3.1 Advise client to proceed to Dental Clinic for dental clearance. 3.2 Provide a copy and instruct to fill out the Client Satisfaction Form. 3.3 Records are returned to Medical Records file",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Nurse"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "23 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Nurse",
+      "Physician"
+     ],
+     "release": "3. Return to Nurse’s Station / Accomplish customer survey satisfaction form. 3.1 Advise client to proceed to Dental Clinic for dental clearance. 3.2 Provide a copy and instruct to fill out the Client Satisfaction Form. 3.3 Records are returned to Medical Records file",
+     "source_pages": [
+      71,
+      73
+     ]
+    },
+    {
+     "id": "clinic-05",
+     "no": 5,
+     "title": "Medical Clearance for Concessionaires",
+     "description": "Staff of concessionaires undergo physical examination as a requirement for the renewal of their contract",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Employees of Concessionaires",
+     "requirements": [
+      {
+       "item": "1. Identification Document (1 Photocopy)",
+       "where_to_secure": "Client",
+       "kind": "item"
+      },
+      {
+       "item": "2. Clearance form for renewal of contract (1 Copy)",
+       "where_to_secure": "Business Affairs Office",
+       "kind": "item"
+      },
+      {
+       "item": "3. Original Copy and 1 pc photocopy of the following: • Chest X-ray with plates (within 6 months) • Complete Blood Count with Platelet Count • Blood Typing (First time Clearance) • Urinalysis • Fecalysis",
+       "where_to_secure": "Diagnostic Facility of choice",
+       "kind": "item"
+      },
+      {
+       "item": "4. Progress Notes (RTU-HSU-003)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Present ID/ Clearance for contract renewal and results of diagnostic tests. Fill up form",
+       "agency_action": "1.1 Retrieval or creation of the Medical Record and attachment of laboratory results. 1.1 Taking of Vital Signs",
+       "fees": "None",
+       "processing_time": "10 minutes",
+       "person": "Nurse"
+      },
+      {
+       "client_step": "2. Proceed to Physician’s room",
+       "agency_action": "2.1 Consultation and assessment of medical concern. The University Physician will dispense the following: a. Issuance of medical clearance b. Issuance of prescription (if needed) c. Request For diagnostic tests (if needed) d. Referral to Specialists (if needed)",
+       "fees": "None",
+       "processing_time": "10 minutes",
+       "person": "Physician"
+      },
+      {
+       "client_step": "3. Return to Nurse’s Station / Accomplish customer survey satisfaction form",
+       "agency_action": "3.1 Provide a copy and instruct to fill out the Client Satisfaction Form. 3.2 Records are returned to Medical Records file",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Nurse"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "23 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Nurse",
+      "Physician"
+     ],
+     "release": "3. Return to Nurse’s Station / Accomplish customer survey satisfaction form. 3.1 Provide a copy and instruct to fill out the Client Satisfaction Form. 3.2 Records are returned to Medical Records file",
+     "source_pages": [
+      74,
+      75
+     ]
+    },
+    {
+     "id": "clinic-06",
+     "no": 6,
+     "title": "Medical Online Consultation for Employees and Dependents (Mandaluyong Campus Only)",
+     "description": "A procedure done wherein an employee or their dependents seeks teleconsultation advice and e-prescription from the University Physician",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Employee’s Dependent",
+     "requirements": [
+      {
+       "item": "1. Soft copy of Laboratory Results (if needed)",
+       "where_to_secure": "Client",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Send a message either thru Clinic E- mail or FB Messenger",
+       "agency_action": "1.1 Patient’s complaints will be elicited first to determine if symptoms are stable for Teleconsult or can be scheduled for an online appointment. 1.2 Patient will be referred to the University Physician",
+       "fees": "None",
+       "processing_time": "10 minutes",
+       "person": "Nurse"
+      },
+      {
+       "client_step": "2. Patient referred to the Doctor for teleconsultation",
+       "agency_action": "2.1 On-line assessment of medical problem. The University Physician may dispense the following: a. Issuance of e- prescription b. Request for e- diagnostic (if needed) c. Referral to specialist (if needed) d. Referral for emergency room or hospitalization (if needed) 2.2 E-prescription or treatment is explained and will be sent thru FB Messenger or E- mail of the client",
+       "fees": "None",
+       "processing_time": "15 minutes",
+       "person": "Physician"
+      },
+      {
+       "client_step": "3. Completion of Consultation / Accomplish customer survey satisfaction form via online QR Code",
+       "agency_action": "3.2 Recording of findings and treatment given to the patient’s medical record 3.3 Provide the QR code for the Client Satisfaction Form",
+       "fees": "None",
+       "processing_time": "5 minutes",
+       "person": "Nurse"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "30 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Nurse",
+      "Physician"
+     ],
+     "release": "3. Completion of Consultation / Accomplish customer survey satisfaction form via online QR Code. 3.2 Recording of findings and treatment given to the patient’s medical record 3.3 Provide the QR code for the Client Satisfaction Form",
+     "source_pages": [
+      76,
+      77
+     ]
+    },
+    {
+     "id": "clinic-07",
+     "no": 7,
+     "title": "Mouth Examination",
+     "description": "It is a preventive dental procedure to record oral health conditions, to check cavities and diagnose oral diseases",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Incoming Student/Returning Student/Transferee Student/Foreign Student/ High School Student/ New Employee",
+     "requirements": [
+      {
+       "item": "1. Dental chart (RTU-HSU-009) (1 copy)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "2. Admission Slip – students with no ID (1 photocopy)",
+       "where_to_secure": "Student Records and Admission / Registrar (Ground Floor, MAB Building)",
+       "kind": "item"
+      },
+      {
+       "item": "3. Identification Document (1 copy)",
+       "where_to_secure": "Management Information System Office (Ground Floor, Profeta Building) / Client",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Present ID/ Admission Slip",
+       "agency_action": "1.1 Creation or Retrieval of Dental form to be filled up by patient",
+       "fees": "None",
+       "processing_time": "5 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "2. Present duly accomplished dental form",
+       "agency_action": "2.1 Charting the oral condition with corresponding color coding of different disease/ abnormalities of each tooth",
+       "fees": "None",
+       "processing_time": "5 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "3. Return Record to Filling Cabinet",
+       "agency_action": "3.1 Records are returned to files",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "4. Accomplish customer survey satisfaction form",
+       "agency_action": "4.1 Direct to drop the form to designated box",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Dentist"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "16 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Dentist"
+     ],
+     "release": "4. Accomplish customer survey satisfaction form. 4.1 Direct to drop the form to designated box",
+     "source_pages": [
+      78,
+      79
+     ]
+    },
+    {
+     "id": "clinic-08",
+     "no": 8,
+     "title": "Dental Examination",
+     "description": "Non-invasive visits where you can discuss dental concerns, oral health issues, and its corresponding treatment",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Students",
+     "requirements": [
+      {
+       "item": "1. Dental chart (RTU-HSU-009) (1 copy)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "2. Admission Slip – students with no ID (1 photocopy)",
+       "where_to_secure": "Student Records and Admission / Registrar (Ground Floor, MAB Building)",
+       "kind": "item"
+      },
+      {
+       "item": "3. Identification Document (1 copy)",
+       "where_to_secure": "Management Information System Office (Ground Floor, Profeta Building) / Client",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Present ID/ Admission Slip",
+       "agency_action": "1.1 Creation or Retrieval of Dental form to be filled up by patient",
+       "fees": "None",
+       "processing_time": "5 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "2. Examination of patient’s oral cavity",
+       "agency_action": "2.1 Evaluation of oral health, recommendation of necessary treatment and issuance of prescription for a particular dental problem",
+       "fees": "None",
+       "processing_time": "15 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "3. Return Record to Filling Cabinet",
+       "agency_action": "3.1 Records are returned to files",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "4. Accomplish customer survey satisfaction form",
+       "agency_action": "4.1 Direct to drop the form to designated box",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Dentist"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "26 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Dentist"
+     ],
+     "release": "4. Accomplish customer survey satisfaction form. 4.1 Direct to drop the form to designated box",
+     "source_pages": [
+      80,
+      81
+     ]
+    },
+    {
+     "id": "clinic-09",
+     "no": 9,
+     "title": "Oral Prophylaxis",
+     "description": "It is a dental procedure in which it involves cleaning of teeth as preventive measure to prevent tooth decay, gum disease, and other dental problems",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Students",
+     "requirements": [
+      {
+       "item": "1. Dental chart (RTU-HSU-009) (1 copy)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "2. Admission Slip – students with no ID (1 photocopy)",
+       "where_to_secure": "Student Records and Admission / Registrar (Ground Floor, MAB Building)",
+       "kind": "item"
+      },
+      {
+       "item": "3. Identification Document (1 copy)",
+       "where_to_secure": "Management Information System Office (Ground Floor, Profeta Building) / Client",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Present ID/ Admission Slip",
+       "agency_action": "1.1 Creation or Retrieval of Dental form to be filled up by patient",
+       "fees": "None",
+       "processing_time": "5 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "2. Proceed to dental chair for oral prophylaxis",
+       "agency_action": "2.1 Ultrasonic and manual scaling. Brushing and rinsing. 2.2 Oral hygiene instruction",
+       "fees": "None",
+       "processing_time": "30 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "3. Return Record to Filling Cabinet",
+       "agency_action": "3.1 Records are returned to files",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "4. Accomplish customer survey satisfaction form",
+       "agency_action": "4.1 Direct to drop the form to designated box",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Dentist"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "41 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Dentist"
+     ],
+     "release": "4. Accomplish customer survey satisfaction form. 4.1 Direct to drop the form to designated box",
+     "source_pages": [
+      82,
+      83
+     ]
+    },
+    {
+     "id": "clinic-10",
+     "no": 10,
+     "title": "Dental Restoration",
+     "description": "It is a dental treatment that aims to restore the function of the tooth, integrity and aesthetic of patient",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Students",
+     "requirements": [
+      {
+       "item": "1. Dental chart (RTU-HSU-009) (1 copy)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "2. Admission Slip – students with no ID (1 photocopy)",
+       "where_to_secure": "Student Records and Admission / Registrar (Ground Floor, MAB Building)",
+       "kind": "item"
+      },
+      {
+       "item": "3. Identification Document (1 copy)",
+       "where_to_secure": "Management Information System Office (Ground Floor, Profeta Building) / Client",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Present ID/ Admission Slip",
+       "agency_action": "1.1 Creation or Retrieval of Dental form to be filled up by patient",
+       "fees": "None",
+       "processing_time": "5 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "2. Proceed to dental chair for oral prophylaxis",
+       "agency_action": "2.1 Preparation of tooth for caries removal, placement of filling and occlusal adjustment. 2.2 Oral hygiene instruction and proper care for restoration",
+       "fees": "None",
+       "processing_time": "30 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "3. Return Record to Filling Cabinet",
+       "agency_action": "3.1 Records are returned to files",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "4. Accomplish customer survey satisfaction form",
+       "agency_action": "4.1 Direct to drop the form to designated box",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Dentist"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "41 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Dentist"
+     ],
+     "release": "4. Accomplish customer survey satisfaction form. 4.1 Direct to drop the form to designated box",
+     "source_pages": [
+      84,
+      85
+     ]
+    },
+    {
+     "id": "clinic-11",
+     "no": 11,
+     "title": "Tooth Extraction",
+     "description": "It is a dental procedure where a badly carious tooth is eliminated to prevent the spread of infection to the surrounding and underlying structure",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Students",
+     "requirements": [
+      {
+       "item": "1. Dental chart (RTU-HSU-009) (1 copy)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "2. Admission Slip – students with no ID (1 photocopy)",
+       "where_to_secure": "Student Records and Admission / Registrar (Ground Floor, MAB Building)",
+       "kind": "item"
+      },
+      {
+       "item": "3. Identification Document (1 copy)",
+       "where_to_secure": "Management Information System Office (Ground Floor, Profeta Building) / Client",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Present ID/ Admission Slip",
+       "agency_action": "1.1 Creation or Retrieval of Dental form to be filled up by patient",
+       "fees": "None",
+       "processing_time": "5 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "2. Proceed to dental chair for oral prophylaxis",
+       "agency_action": "2.1 Skin testing for new patient. 2.2 Tooth extraction, controlling of bleeding and suturing of gums if needed. 2.3 Prescription of medication",
+       "fees": "None",
+       "processing_time": "40 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "3. Return Record to Filling Cabinet",
+       "agency_action": "3.1 Records are returned to files",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Dentist"
+      },
+      {
+       "client_step": "4. Accomplish customer survey satisfaction form",
+       "agency_action": "4.1 Direct to drop the form to designated box",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Dentist"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "51 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Dentist"
+     ],
+     "release": "4. Accomplish customer survey satisfaction form. 4.1 Direct to drop the form to designated box",
+     "source_pages": [
+      86,
+      87
+     ]
+    },
+    {
+     "id": "clinic-12",
+     "no": 12,
+     "title": "Medical Clearance for Old Employees with Change of Employment Status",
+     "description": "A procedure wherein a new employee or an old employee for change of employment status, will undergo physical examination and clearance as a requirement for employment",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens",
+     "who_may_avail": "Employees",
+     "requirements": [
+      {
+       "item": "1. Identification Document (1 copy)",
+       "where_to_secure": "Management Information System Office (Ground Floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "2. Pre-Employment Checklist (1 copy)",
+       "where_to_secure": "Human Resource Management Office (2nd Floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "3. Original Copy and 1 pc photocopy of the following: • Complete Blood Count with Platelet Count • Urinalysis • Stool Exam • Chest X-ray results with plates (within 6 months) • Drug Test • Neuro-Psychiatric Exam",
+       "where_to_secure": "Diagnostic Facility of choice",
+       "kind": "item"
+      },
+      {
+       "item": "4. Physical Examination Form (RTU-HSU-002)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      },
+      {
+       "item": "5. Progress Notes (RTU-HSU-003)",
+       "where_to_secure": "Clinic, Medical and Dental Services Center (Ground floor, Profeta Building)",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Present ID/ Pre- employment checklist and results of diagnostic tests. Fill up of forms",
+       "agency_action": "1.1 Provide blank Physical Examination Form and attach all laboratory results. 1.2 Taking of Vital Signs",
+       "fees": "None",
+       "processing_time": "10 minutes",
+       "person": "Nurse"
+      },
+      {
+       "client_step": "2. Proceed to Physician’s room",
+       "agency_action": "2.1 Consultation and assessment. The University Physician will dispense the following: a. Issuance of Medical Clearance b. Issuance of prescription (if needed) c. Request For diagnostic tests (if needed) d. Referral to Specialists (if needed)",
+       "fees": "None",
+       "processing_time": "10 minutes",
+       "person": "Physician"
+      },
+      {
+       "client_step": "3. Return to Nurse’s Station / Accomplish customer survey satisfaction form",
+       "agency_action": "3.1 Advise client to proceed to Dental Clinic for dental clearance. 3.2 Provide a copy and instruct on how to fill out the Client Satisfaction Form. 3.3 Records are returned to Medical Records file",
+       "fees": "None",
+       "processing_time": "3 minutes",
+       "person": "Nurse"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "23 minutes",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "Nurse",
+      "Physician"
+     ],
+     "release": "3. Return to Nurse’s Station / Accomplish customer survey satisfaction form. 3.1 Advise client to proceed to Dental Clinic for dental clearance. 3.2 Provide a copy and instruct on how to fill out the Client Satisfaction Form. 3.3 Records are returned to Medical Records file",
+     "source_pages": [
+      540,
+      542
+     ]
+    }
+   ],
+   "service_count": 12,
+   "transactions": [
+    "Medical Consultation",
+    "Medical Clearance for Students as Pre-requisite for Enrollment",
+    "Medical Clearance for Cooperative Education/ On-The-Job/ Practice Teaching/ University Activity",
+    "Medical Clearance for New Employees (Pre-Employment)",
+    "Medical Clearance for Concessionaires",
+    "Medical Online Consultation for Employees and Dependents (Mandaluyong Campus Only)",
+    "Mouth Examination",
+    "Dental Examination",
+    "Oral Prophylaxis",
+    "Dental Restoration",
+    "Tooth Extraction",
+    "Medical Clearance for Old Employees with Change of Employment Status"
+   ],
    "documented_gaps": [
-    "This guide has no list of transactions for this office yet. Ask at the office for requirements and fees."
+    "The handbook places the clinic on the ground floor of the Old Building. The group photographed it in the Profeta Building on 23 December 2026."
    ]
   },
   {
@@ -10729,8 +11597,9 @@
    "source_pages": [],
    "services": [],
    "service_count": 0,
+   "transactions": [],
    "documented_gaps": [
-    "This guide has no list of transactions for this office yet. Ask at the office for requirements and fees."
+    "The Citizen's Charter 2025 has no chapter for this office. Ask at the office for requirements and fees."
    ]
   },
   {
@@ -10739,8 +11608,8 @@
    "short_name": "PEMO",
    "tagline": "Programs and Events Management Office",
    "scene_prefix": "walk",
-   "charter_title": null,
-   "description": "",
+   "charter_title": "PROGRAMS AND EVENTS MANAGEMENT OFFICE",
+   "description": "1 transaction is documented for this office in the Citizen's Charter 2025 (2nd ed.).",
    "location": {
     "mandaluyong": "Ground floor, Old Building. The orange door with the PEMO sign, with a window beside it.",
     "pasig": "",
@@ -10751,16 +11620,142 @@
    "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
    "hours_source": "Citizen's Charter 2025 (2nd ed.), p. 5, Service Availability Schedule for all offices",
    "contact": {
-    "phone": "",
-    "email": "",
-    "note": "Not listed on the RTU contact page on 24 December 2026."
+    "phone": "8534-8267 loc. 1307",
+    "email": "pemo@rtu.edu.ph",
+    "note": "From the List of Offices, p. 633 of the handbook."
    },
-   "source_pages": [],
-   "services": [],
-   "service_count": 0,
-   "documented_gaps": [
-    "This guide has no list of transactions for this office yet. Ask at the office for requirements and fees."
-   ]
+   "source_pages": [
+    464,
+    468
+   ],
+   "services": [
+    {
+     "id": "pemo-01",
+     "no": 1,
+     "title": "Programs & Events Facilitation & General Transaction Process",
+     "description": "The Programs and Events Management Office (PEMO) at Rizal Technological University (RTU) is responsible for planning, coordinating, and executing university events while ensuring compliance with institutional policies, government procurement regulations, and sustainability practices. PEMO integrates the 17 Sustainable Development Goals (SDGs) by prioritizing quality education, energy efficiency, economic growth, innovation, sustainability, and strategic partnerships. It manages major events such as Recognition Rites, Graduation Ceremonies, Stakeholders Awards Night (Gawad Rizaliano), Year-End Parties, and collaborative events with LGUs and CHED, as well as university-wide programs for colleges, offices, and organizations. Funded through the DBM-allocated budget, PEMO follows the Annual Procurement Plan (APP) and Bids and Awards Committee (BAC) approvals, requiring Board of Regents (BOR) approval for events exceeding PHP 3 million. Event execution includes food and catering, AVP production, stage setup, event materials, power management, and sustainability initiatives. Clients can provide feedback through official forms, hotlines, or the university website. PEMO upholds efficiency, transparency, and high-quality service while ensuring adherence to budgetary, sustainability, and institutional standards",
+     "classification": "Simple",
+     "type_of_transaction": "G2C – Government to Citizens; G2G – Government to Government",
+     "who_may_avail": "RTU Students and Faculty, RTU Administrative Staff, Recognized Student Organizations, External Partners",
+     "requirements": [
+      {
+       "item": "1. PEMO FORM 01 - Request Form",
+       "where_to_secure": "Programs and Events Management Office (PEMO)",
+       "kind": "item"
+      },
+      {
+       "item": "2. PEMO FORM 02 - Borrower’s Checklist (Part 1 - inventory check & Part 2 - inventory clearance)",
+       "where_to_secure": "Programs and Events Management Office (PEMO)",
+       "kind": "item"
+      },
+      {
+       "item": "3. PEMO FORM 03 - Client Feedback and Complaints",
+       "where_to_secure": "Programs and Events Management Office (PEMO)",
+       "kind": "item"
+      },
+      {
+       "item": "4. QAO - CLIENT SATISFACTION SURVEY",
+       "where_to_secure": "Programs and Events Management Office (PEMO)",
+       "kind": "item"
+      },
+      {
+       "item": "5. *BFMU/SDO Venue Permit or OP indorsement",
+       "where_to_secure": "Respective Offices",
+       "kind": "item"
+      },
+      {
+       "item": "6. *GSO - Job Order (J.O.) - (if necessary)",
+       "where_to_secure": "Respective Offices",
+       "kind": "item"
+      },
+      {
+       "item": "7. *Office Order (if necessary)",
+       "where_to_secure": "Respective Offices",
+       "kind": "item"
+      },
+      {
+       "item": "8. *Division/Department/College/Organization Adviser Endorsements - (Project Proposal if Major Event/Request Letter with Program & Event Layout/Indorsement letter)",
+       "where_to_secure": "Respective Offices",
+       "kind": "item"
+      }
+     ],
+     "steps": [
+      {
+       "client_step": "1. Obtain the request Form 01 from the PEMO office or online platform",
+       "agency_action": "1.1 Release of PEMO Form 01 1.2 Record the control number of the PEMO Request Form 01",
+       "fees": "None",
+       "processing_time": "2 minutes",
+       "person": "PEMO Program Head/Staff"
+      },
+      {
+       "client_step": "2. Accomplish forms with signature of approval & availability. (Go to the respective offices dictated by PEMO-request Form 01 and request the necessary documents for event purpose approval.)",
+       "agency_action": "2.1 Identification of the Event as Minor, Major, Internal or External Collaboration • If Major or Collaboration Events endorse to the PEMO Director & follow SOP • Provide guided instructions as to where the client will get the needed documents or forms if not yet available",
+       "fees": "None",
+       "processing_time": "5 minutes",
+       "person": "Client and respective: division, office, college, or organization, and GSO/BFMU or *OP for events that needed Office orders, PEMO Program Head/Staff, PEMO Director"
+      },
+      {
+       "client_step": "3. Submission of PEMO Form 01",
+       "agency_action": "3.1 Check the PEMO Form 01 & other accomplished requirements (e.g. endorsements & JO if necessary), -schedule plotting (online platform for community viewing), - & get set-up instructions and layout Signature Endorsement for Acknowledgement & Approval of the PEMO Director",
+       "fees": "None",
+       "processing_time": "2 minutes",
+       "person": "PEMO Program Head / staff, PEMO Director"
+      },
+      {
+       "client_step": "4. Coordination with PEMO & GSO/BFMU for setup and mobilization (Accomplish PEMO Form 02 (part 1- inventory check) and GSO/BFMU JO for Ingress procedures.)",
+       "agency_action": "4.1 Acceptance of Form 02 for Ingress, Checking of availability of materials, Equipment needed, and necessary adjustments Set-up/Decoration of the Event Venue",
+       "fees": "None",
+       "processing_time": "2 hours",
+       "person": "Client, PEMO(Events & Technical Units), & GSO/BFMU Staff"
+      },
+      {
+       "client_step": "5. Coordination with PEMO for Event Monitoring and Assistance, Completeness & Quality check",
+       "agency_action": "5.1 Ensure the completeness, orderliness, & safety of the Events Set-up, from the Decoration materials to the Equipment For Issue & Concern follow SOP",
+       "fees": "None",
+       "processing_time": "20 minutes",
+       "person": "PEMO Units Heads, Quality Assurance Staff & Director"
+      },
+      {
+       "client_step": "6. Accomplish PEMO Form 02 (part 2 - inventory clearance) GSO/BFMU JO (as necessary) for Egress procedures, and should help ensure the event venue production clean-up process for clearance",
+       "agency_action": "6.1 Ensure the event venue production clean-up process with the proponents/ clients Acceptance and assessment of PEMO Form 02 – Egress. Reporting or Logging of Inventory Condition and Status",
+       "fees": "None",
+       "processing_time": "30 minutes",
+       "person": "Client, PEMO, & BFMU Staff"
+      },
+      {
+       "client_step": "7. Accomplish CLIENT SATISFACTION SURVEY and drop it into the survey box Accomplish PEMO Form 03 (if needed)",
+       "agency_action": "7.1 Provision of the Availability of the Survey Box Acceptance and Review of the PEMO Form 03 and Corresponding Action",
+       "fees": "None",
+       "processing_time": "2 minutes",
+       "person": "Client & PEMO"
+      }
+     ],
+     "fees": [],
+     "fees_total": "None",
+     "fees_varies": false,
+     "processing_time": "3 hours",
+     "processing_time_varies": false,
+     "person_responsible": [
+      "PEMO Program Head/Staff",
+      "Client and respective: division, office, college, or organization, and GSO/BFMU or *OP for events that needed Office orders, PEMO Program Head/Staff, PEMO Director",
+      "PEMO Program Head / staff, PEMO Director",
+      "Client, PEMO(Events & Technical Units), & GSO/BFMU Staff",
+      "PEMO Units Heads, Quality Assurance Staff & Director",
+      "Client, PEMO, & BFMU Staff",
+      "Client & PEMO"
+     ],
+     "release": "7. Accomplish CLIENT SATISFACTION SURVEY and drop it into the survey box Accomplish PEMO Form 03 (if needed). 7.1 Provision of the Availability of the Survey Box Acceptance and Review of the PEMO Form 03 and Corresponding Action",
+     "source_pages": [
+      464,
+      468
+     ]
+    }
+   ],
+   "service_count": 1,
+   "transactions": [
+    "Programs & Events Facilitation & General Transaction Process"
+   ],
+   "documented_gaps": []
   },
   {
    "id": "ced_dean",
@@ -10787,8 +11782,9 @@
    "source_pages": [],
    "services": [],
    "service_count": 0,
+   "transactions": [],
    "documented_gaps": [
-    "This guide has no list of transactions for this office yet. Ask at the office for requirements and fees."
+    "The Citizen's Charter 2025 has no chapter for this office. Ask at the office for requirements and fees."
    ]
   },
   {
@@ -10816,8 +11812,9 @@
    "source_pages": [],
    "services": [],
    "service_count": 0,
+   "transactions": [],
    "documented_gaps": [
-    "This guide has no list of transactions for this office yet. Ask at the office for requirements and fees."
+    "The Citizen's Charter 2025 has no chapter for this office. Ask at the office for requirements and fees."
    ]
   }
  ],
