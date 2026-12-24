@@ -1,0 +1,1509 @@
+{
+ "_comment": "Written by tools/make_walk.py. The walk from the main gate past every office, in the order the group numbered its photos (Drive folder '360 ENTRANCE TO OFFICES ARRANGEMENT', 23 December 2026).",
+ "label": "Campus walk",
+ "stops": [
+  {
+   "id": "1",
+   "title": "Main gate",
+   "area": "Main gate",
+   "building": null,
+   "image": "assets/scenes/walk_1.jpg",
+   "step": "Start at the main gate",
+   "caption": "The main gate of RTU Mandaluyong, seen from the sidewalk",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Entrance",
+     "to": "2"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Entrance",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_2.jpg",
+   "step": "Go up the front steps",
+   "caption": "Inside the gate, the front steps of the Wellness Building",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Lobby",
+     "to": "3"
+    },
+    {
+     "lat": -4,
+     "lon": 100,
+     "label": "Main gate",
+     "to": "1"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Lobby",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_3.jpg",
+   "step": "Step into the lobby",
+   "caption": "Wellness Building lobby, ground floor. The offices are down the hallway, the lift and stairs are the other way.",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Counseling (CAWO)",
+     "to": "4"
+    },
+    {
+     "lat": -4,
+     "lon": -180,
+     "label": "Lift and stairs",
+     "to": "5"
+    },
+    {
+     "lat": -4,
+     "lon": 97,
+     "label": "Behind the lobby",
+     "to": "14"
+    },
+    {
+     "lat": -4,
+     "lon": -88,
+     "label": "Entrance",
+     "to": "2"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Counseling (CAWO)",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_4.jpg",
+   "step": "Follow the hallway to the Counseling office",
+   "caption": "Counseling, Assessment, and Wellness Office, ground floor, Wellness Building",
+   "next_lon": 138,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": 0,
+     "label": "Guidance: office info",
+     "action": "panel",
+     "office": "casu"
+    },
+    {
+     "lat": -4,
+     "lon": 138,
+     "label": "Lobby",
+     "to": "3"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Lift and stairs",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_5.jpg",
+   "step": "Go back across the lobby to the lift and stairs",
+   "caption": "Ground floor, Wellness Building, the lift with the stairs beside it",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 20,
+     "label": "Stairs to the 2nd floor",
+     "to": "6"
+    },
+    {
+     "lat": -4,
+     "lon": 168,
+     "label": "Lobby",
+     "to": "3"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Stairs to the 2nd floor",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_6.jpg",
+   "step": "Take the stairs to the second floor",
+   "caption": "Wellness Building, the first landing of the stairs",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Upper landing",
+     "to": "7"
+    },
+    {
+     "lat": -4,
+     "lon": -77,
+     "label": "Lift and stairs",
+     "to": "5"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Upper landing",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_7.jpg",
+   "step": "Turn and go up one more flight",
+   "caption": "Wellness Building, the landing just below the second floor",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "2nd floor",
+     "to": "8"
+    },
+    {
+     "lat": -4,
+     "lon": -72,
+     "label": "Stairs to the 2nd floor",
+     "to": "6"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "title": "2nd floor",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_8.jpg",
+   "step": "Arrive on the second floor",
+   "caption": "Second floor, Wellness Building. The hallway leads to the Registrar and Scholarship, the stairs behind go on to the third floor.",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "2nd floor hallway",
+     "to": "9"
+    },
+    {
+     "lat": -4,
+     "lon": -153,
+     "label": "Stairs to the 3rd floor",
+     "to": "13-1"
+    },
+    {
+     "lat": -4,
+     "lon": 149,
+     "label": "Upper landing",
+     "to": "7"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "title": "2nd floor hallway",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_9.jpg",
+   "step": "Follow the hallway",
+   "caption": "Second floor hallway, Wellness Building",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Middle of the hallway",
+     "to": "10"
+    },
+    {
+     "lat": -4,
+     "lon": -179,
+     "label": "2nd floor",
+     "to": "8"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Middle of the hallway",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_10.jpg",
+   "step": "Keep going past the benches",
+   "caption": "Second floor hallway, Wellness Building, between the offices",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Registrar",
+     "to": "11"
+    },
+    {
+     "lat": -4,
+     "lon": -180,
+     "label": "2nd floor hallway",
+     "to": "9"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "title": "Registrar",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_11.jpg",
+   "step": "Arrive at the Registrar",
+   "caption": "University Registrar's Office, second floor, Wellness Building",
+   "next_lon": null,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": 0,
+     "label": "Registrar: office info",
+     "action": "panel",
+     "office": "srau"
+    },
+    {
+     "lat": -4,
+     "lon": 88,
+     "label": "Scholarship (SFAO)",
+     "to": "12"
+    },
+    {
+     "lat": -4,
+     "lon": -83,
+     "label": "Middle of the hallway",
+     "to": "10"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "title": "Scholarship (SFAO)",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_12.jpg",
+   "step": "Continue to the Scholarship office",
+   "caption": "Scholarship and Financial Assistance Office, second floor, Wellness Building, under renovation when this photo was taken",
+   "next_lon": 118,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": 0,
+     "label": "Scholarship: office info",
+     "action": "panel",
+     "office": "sfao"
+    },
+    {
+     "lat": -4,
+     "lon": 118,
+     "label": "Registrar",
+     "to": "11"
+    }
+   ]
+  },
+  {
+   "id": "13-1",
+   "title": "Stairs to the 3rd floor",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_13_1.jpg",
+   "step": "Go back to the stairs and head up to the third floor",
+   "caption": "Second floor, Wellness Building, the foot of the stairs to the third floor",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Landing",
+     "to": "13-2"
+    },
+    {
+     "lat": -4,
+     "lon": -160,
+     "label": "2nd floor",
+     "to": "8"
+    }
+   ]
+  },
+  {
+   "id": "13-2",
+   "title": "Landing",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_13_2.jpg",
+   "step": "Keep climbing",
+   "caption": "Wellness Building, a landing between the second and third floors",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Last landing",
+     "to": "13-3"
+    },
+    {
+     "lat": -4,
+     "lon": -78,
+     "label": "Stairs to the 3rd floor",
+     "to": "13-1"
+    }
+   ]
+  },
+  {
+   "id": "13-3",
+   "title": "Last landing",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_13_3.jpg",
+   "step": "Go up the last flight",
+   "caption": "Wellness Building, the landing just below the third floor",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "3rd floor",
+     "to": "13-4"
+    },
+    {
+     "lat": -4,
+     "lon": -74,
+     "label": "Landing",
+     "to": "13-2"
+    }
+   ]
+  },
+  {
+   "id": "13-4",
+   "title": "3rd floor",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_13_4.jpg",
+   "step": "Arrive on the third floor",
+   "caption": "Third floor, Wellness Building, the start of the hallway",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 2,
+     "label": "Student Affairs (SAO)",
+     "to": "13-5"
+    },
+    {
+     "lat": -4,
+     "lon": 153,
+     "label": "Last landing",
+     "to": "13-3"
+    }
+   ]
+  },
+  {
+   "id": "13-5",
+   "title": "Student Affairs (SAO)",
+   "area": "Wellness Building",
+   "building": "wellness",
+   "image": "assets/scenes/walk_13_5.jpg",
+   "step": "Arrive at Student Affairs",
+   "caption": "Student Affairs Office (SAO), third floor, Wellness Building",
+   "next_lon": 92,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": 0,
+     "label": "Student Affairs: office info",
+     "action": "panel",
+     "office": "saasu"
+    },
+    {
+     "lat": -4,
+     "lon": 92,
+     "label": "3rd floor",
+     "to": "13-4"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "title": "Behind the lobby",
+   "area": "To the Promenade",
+   "building": null,
+   "image": "assets/scenes/walk_14.jpg",
+   "step": "Go back down and out the far side of the lobby",
+   "caption": "The covered area behind the Wellness Building lobby",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Passage to the Promenade",
+     "to": "14-1"
+    },
+    {
+     "lat": -4,
+     "lon": -88,
+     "label": "Lobby",
+     "to": "3"
+    }
+   ]
+  },
+  {
+   "id": "14-1",
+   "title": "Passage to the Promenade",
+   "area": "To the Promenade",
+   "building": null,
+   "image": "assets/scenes/walk_14_1.jpg",
+   "step": "Head for the covered passage",
+   "caption": "The covered passage that leads to the Promenade",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Steps to the Promenade",
+     "to": "15"
+    },
+    {
+     "lat": -4,
+     "lon": 84,
+     "label": "Behind the lobby",
+     "to": "14"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "title": "Steps to the Promenade",
+   "area": "Promenade",
+   "building": null,
+   "image": "assets/scenes/walk_15.jpg",
+   "step": "Go down the steps to the Promenade",
+   "caption": "The steps going down to the Promenade",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Promenade",
+     "to": "16"
+    },
+    {
+     "lat": -4,
+     "lon": 175,
+     "label": "Passage to the Promenade",
+     "to": "14-1"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "title": "Promenade",
+   "area": "Promenade",
+   "building": null,
+   "image": "assets/scenes/walk_16.jpg",
+   "step": "Cross the Promenade",
+   "caption": "Promenade. Business Affairs is one way, the quadrangle and the Profeta Building are the other.",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Promenade, right side",
+     "to": "17"
+    },
+    {
+     "lat": -4,
+     "lon": -112,
+     "label": "Promenade, quadrangle side",
+     "to": "53"
+    },
+    {
+     "lat": -4,
+     "lon": 126,
+     "label": "Steps to the Promenade",
+     "to": "15"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "title": "Promenade, right side",
+   "area": "Promenade",
+   "building": null,
+   "image": "assets/scenes/walk_17.jpg",
+   "step": "Keep right, along the seating hall",
+   "caption": "The right side of the Promenade, toward the Business Affairs Office",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Walkway to Business Affairs",
+     "to": "18"
+    },
+    {
+     "lat": -4,
+     "lon": 133,
+     "label": "Promenade",
+     "to": "16"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "title": "Walkway to Business Affairs",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_18.jpg",
+   "step": "Follow the walkway",
+   "caption": "The walkway to the Business Affairs Office",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Business Affairs (BAO)",
+     "to": "19"
+    },
+    {
+     "lat": -4,
+     "lon": -179,
+     "label": "Promenade, right side",
+     "to": "17"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "title": "Business Affairs (BAO)",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_19.jpg",
+   "step": "Arrive at Business Affairs",
+   "caption": "Business Affairs Office, ground floor, Old Building. The stairs across go up to the Dean, the walkway goes on to PEMO and ROTC.",
+   "next_lon": null,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": 0,
+     "label": "Business Affairs: office info",
+     "action": "panel",
+     "office": "bao"
+    },
+    {
+     "lat": -4,
+     "lon": -153,
+     "label": "Old Building stairs",
+     "to": "21"
+    },
+    {
+     "lat": -4,
+     "lon": -93,
+     "label": "End of the walkway",
+     "to": "28"
+    },
+    {
+     "lat": -4,
+     "lon": 75,
+     "label": "Walkway to Business Affairs",
+     "to": "18"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "title": "Old Building stairs",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_21.jpg",
+   "step": "Cross to the Old Building stairs",
+   "caption": "Ground floor, Old Building, the stairs to the second floor",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 3,
+     "label": "Stair landing",
+     "to": "22"
+    },
+    {
+     "lat": -4,
+     "lon": -67,
+     "label": "Business Affairs (BAO)",
+     "to": "19"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "title": "Stair landing",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_22.jpg",
+   "step": "Go up to the landing",
+   "caption": "Old Building, the stair landing between the ground and second floors",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 8,
+     "label": "Last flight",
+     "to": "23"
+    },
+    {
+     "lat": 8,
+     "lon": 35,
+     "label": "Old Building stairs",
+     "to": "21"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "title": "Last flight",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_23.jpg",
+   "step": "Turn and go up the last flight",
+   "caption": "Old Building, the last flight up to the second floor",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Old Building, 2nd floor",
+     "to": "25"
+    },
+    {
+     "lat": -4,
+     "lon": 65,
+     "label": "Stair landing",
+     "to": "22"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "title": "Old Building, 2nd floor",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_25.jpg",
+   "step": "Turn along the second floor hallway",
+   "caption": "Second floor, Old Building, the hallway to the faculty room and the Dean",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "CED Faculty",
+     "to": "26"
+    },
+    {
+     "lat": -4,
+     "lon": 80,
+     "label": "Last flight",
+     "to": "23"
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "title": "CED Faculty",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_26.jpg",
+   "step": "Arrive at the CED faculty room",
+   "caption": "Room 208, the College of Education faculty room, second floor, Old Building",
+   "next_lon": null,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": -13,
+     "label": "CED Faculty: office info",
+     "action": "panel",
+     "office": "ced_faculty"
+    },
+    {
+     "lat": -4,
+     "lon": 87,
+     "label": "CED Dean's Office",
+     "to": "27"
+    },
+    {
+     "lat": -4,
+     "lon": -87,
+     "label": "Old Building, 2nd floor",
+     "to": "25"
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "title": "CED Dean's Office",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_27.jpg",
+   "step": "Continue to the Dean's Office",
+   "caption": "College of Education Dean's Office, second floor, Old Building",
+   "next_lon": -95,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": 0,
+     "label": "CED Dean: office info",
+     "action": "panel",
+     "office": "ced_dean"
+    },
+    {
+     "lat": -4,
+     "lon": -95,
+     "label": "CED Faculty",
+     "to": "26"
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "title": "End of the walkway",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_28.jpg",
+   "step": "Go back down, then to the end of the walkway",
+   "caption": "Ground floor, Old Building, where the walkway turns toward PEMO, NSTP and ROTC",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 2,
+     "label": "PEMO",
+     "to": "29"
+    },
+    {
+     "lat": -4,
+     "lon": -78,
+     "label": "Business Affairs (BAO)",
+     "to": "19"
+    }
+   ]
+  },
+  {
+   "id": "29",
+   "title": "PEMO",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_29.jpg",
+   "step": "Arrive at PEMO",
+   "caption": "Programs and Events Management Office (PEMO), ground floor, Old Building",
+   "next_lon": null,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": -3,
+     "label": "PEMO: office info",
+     "action": "panel",
+     "office": "pemo"
+    },
+    {
+     "lat": -4,
+     "lon": -125,
+     "label": "PEMO board",
+     "to": "30"
+    },
+    {
+     "lat": 8,
+     "lon": 47,
+     "label": "End of the walkway",
+     "to": "28"
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "title": "PEMO board",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_30.jpg",
+   "step": "Pass the PEMO bulletin board",
+   "caption": "The PEMO bulletin board, ground floor, Old Building",
+   "next_lon": null,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": -2,
+     "label": "PEMO: office info",
+     "action": "panel",
+     "office": "pemo"
+    },
+    {
+     "lat": -4,
+     "lon": -88,
+     "label": "NSTP Office",
+     "to": "31"
+    },
+    {
+     "lat": -4,
+     "lon": 84,
+     "label": "PEMO",
+     "to": "29"
+    }
+   ]
+  },
+  {
+   "id": "31",
+   "title": "NSTP Office",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_31.jpg",
+   "step": "Pass the NSTP Office",
+   "caption": "The NSTP Office, with the ROTC Office next to it, ground floor, Old Building",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": -88,
+     "label": "ROTC Office",
+     "to": "32"
+    },
+    {
+     "lat": -4,
+     "lon": 90,
+     "label": "PEMO board",
+     "to": "30"
+    }
+   ]
+  },
+  {
+   "id": "32",
+   "title": "ROTC Office",
+   "area": "Old Building",
+   "building": "old_building",
+   "image": "assets/scenes/walk_32.jpg",
+   "step": "Arrive at the ROTC Office",
+   "caption": "ROTC Office, ground floor, Old Building",
+   "next_lon": null,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": 0,
+     "label": "ROTC: office info",
+     "action": "panel",
+     "office": "rotc"
+    },
+    {
+     "lat": -4,
+     "lon": -124,
+     "label": "Past ROTC",
+     "to": "33"
+    },
+    {
+     "lat": 8,
+     "lon": 36,
+     "label": "NSTP Office",
+     "to": "31"
+    }
+   ]
+  },
+  {
+   "id": "33",
+   "title": "Past ROTC",
+   "area": "To the Profeta Building",
+   "building": null,
+   "image": "assets/scenes/walk_33.jpg",
+   "step": "Go through the open hall and turn",
+   "caption": "The covered walkway after the ROTC Office",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Engineering display",
+     "to": "34"
+    },
+    {
+     "lat": -4,
+     "lon": -85,
+     "label": "ROTC Office",
+     "to": "32"
+    }
+   ]
+  },
+  {
+   "id": "34",
+   "title": "Engineering display",
+   "area": "To the Profeta Building",
+   "building": null,
+   "image": "assets/scenes/walk_34.jpg",
+   "step": "Pass the Mechanical Engineering display",
+   "caption": "The covered walkway beside the College of Engineering display windows",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Beside the Profeta Building",
+     "to": "35"
+    },
+    {
+     "lat": -4,
+     "lon": -174,
+     "label": "Past ROTC",
+     "to": "33"
+    }
+   ]
+  },
+  {
+   "id": "35",
+   "title": "Beside the Profeta Building",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_35.jpg",
+   "step": "Pass the photocopying window",
+   "caption": "The passage beside the Profeta Building, by the photocopying window",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Clinic",
+     "to": "36"
+    },
+    {
+     "lat": -4,
+     "lon": 144,
+     "label": "Engineering display",
+     "to": "34"
+    }
+   ]
+  },
+  {
+   "id": "36",
+   "title": "Clinic",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_36.jpg",
+   "step": "Arrive at the clinic",
+   "caption": "The clinic, ground floor, Profeta Building",
+   "next_lon": null,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": -5,
+     "label": "Clinic: office info",
+     "action": "panel",
+     "office": "clinic"
+    },
+    {
+     "lat": -4,
+     "lon": -170,
+     "label": "Clinic doorway",
+     "to": "37"
+    },
+    {
+     "lat": -4,
+     "lon": 74,
+     "label": "Beside the Profeta Building",
+     "to": "35"
+    }
+   ]
+  },
+  {
+   "id": "37",
+   "title": "Clinic doorway",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_37.jpg",
+   "step": "Go through the doorway across from the clinic",
+   "caption": "The doorway between the clinic and the cashier hall, ground floor, Profeta Building",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Cashier (CDO)",
+     "to": "39"
+    },
+    {
+     "lat": -4,
+     "lon": 169,
+     "label": "Clinic",
+     "to": "36"
+    }
+   ]
+  },
+  {
+   "id": "39",
+   "title": "Cashier (CDO)",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_39.jpg",
+   "step": "Arrive at the Cashier",
+   "caption": "Cash and Disbursement Office, ground floor, Profeta Building",
+   "next_lon": null,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": 0,
+     "label": "Cashier: office info",
+     "action": "panel",
+     "office": "cashier"
+    },
+    {
+     "lat": -4,
+     "lon": 90,
+     "label": "Toward MISO",
+     "to": "40"
+    },
+    {
+     "lat": 8,
+     "lon": 53,
+     "label": "Before the cashier hall",
+     "to": "48"
+    },
+    {
+     "lat": -4,
+     "lon": -81,
+     "label": "Clinic doorway",
+     "to": "37"
+    }
+   ]
+  },
+  {
+   "id": "40",
+   "title": "Toward MISO",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_40.jpg",
+   "step": "Walk past the stairs",
+   "caption": "Ground floor, Profeta Building, by the stairs next to the cashier hall",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Courtyard corner",
+     "to": "41"
+    },
+    {
+     "lat": -4,
+     "lon": 122,
+     "label": "Cashier (CDO)",
+     "to": "39"
+    }
+   ]
+  },
+  {
+   "id": "41",
+   "title": "Courtyard corner",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_41.jpg",
+   "step": "Turn along the courtyard",
+   "caption": "Ground floor, Profeta Building, the corner of the courtyard",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "MISO",
+     "to": "42"
+    },
+    {
+     "lat": -4,
+     "lon": -102,
+     "label": "Toward MISO",
+     "to": "40"
+    }
+   ]
+  },
+  {
+   "id": "42",
+   "title": "MISO",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_42.jpg",
+   "step": "Arrive at the MISO windows",
+   "caption": "Management Information System Office, ground floor, Profeta Building",
+   "next_lon": null,
+   "door": true,
+   "hotspots": [
+    {
+     "lat": -3,
+     "lon": 0,
+     "label": "MIS: office info",
+     "action": "panel",
+     "office": "miso"
+    },
+    {
+     "lat": -4,
+     "lon": -87,
+     "label": "Information Center door",
+     "to": "43"
+    },
+    {
+     "lat": -4,
+     "lon": 84,
+     "label": "Courtyard corner",
+     "to": "41"
+    }
+   ]
+  },
+  {
+   "id": "43",
+   "title": "Information Center door",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_43.jpg",
+   "step": "Turn the corner to the Information Center door",
+   "caption": "The Management Information Center door, ground floor, Profeta Building",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": -85,
+     "label": "Courtyard side",
+     "to": "44-1"
+    },
+    {
+     "lat": -4,
+     "lon": 98,
+     "label": "MISO",
+     "to": "42"
+    }
+   ]
+  },
+  {
+   "id": "44-1",
+   "title": "Courtyard side",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_44_1.jpg",
+   "step": "Keep the courtyard on your left",
+   "caption": "Ground floor, Profeta Building, the hallway beside the courtyard",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Second courtyard corner",
+     "to": "44-2"
+    },
+    {
+     "lat": -4,
+     "lon": -179,
+     "label": "Information Center door",
+     "to": "43"
+    }
+   ]
+  },
+  {
+   "id": "44-2",
+   "title": "Second courtyard corner",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_44_2.jpg",
+   "step": "Turn left at the corner",
+   "caption": "Ground floor, Profeta Building, the second corner of the courtyard",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "VP for Finance and Administration",
+     "to": "45"
+    },
+    {
+     "lat": -4,
+     "lon": -100,
+     "label": "Courtyard side",
+     "to": "44-1"
+    }
+   ]
+  },
+  {
+   "id": "45",
+   "title": "VP for Finance and Administration",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_45.jpg",
+   "step": "Pass the Office of the Vice President",
+   "caption": "Office of the Vice President for Finance and Administration, ground floor, Profeta Building",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": -45,
+     "label": "Profeta entrance hall",
+     "to": "46"
+    },
+    {
+     "lat": -4,
+     "lon": 112,
+     "label": "Second courtyard corner",
+     "to": "44-2"
+    }
+   ]
+  },
+  {
+   "id": "46",
+   "title": "Profeta entrance hall",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_46.jpg",
+   "step": "Come to the Profeta entrance hall",
+   "caption": "The entrance hall of the Profeta Building. The courtyard is ahead, the way out is behind.",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 32,
+     "label": "Toward the Cashier",
+     "to": "47"
+    },
+    {
+     "lat": -4,
+     "lon": -32,
+     "label": "VP for Finance and Administration",
+     "to": "45"
+    },
+    {
+     "lat": -4,
+     "lon": -180,
+     "label": "Profeta Building front",
+     "to": "49"
+    }
+   ]
+  },
+  {
+   "id": "47",
+   "title": "Toward the Cashier",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_47.jpg",
+   "step": "Turn right for the Cashier",
+   "caption": "Ground floor, Profeta Building, the hallway to the Cashier",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Before the cashier hall",
+     "to": "48"
+    },
+    {
+     "lat": -4,
+     "lon": 152,
+     "label": "Profeta entrance hall",
+     "to": "46"
+    }
+   ]
+  },
+  {
+   "id": "48",
+   "title": "Before the cashier hall",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_48.jpg",
+   "step": "Keep going, the cashier hall is ahead",
+   "caption": "Ground floor, Profeta Building, just before the cashier hall",
+   "next_lon": -175,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Cashier (CDO)",
+     "to": "39"
+    },
+    {
+     "lat": -4,
+     "lon": -175,
+     "label": "Toward the Cashier",
+     "to": "47"
+    }
+   ]
+  },
+  {
+   "id": "49",
+   "title": "Profeta Building front",
+   "area": "Profeta Building",
+   "building": "profeta",
+   "image": "assets/scenes/walk_49.jpg",
+   "step": "Go out the front of the Profeta Building",
+   "caption": "The front steps of the Dr. Lydia M. Profeta Building",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": -112,
+     "label": "Beside the Profeta Building",
+     "to": "50"
+    },
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Profeta entrance hall",
+     "to": "46"
+    }
+   ]
+  },
+  {
+   "id": "50",
+   "title": "Beside the Profeta Building",
+   "area": "Quadrangle",
+   "building": null,
+   "image": "assets/scenes/walk_50.jpg",
+   "step": "Walk along the parking area",
+   "caption": "The quadrangle, near the front of the Profeta Building",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 170,
+     "label": "Quadrangle",
+     "to": "51"
+    },
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Profeta Building front",
+     "to": "49"
+    }
+   ]
+  },
+  {
+   "id": "51",
+   "title": "Quadrangle",
+   "area": "Quadrangle",
+   "building": null,
+   "image": "assets/scenes/walk_51.jpg",
+   "step": "Cross the quadrangle",
+   "caption": "The quadrangle, with the Profeta Building behind the trees",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 144,
+     "label": "Quadrangle steps",
+     "to": "52"
+    },
+    {
+     "lat": -4,
+     "lon": 5,
+     "label": "Beside the Profeta Building",
+     "to": "50"
+    }
+   ]
+  },
+  {
+   "id": "52",
+   "title": "Quadrangle steps",
+   "area": "Quadrangle",
+   "building": null,
+   "image": "assets/scenes/walk_52.jpg",
+   "step": "Head for the steps",
+   "caption": "The steps between the quadrangle and the Promenade",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 172,
+     "label": "Promenade, quadrangle side",
+     "to": "53"
+    },
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Quadrangle",
+     "to": "51"
+    }
+   ]
+  },
+  {
+   "id": "53",
+   "title": "Promenade, quadrangle side",
+   "area": "Promenade",
+   "building": null,
+   "image": "assets/scenes/walk_53.jpg",
+   "step": "Go up to the Promenade",
+   "caption": "The Promenade, on the side that opens to the quadrangle",
+   "next_lon": null,
+   "door": false,
+   "hotspots": [
+    {
+     "lat": -4,
+     "lon": 0,
+     "label": "Quadrangle steps",
+     "to": "52"
+    },
+    {
+     "lat": -4,
+     "lon": 152,
+     "label": "Promenade",
+     "to": "16"
+    }
+   ]
+  }
+ ]
+}

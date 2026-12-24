@@ -15,13 +15,12 @@
     ],
     "2": [
      "Sports and Development and Wellness Center",
-     "Isolation Area",
-     "Medical and Dental Services Center (MDSC)",
-     "Office of Student Affairs and Services"
+     "Isolation Area"
     ],
     "3": [
      "Fitness Gym",
-     "International Linkages and External Affairs (ILEA)"
+     "International Linkages and External Affairs (ILEA)",
+     "Office of Student Affairs and Services"
     ],
     "4": [
      "RTU Dulaang Rizalia",
@@ -78,7 +77,9 @@
      "Food Services Office",
      "Waste Disposal Management Division",
      "Center for Facilities Management Services (CFMS)",
-     "ROTC"
+     "ROTC",
+     "Programs and Events Management Office (PEMO)",
+     "NSTP Office"
     ],
     "2": [
      "CED Dean's Office",
@@ -102,7 +103,8 @@
      "Office of the VP for Academic Affairs",
      "Management Information Center (MIC)",
      "Office of the VP for Development and Administration",
-     "Office of the VP for Planning and Development"
+     "Office of the VP for Planning and Development",
+     "Medical and Dental Services Center (MDSC)"
     ],
     "2": [
      "Office of the President"
@@ -199,6 +201,30 @@
    "poster": "Snagah Building, 8th floor",
    "current": "Old Building, 2nd floor",
    "source": "GTTGB APP group chat, 14 December 2026, 23:14, Janna; confirmed by Jose Buan II, 22 December 2026, 15:18. Moved in buildings above; not shown in the app."
+  },
+  {
+   "office": "Medical and Dental Services Center (MDSC)",
+   "poster": "Wellness Building, 2nd floor",
+   "current": "Profeta Building, 1st floor",
+   "source": "The group's numbered campus walk photos, Drive, 23 December 2026, photo 36; Jyra, 22 December 2026, 16:41"
+  },
+  {
+   "office": "Office of Student Affairs and Services",
+   "poster": "Wellness Building, 2nd floor",
+   "current": "Wellness Building, 3rd floor",
+   "source": "The group's numbered campus walk photos, Drive, 23 December 2026, photos 13.1 to 13.5"
+  },
+  {
+   "office": "Programs and Events Management Office (PEMO)",
+   "poster": "not listed",
+   "current": "Old Building, 1st floor",
+   "source": "The group's numbered campus walk photos, Drive, 23 December 2026, photos 29 and 30"
+  },
+  {
+   "office": "NSTP Office",
+   "poster": "not listed",
+   "current": "Old Building, 1st floor",
+   "source": "The group's numbered campus walk photos, Drive, 23 December 2026, photo 31"
   }
  ],
  "corrections": [
@@ -209,16 +235,10 @@
    "source": "2025 charter, Where to Secure column, plus the group walk"
   },
   {
-   "office": "Office of Student Affairs and Services",
-   "poster": "Wellness Building, 2nd floor",
-   "current": "Wellness Building, 2nd floor, confirmed against the group's 13 December note which said third",
-   "source": "2025 charter p. 6, inquiries line, plus the poster"
-  },
-  {
    "office": "Office of the VP for Development and Administration",
    "poster": "Profeta Building, 1st floor, printed twice",
-   "current": "One entry only",
-   "source": "duplicate in the poster, recording it so nobody re-adds it"
+   "current": "One entry only. The sign on its door reads Office of the Vice President for Finance & Administration.",
+   "source": "duplicate in the poster; door sign, The group's numbered campus walk photos, Drive, 23 December 2026, photo 45"
   }
  ]
 }

@@ -1,217 +1,498 @@
 {
-  "_comment": "The walk from outside each building to the office door, as an ordered list of scenes. Kharla asked for this on 14 December 2026 at 23:17, arrows that lead you to the exact office, not only to the building. A step with a scene id is bound and playable. A step with needs_photo is a gap: the arrow cannot be drawn until the label pass binds a real photo of that spot.",
-  "source": "GTTGB APP group chat, 14 December 2026, 23:17, Kharla Louise, plus the group's 13 and 14 December photo shoots and the 15 December 2026 upload",
-  "offices": {
-    "srau": {
-      "label": "Student Records and Admission Office",
-      "building": "wellness",
-      "floor": "2",
-      "steps": [
-        {
-          "kind": "approach",
-          "text": "Walk to the Wellness Building entrance",
-          "needs_photo": "outdoor approach to the Wellness Building, the group's OUTDOOR set, 8 photos, none bound to a building yet"
-        },
-        {
-          "kind": "lobby",
-          "text": "Step into the lobby",
-          "needs_photo": "Wellness lobby, ground floor"
-        },
-        {
-          "kind": "stairwell",
-          "text": "Take the stairs to the second floor",
-          "scene": "exterior",
-          "scene_title": "Stairs"
-        },
-        {
-          "kind": "door",
-          "text": "Arrive at the office",
-          "scene": "entrance",
-          "scene_title": "Office"
-        }
-      ]
+ "_comment": "The walk from outside each building to the office door, as an ordered list of scenes. Kharla asked for this on 14 December 2026 at 23:17, arrows that lead you to the exact office, not only to the building. A step with a scene id is bound and playable. A step with needs_photo is a gap: the arrow cannot be drawn until the label pass binds a real photo of that spot.",
+ "source": "GTTGB APP group chat, 14 December 2026, 23:17, Kharla Louise, plus the group's 13 and 14 December photo shoots and the 15 December 2026 upload",
+ "offices": {
+  "srau": {
+   "label": "Student Records and Admission Office",
+   "building": "wellness",
+   "floor": "2",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Walk to the Wellness Building entrance",
+     "scene": "w2",
+     "scene_title": "Entrance"
     },
-    "saasu": {
-      "label": "Student Affairs Office (SAO)",
-      "building": "wellness",
-      "floor": "2",
-      "steps": [
-        {
-          "kind": "approach",
-          "text": "Walk to the Wellness Building entrance",
-          "needs_photo": "outdoor approach to the Wellness Building"
-        },
-        {
-          "kind": "lobby",
-          "text": "Step into the lobby",
-          "needs_photo": "Wellness lobby, ground floor"
-        },
-        {
-          "kind": "stairwell",
-          "text": "Take the stairs up from this landing",
-          "scene": "hallway",
-          "scene_title": "Landing"
-        },
-        {
-          "kind": "corridor",
-          "text": "Follow the corridor past the elevator",
-          "scene": "corridor",
-          "scene_title": "Corridor"
-        },
-        {
-          "kind": "door",
-          "text": "Arrive at the office door",
-          "scene": "door",
-          "scene_title": "Door"
-        }
-      ]
+    {
+     "kind": "lobby",
+     "text": "Step into the lobby",
+     "scene": "w5",
+     "scene_title": "Lift and stairs"
     },
-    "casu": {
-      "label": "Counseling, Assessment, and Wellness Office",
-      "building": "wellness",
-      "floor": "1",
-      "steps": [
-        {
-          "kind": "approach",
-          "text": "Walk to the Wellness Building entrance",
-          "needs_photo": "outdoor approach to the Wellness Building"
-        },
-        {
-          "kind": "lobby",
-          "text": "Cross the ground-floor lobby to the office windows",
-          "scene": "exterior",
-          "scene_title": "Lobby"
-        },
-        {
-          "kind": "door",
-          "text": "Arrive at the office entrance",
-          "scene": "entrance",
-          "scene_title": "Entrance"
-        }
-      ]
+    {
+     "kind": "stairwell",
+     "text": "Take the stairs to the second floor",
+     "scene": "exterior",
+     "scene_title": "Stairs"
     },
-    "cashier": {
-      "label": "Cash and Disbursement Office",
-      "building": "profeta",
-      "floor": "1",
-      "steps": [
-        {
-          "kind": "approach",
-          "text": "Walk to the Profeta Building entrance",
-          "scene": "exterior",
-          "scene_title": "Exterior"
-        },
-        {
-          "kind": "lobby",
-          "text": "Step into the hall",
-          "scene": "hall",
-          "scene_title": "Hall"
-        },
-        {
-          "kind": "corridor",
-          "text": "Follow the hallway",
-          "scene": "hallway",
-          "scene_title": "Hallway"
-        },
-        {
-          "kind": "door",
-          "text": "Arrive at the payment counter",
-          "scene": "counter",
-          "scene_title": "Counter"
-        }
-      ]
-    },
-    "sfao": {
-      "label": "Scholarship and Financial Assistance Office",
-      "building": "wellness",
-      "floor": "2",
-      "steps": [
-        {
-          "kind": "approach",
-          "text": "Walk to the Wellness Building entrance",
-          "needs_photo": "outdoor approach to the Wellness Building"
-        },
-        {
-          "kind": "lobby",
-          "text": "Step into the lobby, by the lift and the stairs",
-          "scene": "lobby",
-          "scene_title": "Ground floor"
-        },
-        {
-          "kind": "stairwell",
-          "text": "Take the stairs to the second floor",
-          "scene": "landing",
-          "scene_title": "Stairs"
-        },
-        {
-          "kind": "corridor",
-          "text": "Follow the corridor past the offices",
-          "scene": "corridor",
-          "scene_title": "Offices"
-        },
-        {
-          "kind": "door",
-          "text": "Arrive at the Scholarship and Financial Assistance Office",
-          "scene": "office",
-          "scene_title": "SFAO"
-        }
-      ]
-    },
-    "miso": {
-      "label": "Management Information System Office",
-      "building": "profeta",
-      "floor": "1",
-      "steps": [
-        {
-          "kind": "approach",
-          "text": "Walk to the Dr. Lydia M. Profeta Building",
-          "scene": "exterior",
-          "scene_title": "Profeta Building"
-        },
-        {
-          "kind": "corridor",
-          "text": "Follow the ground floor corridor to the Management Information Center",
-          "scene": "door",
-          "scene_title": "MIC"
-        },
-        {
-          "kind": "door",
-          "text": "Arrive at the Management Information System Office window",
-          "scene": "office",
-          "scene_title": "MISO"
-        }
-      ]
-    },
-    "bao": {
-      "label": "Business Affairs Office",
-      "building": "old_building",
-      "floor": "1",
-      "steps": [
-        {
-          "kind": "approach",
-          "text": "Walk to the Promenade",
-          "scene": "promenade",
-          "scene_title": "Promenade"
-        },
-        {
-          "kind": "corridor",
-          "text": "Cross the covered concourse toward the Business Affairs Office",
-          "scene": "concourse",
-          "scene_title": "Concourse"
-        },
-        {
-          "kind": "entrance",
-          "text": "Arrive at the Business Affairs Office entrance",
-          "scene": "entrance",
-          "scene_title": "Entrance"
-        },
-        {
-          "kind": "door",
-          "text": "Arrive at the Business Affairs Office",
-          "scene": "office",
-          "scene_title": "BAO"
-        }
-      ]
+    {
+     "kind": "door",
+     "text": "Arrive at the office",
+     "scene": "entrance",
+     "scene_title": "Office"
     }
+   ]
+  },
+  "saasu": {
+   "label": "Student Affairs Office (SAO)",
+   "building": "wellness",
+   "floor": "3",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Walk to the Wellness Building entrance",
+     "scene": "w2",
+     "scene_title": "Entrance"
+    },
+    {
+     "kind": "lobby",
+     "text": "Step into the lobby",
+     "scene": "w5",
+     "scene_title": "Lift and stairs"
+    },
+    {
+     "kind": "stairwell",
+     "text": "Take the stairs to the second floor",
+     "scene": "w8",
+     "scene_title": "2nd floor"
+    },
+    {
+     "kind": "stairwell",
+     "text": "Go on up the stairs to the third floor",
+     "scene": "hallway",
+     "scene_title": "Landing"
+    },
+    {
+     "kind": "corridor",
+     "text": "Follow the corridor past the elevator",
+     "scene": "corridor",
+     "scene_title": "Corridor"
+    },
+    {
+     "kind": "door",
+     "text": "Arrive at the office door",
+     "scene": "door",
+     "scene_title": "Door"
+    }
+   ]
+  },
+  "casu": {
+   "label": "Counseling, Assessment, and Wellness Office",
+   "building": "wellness",
+   "floor": "1",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Walk to the Wellness Building entrance",
+     "scene": "w2",
+     "scene_title": "Entrance"
+    },
+    {
+     "kind": "lobby",
+     "text": "Cross the ground-floor lobby to the office windows",
+     "scene": "exterior",
+     "scene_title": "Lobby"
+    },
+    {
+     "kind": "door",
+     "text": "Arrive at the office entrance",
+     "scene": "entrance",
+     "scene_title": "Entrance"
+    }
+   ]
+  },
+  "cashier": {
+   "label": "Cash and Disbursement Office",
+   "building": "profeta",
+   "floor": "1",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Walk to the Profeta Building entrance",
+     "scene": "exterior",
+     "scene_title": "Exterior"
+    },
+    {
+     "kind": "lobby",
+     "text": "Step into the hall",
+     "scene": "hall",
+     "scene_title": "Hall"
+    },
+    {
+     "kind": "corridor",
+     "text": "Follow the hallway",
+     "scene": "hallway",
+     "scene_title": "Hallway"
+    },
+    {
+     "kind": "door",
+     "text": "Arrive at the payment counter",
+     "scene": "counter",
+     "scene_title": "Counter"
+    }
+   ]
+  },
+  "sfao": {
+   "label": "Scholarship and Financial Assistance Office",
+   "building": "wellness",
+   "floor": "2",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Walk to the Wellness Building entrance",
+     "scene": "w2",
+     "scene_title": "Entrance"
+    },
+    {
+     "kind": "lobby",
+     "text": "Step into the lobby, by the lift and the stairs",
+     "scene": "lobby",
+     "scene_title": "Ground floor"
+    },
+    {
+     "kind": "stairwell",
+     "text": "Take the stairs to the second floor",
+     "scene": "landing",
+     "scene_title": "Stairs"
+    },
+    {
+     "kind": "corridor",
+     "text": "Follow the corridor past the offices",
+     "scene": "corridor",
+     "scene_title": "Offices"
+    },
+    {
+     "kind": "door",
+     "text": "Arrive at the Scholarship and Financial Assistance Office",
+     "scene": "office",
+     "scene_title": "SFAO"
+    }
+   ]
+  },
+  "miso": {
+   "label": "Management Information System Office",
+   "building": "profeta",
+   "floor": "1",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Walk to the Dr. Lydia M. Profeta Building",
+     "scene": "exterior",
+     "scene_title": "Profeta Building"
+    },
+    {
+     "kind": "corridor",
+     "text": "Follow the ground floor corridor to the Management Information Center",
+     "scene": "door",
+     "scene_title": "MIC"
+    },
+    {
+     "kind": "door",
+     "text": "Arrive at the Management Information System Office window",
+     "scene": "office",
+     "scene_title": "MISO"
+    }
+   ]
+  },
+  "bao": {
+   "label": "Business Affairs Office",
+   "building": "old_building",
+   "floor": "1",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Walk to the Promenade",
+     "scene": "promenade",
+     "scene_title": "Promenade"
+    },
+    {
+     "kind": "corridor",
+     "text": "Cross the covered concourse toward the Business Affairs Office",
+     "scene": "concourse",
+     "scene_title": "Concourse"
+    },
+    {
+     "kind": "entrance",
+     "text": "Arrive at the Business Affairs Office entrance",
+     "scene": "entrance",
+     "scene_title": "Entrance"
+    },
+    {
+     "kind": "door",
+     "text": "Arrive at the Business Affairs Office",
+     "scene": "office",
+     "scene_title": "BAO"
+    }
+   ]
+  },
+  "clinic": {
+   "label": "Medical and Dental Services Center (Clinic)",
+   "building": "profeta",
+   "floor": "1",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Start at the front of the Profeta Building",
+     "scene": "49",
+     "scene_title": "Profeta Building front"
+    },
+    {
+     "kind": "corridor",
+     "text": "Go in through the entrance hall",
+     "scene": "46",
+     "scene_title": "Profeta entrance hall"
+    },
+    {
+     "kind": "corridor",
+     "text": "Turn right for the Cashier",
+     "scene": "47",
+     "scene_title": "Toward the Cashier"
+    },
+    {
+     "kind": "corridor",
+     "text": "Keep going, the cashier hall is ahead",
+     "scene": "48",
+     "scene_title": "Before the cashier hall"
+    },
+    {
+     "kind": "corridor",
+     "text": "Cross the cashier hall",
+     "scene": "39",
+     "scene_title": "Cashier (CDO)"
+    },
+    {
+     "kind": "corridor",
+     "text": "Go through the doorway across from the clinic",
+     "scene": "37",
+     "scene_title": "Clinic doorway"
+    },
+    {
+     "kind": "door",
+     "text": "Arrive at the clinic",
+     "scene": "36",
+     "scene_title": "Clinic"
+    }
+   ]
+  },
+  "rotc": {
+   "label": "ROTC Office",
+   "building": "old_building",
+   "floor": "1",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Start at the Promenade",
+     "scene": "16",
+     "scene_title": "Promenade"
+    },
+    {
+     "kind": "corridor",
+     "text": "Keep right, along the seating hall",
+     "scene": "17",
+     "scene_title": "Promenade, right side"
+    },
+    {
+     "kind": "corridor",
+     "text": "Follow the walkway",
+     "scene": "18",
+     "scene_title": "Walkway to Business Affairs"
+    },
+    {
+     "kind": "corridor",
+     "text": "Walk to Business Affairs",
+     "scene": "19",
+     "scene_title": "Business Affairs (BAO)"
+    },
+    {
+     "kind": "corridor",
+     "text": "Go to the end of the walkway",
+     "scene": "28",
+     "scene_title": "End of the walkway"
+    },
+    {
+     "kind": "corridor",
+     "text": "Arrive at PEMO",
+     "scene": "29",
+     "scene_title": "PEMO"
+    },
+    {
+     "kind": "corridor",
+     "text": "Pass the PEMO bulletin board",
+     "scene": "30",
+     "scene_title": "PEMO board"
+    },
+    {
+     "kind": "corridor",
+     "text": "Pass the NSTP Office",
+     "scene": "31",
+     "scene_title": "NSTP Office"
+    },
+    {
+     "kind": "door",
+     "text": "Arrive at the ROTC Office",
+     "scene": "32",
+     "scene_title": "ROTC Office"
+    }
+   ]
+  },
+  "pemo": {
+   "label": "Programs and Events Management Office (PEMO)",
+   "building": "old_building",
+   "floor": "1",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Start at the Promenade",
+     "scene": "16",
+     "scene_title": "Promenade"
+    },
+    {
+     "kind": "corridor",
+     "text": "Keep right, along the seating hall",
+     "scene": "17",
+     "scene_title": "Promenade, right side"
+    },
+    {
+     "kind": "corridor",
+     "text": "Follow the walkway",
+     "scene": "18",
+     "scene_title": "Walkway to Business Affairs"
+    },
+    {
+     "kind": "corridor",
+     "text": "Walk to Business Affairs",
+     "scene": "19",
+     "scene_title": "Business Affairs (BAO)"
+    },
+    {
+     "kind": "corridor",
+     "text": "Go to the end of the walkway",
+     "scene": "28",
+     "scene_title": "End of the walkway"
+    },
+    {
+     "kind": "door",
+     "text": "Arrive at PEMO",
+     "scene": "29",
+     "scene_title": "PEMO"
+    }
+   ]
+  },
+  "ced_dean": {
+   "label": "College of Education Dean's Office",
+   "building": "old_building",
+   "floor": "2",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Start at the Promenade",
+     "scene": "16",
+     "scene_title": "Promenade"
+    },
+    {
+     "kind": "corridor",
+     "text": "Keep right, along the seating hall",
+     "scene": "17",
+     "scene_title": "Promenade, right side"
+    },
+    {
+     "kind": "corridor",
+     "text": "Follow the walkway",
+     "scene": "18",
+     "scene_title": "Walkway to Business Affairs"
+    },
+    {
+     "kind": "corridor",
+     "text": "Walk to Business Affairs",
+     "scene": "19",
+     "scene_title": "Business Affairs (BAO)"
+    },
+    {
+     "kind": "corridor",
+     "text": "Cross to the Old Building stairs",
+     "scene": "21",
+     "scene_title": "Old Building stairs"
+    },
+    {
+     "kind": "corridor",
+     "text": "Turn and go up the last flight",
+     "scene": "23",
+     "scene_title": "Last flight"
+    },
+    {
+     "kind": "corridor",
+     "text": "Turn along the second floor hallway",
+     "scene": "25",
+     "scene_title": "Old Building, 2nd floor"
+    },
+    {
+     "kind": "corridor",
+     "text": "Arrive at the CED faculty room",
+     "scene": "26",
+     "scene_title": "CED Faculty"
+    },
+    {
+     "kind": "door",
+     "text": "Continue to the Dean's Office",
+     "scene": "27",
+     "scene_title": "CED Dean's Office"
+    }
+   ]
+  },
+  "ced_faculty": {
+   "label": "CED Faculty and Department Heads Office",
+   "building": "old_building",
+   "floor": "2",
+   "steps": [
+    {
+     "kind": "approach",
+     "text": "Start at the Promenade",
+     "scene": "16",
+     "scene_title": "Promenade"
+    },
+    {
+     "kind": "corridor",
+     "text": "Keep right, along the seating hall",
+     "scene": "17",
+     "scene_title": "Promenade, right side"
+    },
+    {
+     "kind": "corridor",
+     "text": "Follow the walkway",
+     "scene": "18",
+     "scene_title": "Walkway to Business Affairs"
+    },
+    {
+     "kind": "corridor",
+     "text": "Walk to Business Affairs",
+     "scene": "19",
+     "scene_title": "Business Affairs (BAO)"
+    },
+    {
+     "kind": "corridor",
+     "text": "Cross to the Old Building stairs",
+     "scene": "21",
+     "scene_title": "Old Building stairs"
+    },
+    {
+     "kind": "corridor",
+     "text": "Turn and go up the last flight",
+     "scene": "23",
+     "scene_title": "Last flight"
+    },
+    {
+     "kind": "corridor",
+     "text": "Turn along the second floor hallway",
+     "scene": "25",
+     "scene_title": "Old Building, 2nd floor"
+    },
+    {
+     "kind": "door",
+     "text": "Arrive at the CED faculty room",
+     "scene": "26",
+     "scene_title": "CED Faculty"
+    }
+   ]
   }
+ }
 }
